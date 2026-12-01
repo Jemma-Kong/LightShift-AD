@@ -1,0 +1,28 @@
+{
+  "status": "template_not_executed",
+  "experiment_id": "replace-me",
+  "hypothesis": "TBD",
+  "code_commit": "TBD",
+  "seed": 0,
+  "data": {
+    "manifest": "TBD",
+    "official_version": "TBD"
+  },
+  "model": {
+    "name": "patchcore",
+    "implementation_commit": "TBD",
+    "backbone": "TBD",
+    "input_size": null,
+    "memory_budget": null
+  },
+  "evaluation": {
+    "calibration_manifest": "TBD",
+    "aupro_fpr_limit": null
+  },
+  "environment": {
+    "python": "TBD",
+    "torch": "TBD",
+    "device": "TBD"
+  },
+  "results_uri": null
+}

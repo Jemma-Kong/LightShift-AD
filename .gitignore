@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Research data, credentials and generated assets
+/data/
+/datasets/
+/checkpoints/
+/runs/
+/outputs/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.faiss
+.env.*
+!.env.example
