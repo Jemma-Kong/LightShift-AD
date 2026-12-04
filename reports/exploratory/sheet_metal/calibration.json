@@ -1,0 +1,78 @@
+[
+  {
+    "path": "validation/good/000_regular.png",
+    "score": 1.985493540763855
+  },
+  {
+    "path": "validation/good/001_regular.png",
+    "score": 1.6542072296142578
+  },
+  {
+    "path": "validation/good/002_regular.png",
+    "score": 1.8244091272354126
+  },
+  {
+    "path": "validation/good/003_regular.png",
+    "score": 1.7061721086502075
+  },
+  {
+    "path": "validation/good/004_regular.png",
+    "score": 1.7227749824523926
+  },
+  {
+    "path": "validation/good/005_regular.png",
+    "score": 1.7176865339279175
+  },
+  {
+    "path": "validation/good/006_regular.png",
+    "score": 1.6993273496627808
+  },
+  {
+    "path": "validation/good/007_regular.png",
+    "score": 1.7239658832550049
+  },
+  {
+    "path": "validation/good/008_regular.png",
+    "score": 1.817014455795288
+  },
+  {
+    "path": "validation/good/009_regular.png",
+    "score": 1.7287012338638306
+  },
+  {
+    "path": "validation/good/010_regular.png",
+    "score": 1.6993197202682495
+  },
+  {
+    "path": "validation/good/011_regular.png",
+    "score": 1.8014767169952393
+  },
+  {
+    "path": "validation/good/012_regular.png",
+    "score": 1.9081276655197144
+  },
+  {
+    "path": "validation/good/013_regular.png",
+    "score": 1.7872971296310425
+  },
+  {
+    "path": "validation/good/014_regular.png",
+    "score": 1.8176777362823486
+  },
+  {
+    "path": "validation/good/015_regular.png",
+    "score": 1.8667114973068237
+  },
+  {
+    "path": "validation/good/016_regular.png",
+    "score": 1.7982412576675415
+  },
+  {
+    "path": "validation/good/017_regular.png",
+    "score": 1.7305188179016113
+  },
+  {
+    "path": "validation/good/018_regular.png",
+    "score": 1.8468272686004639
+  }
+]

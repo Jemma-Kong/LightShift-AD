@@ -1,0 +1,6 @@
+anomalib==2.2.0
+numpy>=1.26
+scipy>=1.13
+scikit-learn>=1.6
+matplotlib>=3.8
+pillow>=10.1

@@ -236,3 +236,13 @@ wandb/
 *.faiss
 .env.*
 !.env.example
+
+# Research artifacts stay outside Git
+*.pt
+*.pth
+*.npz
+*.npy
+*.zip
+/kaggle/
+/data/
+/cache/

@@ -1,0 +1,306 @@
+{
+  "category": "vial",
+  "dataset": "MVTec AD 2",
+  "counts": {
+    "train": 291,
+    "validation": 41,
+    "test_public": 140
+  },
+  "threshold": 2.6982555389404297,
+  "threshold_rule": "image score, normal validation mean + 3 population std",
+  "bank_size": 1024,
+  "candidate_count": 8192,
+  "image": {
+    "normal": 35,
+    "anomalous": 105,
+    "auroc": 0.8092517006802722,
+    "fp": 0,
+    "fn": 74,
+    "tp": 31,
+    "tn": 35,
+    "fpr": 0.0,
+    "recall": 0.29523809523809524
+  },
+  "image_by_lighting": {
+    "overexposed": {
+      "normal": 5,
+      "anomalous": 15,
+      "auroc": 0.8666666666666666,
+      "fp": 0,
+      "fn": 11,
+      "tp": 4,
+      "tn": 5,
+      "fpr": 0.0,
+      "recall": 0.26666666666666666
+    },
+    "regular": {
+      "normal": 5,
+      "anomalous": 15,
+      "auroc": 0.8666666666666667,
+      "fp": 0,
+      "fn": 11,
+      "tp": 4,
+      "tn": 5,
+      "fpr": 0.0,
+      "recall": 0.26666666666666666
+    },
+    "shift_1": {
+      "normal": 5,
+      "anomalous": 15,
+      "auroc": 0.88,
+      "fp": 0,
+      "fn": 11,
+      "tp": 4,
+      "tn": 5,
+      "fpr": 0.0,
+      "recall": 0.26666666666666666
+    },
+    "shift_2": {
+      "normal": 5,
+      "anomalous": 15,
+      "auroc": 0.8533333333333333,
+      "fp": 0,
+      "fn": 11,
+      "tp": 4,
+      "tn": 5,
+      "fpr": 0.0,
+      "recall": 0.26666666666666666
+    },
+    "shift_3": {
+      "normal": 5,
+      "anomalous": 15,
+      "auroc": 0.8133333333333334,
+      "fp": 0,
+      "fn": 11,
+      "tp": 4,
+      "tn": 5,
+      "fpr": 0.0,
+      "recall": 0.26666666666666666
+    },
+    "shift_4": {
+      "normal": 5,
+      "anomalous": 15,
+      "auroc": 0.8533333333333334,
+      "fp": 0,
+      "fn": 9,
+      "tp": 6,
+      "tn": 5,
+      "fpr": 0.0,
+      "recall": 0.4
+    },
+    "underexposed": {
+      "normal": 5,
+      "anomalous": 15,
+      "auroc": 0.6,
+      "fp": 0,
+      "fn": 10,
+      "tp": 5,
+      "tn": 5,
+      "fpr": 0.0,
+      "recall": 0.3333333333333333
+    }
+  },
+  "normal_pairs": {
+    "overexposed": {
+      "pairs": 5,
+      "median_delta_score": 0.05221295356750488,
+      "new_false_positives": 0,
+      "detail": [
+        {
+          "scene": "000",
+          "delta_score": 0.01743340492248535,
+          "new_false_positive": false
+        },
+        {
+          "scene": "001",
+          "delta_score": 0.07541346549987793,
+          "new_false_positive": false
+        },
+        {
+          "scene": "002",
+          "delta_score": 0.09589076042175293,
+          "new_false_positive": false
+        },
+        {
+          "scene": "003",
+          "delta_score": 0.05221295356750488,
+          "new_false_positive": false
+        },
+        {
+          "scene": "004",
+          "delta_score": 0.04968547821044922,
+          "new_false_positive": false
+        }
+      ]
+    },
+    "shift_1": {
+      "pairs": 5,
+      "median_delta_score": -0.010410547256469727,
+      "new_false_positives": 0,
+      "detail": [
+        {
+          "scene": "000",
+          "delta_score": -0.012019157409667969,
+          "new_false_positive": false
+        },
+        {
+          "scene": "001",
+          "delta_score": -0.03014206886291504,
+          "new_false_positive": false
+        },
+        {
+          "scene": "002",
+          "delta_score": 0.04568314552307129,
+          "new_false_positive": false
+        },
+        {
+          "scene": "003",
+          "delta_score": 0.014171123504638672,
+          "new_false_positive": false
+        },
+        {
+          "scene": "004",
+          "delta_score": -0.010410547256469727,
+          "new_false_positive": false
+        }
+      ]
+    },
+    "shift_2": {
+      "pairs": 5,
+      "median_delta_score": 0.0022690296173095703,
+      "new_false_positives": 0,
+      "detail": [
+        {
+          "scene": "000",
+          "delta_score": -0.029645919799804688,
+          "new_false_positive": false
+        },
+        {
+          "scene": "001",
+          "delta_score": 0.0022690296173095703,
+          "new_false_positive": false
+        },
+        {
+          "scene": "002",
+          "delta_score": 0.02371811866760254,
+          "new_false_positive": false
+        },
+        {
+          "scene": "003",
+          "delta_score": -0.009625434875488281,
+          "new_false_positive": false
+        },
+        {
+          "scene": "004",
+          "delta_score": 0.0036864280700683594,
+          "new_false_positive": false
+        }
+      ]
+    },
+    "shift_3": {
+      "pairs": 5,
+      "median_delta_score": 0.006350278854370117,
+      "new_false_positives": 0,
+      "detail": [
+        {
+          "scene": "000",
+          "delta_score": 0.006350278854370117,
+          "new_false_positive": false
+        },
+        {
+          "scene": "001",
+          "delta_score": 0.0030438899993896484,
+          "new_false_positive": false
+        },
+        {
+          "scene": "002",
+          "delta_score": 0.01864314079284668,
+          "new_false_positive": false
+        },
+        {
+          "scene": "003",
+          "delta_score": -0.0008325576782226562,
+          "new_false_positive": false
+        },
+        {
+          "scene": "004",
+          "delta_score": 0.10262084007263184,
+          "new_false_positive": false
+        }
+      ]
+    },
+    "shift_4": {
+      "pairs": 5,
+      "median_delta_score": 0.012212038040161133,
+      "new_false_positives": 0,
+      "detail": [
+        {
+          "scene": "000",
+          "delta_score": 0.012212038040161133,
+          "new_false_positive": false
+        },
+        {
+          "scene": "001",
+          "delta_score": -0.024701595306396484,
+          "new_false_positive": false
+        },
+        {
+          "scene": "002",
+          "delta_score": 0.037423133850097656,
+          "new_false_positive": false
+        },
+        {
+          "scene": "003",
+          "delta_score": 0.004148244857788086,
+          "new_false_positive": false
+        },
+        {
+          "scene": "004",
+          "delta_score": 0.11266207695007324,
+          "new_false_positive": false
+        }
+      ]
+    },
+    "underexposed": {
+      "pairs": 5,
+      "median_delta_score": 0.4420304298400879,
+      "new_false_positives": 0,
+      "detail": [
+        {
+          "scene": "000",
+          "delta_score": 0.5016331672668457,
+          "new_false_positive": false
+        },
+        {
+          "scene": "001",
+          "delta_score": 0.4034144878387451,
+          "new_false_positive": false
+        },
+        {
+          "scene": "002",
+          "delta_score": 0.6225364208221436,
+          "new_false_positive": false
+        },
+        {
+          "scene": "003",
+          "delta_score": 0.22336196899414062,
+          "new_false_positive": false
+        },
+        {
+          "scene": "004",
+          "delta_score": 0.4420304298400879,
+          "new_false_positive": false
+        }
+      ]
+    }
+  },
+  "pixels_256": {
+    "pixel_ap": 0.28168144346148977,
+    "aupro_0.05": 0.5012700569074522
+  },
+  "bad_masks_lost_on_resize": 0,
+  "fit_seconds": 168.5682372000001,
+  "public_infer_seconds_includes_image_loading": 54.0922900999999,
+  "cuda_peak_allocated_bytes": null,
+  "elapsed_seconds": 255.24903219999987
+}

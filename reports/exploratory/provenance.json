@@ -1,0 +1,92 @@
+[
+  {
+    "file": "reports/exploratory/can/config.json",
+    "sha256": "baa9c52d9658f8711b2d86f4f878cd6e65bbc5f649a4cc71854ce8a23de653dc",
+    "source": "member3_2026-12-03",
+    "status": "submitted_snapshot_not_end_to_end_reproduced"
+  },
+  {
+    "file": "reports/exploratory/can/metrics.json",
+    "sha256": "33b9543a0d2f405b08cc324c895843e57f9c5c2721f10f33ca1e905ba0370b3f",
+    "source": "member3_2026-12-03",
+    "status": "submitted_snapshot_not_end_to_end_reproduced"
+  },
+  {
+    "file": "reports/exploratory/can/scores.json",
+    "sha256": "301109baed6a7c62d67f207c19fe3a2e2f81764642ed659ec613e8ed38aca187",
+    "source": "member3_2026-12-03",
+    "status": "submitted_snapshot_not_end_to_end_reproduced"
+  },
+  {
+    "file": "reports/exploratory/can/calibration.json",
+    "sha256": "a963358b17d59c70d40774d54d7e0720826b3723d2b712ffa36c34e1df61b59c",
+    "source": "member3_2026-12-03",
+    "status": "submitted_snapshot_not_end_to_end_reproduced"
+  },
+  {
+    "file": "reports/exploratory/can/split_manifest.json",
+    "sha256": "b8b325b33edd0a24b81dc7a536cef652ed70733aa9cf88057238b52057065f03",
+    "source": "member3_2026-12-03",
+    "status": "submitted_snapshot_not_end_to_end_reproduced"
+  },
+  {
+    "file": "reports/exploratory/sheet_metal/config.json",
+    "sha256": "e0ddb27c6a312dae41d6e17a861a379bc2411d1f8be3721e4c3a9ac7ef207008",
+    "source": "member3_2026-12-03",
+    "status": "submitted_snapshot_not_end_to_end_reproduced"
+  },
+  {
+    "file": "reports/exploratory/sheet_metal/metrics.json",
+    "sha256": "9174b7549cccbd4f8e77e02898da099fd47d4d5162f587c8c50bfed11ca991fc",
+    "source": "member3_2026-12-03",
+    "status": "submitted_snapshot_not_end_to_end_reproduced"
+  },
+  {
+    "file": "reports/exploratory/sheet_metal/scores.json",
+    "sha256": "80d9ffb00cb68beb0080ba22fee12ea24fd0b716b476b271bfa6c396d735efa8",
+    "source": "member3_2026-12-03",
+    "status": "submitted_snapshot_not_end_to_end_reproduced"
+  },
+  {
+    "file": "reports/exploratory/sheet_metal/calibration.json",
+    "sha256": "f63c86ccf9e0e27c4cb5d032daec1de120efa397565f5ae7f3fd80f70668f483",
+    "source": "member3_2026-12-03",
+    "status": "submitted_snapshot_not_end_to_end_reproduced"
+  },
+  {
+    "file": "reports/exploratory/sheet_metal/split_manifest.json",
+    "sha256": "dddaa3ae1b73112c4a687b64454fdca24c869241aa8d0338345d07fff36fc6d9",
+    "source": "member3_2026-12-03",
+    "status": "submitted_snapshot_not_end_to_end_reproduced"
+  },
+  {
+    "file": "reports/exploratory/vial/config.json",
+    "sha256": "6af578928b49079555bf15a401a330420344908b5c39889e12a98def13c725c5",
+    "source": "member2_delivery_2026-12-04",
+    "status": "submitted_snapshot_not_end_to_end_reproduced"
+  },
+  {
+    "file": "reports/exploratory/vial/metrics.json",
+    "sha256": "9e1a09106c31ad72f3ff8c36cf41bea7ec6763290dbfa946ee8d7e3d3bae68c8",
+    "source": "member2_delivery_2026-12-04",
+    "status": "submitted_snapshot_not_end_to_end_reproduced"
+  },
+  {
+    "file": "reports/exploratory/vial/scores.json",
+    "sha256": "3912d7ad9384eef7d12441cedb9aa5ffd395e4c7737f7bb5120a1ab9eb920539",
+    "source": "member2_delivery_2026-12-04",
+    "status": "submitted_snapshot_not_end_to_end_reproduced"
+  },
+  {
+    "file": "reports/exploratory/vial/calibration.json",
+    "sha256": "bf31a9932437eb49abca63ddf30aacca774f03e068c765152f0eaa092e276368",
+    "source": "member2_delivery_2026-12-04",
+    "status": "submitted_snapshot_not_end_to_end_reproduced"
+  },
+  {
+    "file": "reports/exploratory/vial/split_manifest.json",
+    "sha256": "ccc4180f084b03daf2f97a3ab78a3d4d7eb983e4b4254ad1f880286b8d70a458",
+    "source": "member2_delivery_2026-12-04",
+    "status": "submitted_snapshot_not_end_to_end_reproduced"
+  }
+]
