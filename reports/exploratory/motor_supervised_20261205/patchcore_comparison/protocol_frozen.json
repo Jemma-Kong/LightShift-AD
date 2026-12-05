@@ -1,0 +1,29 @@
+{
+  "frozen_before_scoring": true,
+  "seed": 42,
+  "batch": 4,
+  "threads": 6,
+  "backbone": "Wide ResNet50-2 IMAGENET1K_V1",
+  "input_size": 256,
+  "layers": [
+    "layer2",
+    "layer3"
+  ],
+  "num_neighbors": 9,
+  "candidate_cap": 8192,
+  "bank_size": 1024,
+  "train": "same split; normal training images only,300 images from30 normal specimens",
+  "validation": "same200 validation images; separate normal-only references use100 normal validation images",
+  "test": "same200 heldout images used in frozen supervised comparison",
+  "primary_threshold": "maximize validation balanced_accuracy, tie closest to median score (PatchCore distance is not a probability); freeze before test",
+  "primary_supervision_disclosure": "Defect validation labels are used for operating threshold selection, although training uses normals only",
+  "normal_only_reference_thresholds": [
+    "normal validation 95th percentile, linear",
+    "normal validation mean+3populationstd"
+  ],
+  "score_comparison": "AUROC/AP threshold free, same test paths; not equal-label-information or equal-backbone-budget experiment",
+  "supervised_frozen_results_sha256": "6d7ce6b6a54b5d6e812ff811a94c0a551c1d2e82c7c50b89baf9f7841b25bc53",
+  "historical_test_exposure": "This additional method is requested after earlier supervised test results were seen. Declare it an exploratory post-hoc matched-split control, not a prospectively blinded new test.",
+  "initialization": "exact same supplied PatchCore baseline source; previous Motor memory banks are not loaded",
+  "source_sha256": "66fe7ed1c4baf323cafb0b46988159de67d8d550c48e772f6deda834c844e6f5"
+}

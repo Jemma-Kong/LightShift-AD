@@ -1,0 +1,5 @@
+﻿"candidate","cluster","train_label0_images","train_label0_objects","train_label1_images","train_label1_objects","validation_label0_images","validation_label0_objects","validation_label1_images","validation_label1_objects"
+"VAE_GMM_k4","0","34","30","44","30","13","10","12","10"
+"VAE_GMM_k4","1","60","30","60","30","20","10","20","10"
+"VAE_GMM_k4","2","91","30","92","30","31","10","32","10"
+"VAE_GMM_k4","3","115","30","104","30","36","10","36","10"

@@ -1,0 +1,23 @@
+{
+  "results\\test_predictions.csv": "6d7ce6b6a54b5d6e812ff811a94c0a551c1d2e82c7c50b89baf9f7841b25bc53",
+  "results\\test_metrics.csv": "a0caf7df91b7a3cbbc926337536d5c4f0b01166db21b971fd63ab34e8bbc31e9",
+  "results\\selection_frozen.json": "88f0ed0b94aee3c2617401791fd135772126ec8b9a74588d459c983569fd53e6",
+  "results\\classifiers\\global\\head.pt": "e2ab0fbfd38112e391f7557d5f7e0b9c208a7a604794d2ebab5106748e7bb896",
+  "results\\classifiers\\VAE_GMM_k4\\group0\\head.pt": "e9f594c3587d3d14020bd2bcf801a3aeadc8f22f425e43a95bd39f90c40b2d34",
+  "results\\classifiers\\VAE_GMM_k4\\group1\\head.pt": "5db2fc0175e09540badd7b03c97d3dfb867a26eef0d2f7683e46808c466e25bb",
+  "results\\classifiers\\VAE_GMM_k4\\group2\\head.pt": "f31b6aa695c9f7791fabf8c7f054f8d1021fbcc9be8efae5e4a6ce7b5442b0c2",
+  "results\\classifiers\\VAE_GMM_k4\\group3\\head.pt": "8a2c9c625966b7e60cdac76913e8d9c8bd3953169e60eac888a001e25e38df48",
+  "results\\classifiers\\VAE_GMM_k2\\group0\\head.pt": "1c3449f307e6b981a57714df5267a798e1097addfbce548c99f824a749e95692",
+  "results\\classifiers\\VAE_GMM_k2\\group1\\head.pt": "5db2fc0175e09540badd7b03c97d3dfb867a26eef0d2f7683e46808c466e25bb",
+  "results\\classifiers\\IDEC_k4\\group0\\head.pt": "c5f80d7c24581ca9a3be934ddb7de909f0cc4444d9baeb93e5b3ae4c0291d7cc",
+  "results\\classifiers\\IDEC_k4\\group1\\head.pt": "2da5448c0d2ad91d3c84216f9a2c8d207d560d8b1e6fbe27b6ed11879cfc0a2f",
+  "results\\classifiers\\IDEC_k4\\group2\\head.pt": "301f8f5ca7fdee0d51666dcbea4d6045fe344360b4742b31be0c89246f99741f",
+  "results\\classifiers\\IDEC_k4\\group3\\head.pt": "cbdafa50be95ab2390c49d8fe660a1e1ad2642b55d809fde39eec7eb91926e85",
+  "results\\classifiers\\IDEC_k2\\group0\\head.pt": "1c3449f307e6b981a57714df5267a798e1097addfbce548c99f824a749e95692",
+  "results\\classifiers\\IDEC_k2\\group1\\head.pt": "5db2fc0175e09540badd7b03c97d3dfb867a26eef0d2f7683e46808c466e25bb",
+  "results\\classifiers\\CAE_KMeans_k3\\group0\\head.pt": "5db2fc0175e09540badd7b03c97d3dfb867a26eef0d2f7683e46808c466e25bb",
+  "results\\classifiers\\CAE_KMeans_k3\\group1\\head.pt": "4ae41d7611e6c72955f66aea3ca121dd6aed3beb310e786e417ef0c8d9824318",
+  "results\\classifiers\\CAE_KMeans_k3\\group2\\head.pt": "d963a55f291879affb3aa655c15d10b2e34f22f7b5131ca9401fcc2712b9c86c",
+  "results\\classifiers\\CAE_KMeans_k2\\group0\\head.pt": "1c3449f307e6b981a57714df5267a798e1097addfbce548c99f824a749e95692",
+  "results\\classifiers\\CAE_KMeans_k2\\group1\\head.pt": "5db2fc0175e09540badd7b03c97d3dfb867a26eef0d2f7683e46808c466e25bb"
+}
