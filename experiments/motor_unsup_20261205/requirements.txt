@@ -1,0 +1,9 @@
+# Install torch2.11.0 and torchvision0.26.0 from the matching official CUDA/CPU index first.
+anomalib==2.2.0
+numpy==2.5.2
+scipy==1.18.0
+scikit-learn==1.9.0
+matplotlib==3.11.1
+pillow==12.3.0
+joblib==1.5.3
+requests==2.34.2

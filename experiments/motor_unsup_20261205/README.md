@@ -5,7 +5,8 @@
 实际运行代码、1000行固定manifest和官方Motor标签子集在本目录。原图、模型、缓存、原始日志见[研究交接Release](https://github.com/Jemma-Kong/LightShift-AD/releases/tag/motor-handoff-20261205)。
 
 ```powershell
-# Python3.12，先按Release环境说明安装固定CUDA PyTorch及依赖
+# Python3.12，先按Release环境说明安装固定CUDA PyTorch
+python -m pip install -r experiments/motor_unsup_20261205/requirements.txt
 python experiments/motor_unsup_20261205/prepare_weights.py
 python experiments/motor_unsup_20261205/prepare_data.py
 python experiments/motor_unsup_20261205/experiment.py cache
