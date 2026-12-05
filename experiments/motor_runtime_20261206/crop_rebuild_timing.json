@@ -1,0 +1,9 @@
+{
+  "device": "cpu",
+  "threads": 4,
+  "module_import_seconds": 6.633286500000395,
+  "rebuild_function_seconds": 82.88724610002828,
+  "total_in_script_seconds": 89.52053260002867,
+  "scope": "Exact received run_crops.run: load frozen ImageNet model, generate both training crop scales, fit shared logistic heads, inner validation thresholds and held references. Separate from GPU inference timing.",
+  "cache_state": "OS filesystem cache not flushed; earlier untimed correctness reconstruction retained separately."
+}

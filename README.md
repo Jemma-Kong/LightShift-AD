@@ -36,3 +36,8 @@ python -m unittest discover -s tests -v
 can、sheet_metal、vial均已观察结果，作为探索范围。零误报不等于可靠检测；报告同时给出召回、样本量、分光照表现与资源成本。
 
 本项目许可证尚未确定，不默认授予开源复用许可。代码、数据、预训练权重分别遵循各自适用条件。
+
+
+## 2026-12-06 Motor端到端GPU测速
+
+[完整交接](docs/handoffs/motor_runtime_20261206/README.md)：18次batch1热态实测，224初检28.96ms/图，追加20%局部复查39.29ms/图；600张已有开发图报警复现为FP3/FN14→FP3/FN4。B必须等200图排序，均摊不是单图在线响应。[原始记录与head下载](https://github.com/Jemma-Kong/LightShift-AD/releases/tag/motor-runtime-20261206)。

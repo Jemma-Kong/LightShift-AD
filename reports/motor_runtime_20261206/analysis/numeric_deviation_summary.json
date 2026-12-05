@@ -1,0 +1,11 @@
+{
+  "max_abs_initial_score_delta": 0.029354095458984375,
+  "max_abs_gpu_vs_rebuilt_cpu_low_delta": 0.00367999612338199,
+  "initial_decision_changes": 0,
+  "final_decision_changes": 0,
+  "unique_route_changed_images": [
+    "Motor/Good/015/A000_I02.png",
+    "Motor/Good/042/A000_I05.png"
+  ],
+  "diagnostics_off_timer": true
+}

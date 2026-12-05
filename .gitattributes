@@ -3,3 +3,8 @@
 *.md text eol=lf
 *.yml text eol=lf
 *.json text eol=lf
+
+# Preserve exact runtime source and measured evidence bytes.
+experiments/motor_runtime_20261206/** -text
+reports/motor_runtime_20261206/** -text
+docs/handoffs/motor_runtime_20261206/publication_provenance.json -text

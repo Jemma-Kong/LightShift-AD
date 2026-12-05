@@ -1,0 +1,3 @@
+﻿path,measured_batches,batch_seconds_mean,batch_seconds_sd,ms_per_image,throughput_ips,peak_allocated_mib_max,peak_reserved_mib_max,unique_images_for_accuracy,normal,defects,fp,fn,reviewed_unique_images,crop_encoder_calls_repeat1
+A,9,5.792437188889987,0.06527037484181893,28.96218594444993,34.52778053141502,66.23583984375,84.0,600,300,300,3,14,0,0
+B,9,7.858764577779867,0.09443759392607787,39.293822888899335,25.44929269996033,241.9345703125,312.0,600,300,300,3,4,120,72
