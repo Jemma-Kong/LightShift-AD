@@ -1,0 +1,22 @@
+{
+  "all_18_jobs_success": true,
+  "three_folds_three_A_and_three_B_each": true,
+  "models_separate_fresh_processes": true,
+  "batch_size_1": true,
+  "real_initial_detector_and_low_crop_networks_run": true,
+  "reference_or_GT_read_by_timed_workers": false,
+  "B_always_40_detector_reviews": true,
+  "ranking_rule_independently_verified": true,
+  "references_only_used_after_measurement": true,
+  "checkpoint_head_threshold_and_execution_source_sha_unchanged": true,
+  "600_original_train_image_sha_verified": true,
+  "initial_alarm_reference_differences": 0,
+  "final_alarm_reference_differences": 0,
+  "review_membership_reference_differences": 6,
+  "selected_candidate_geometry_reference_differences": 0,
+  "repeat_final_decision_differences": 0,
+  "repeat_route_differences": 0,
+  "unique_accuracy_images": 600,
+  "CPU_head_rebuild_frozen_before_GPU": "yes,only fit+inner validation",
+  "scope": "Development chain reproduction and same-machine warm filesystem timing, not cold disk or independent model evaluation."
+}

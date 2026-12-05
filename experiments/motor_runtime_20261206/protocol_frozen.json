@@ -1,0 +1,73 @@
+{
+  "source": {
+    "repository": "https://github.com/Jemma-Kong/LightShift-AD",
+    "branch": "experiments/motor-runtime-handoff",
+    "commit": "37b776d",
+    "files": {
+      "fold0.json": "9fe15e06b30419e5e80c537ddd75b826e2b83d0621f0fb9d37fa494387fbe99d",
+      "fold1.json": "aaebede596d0ad0e7aa8239d31328ffafcf54f2909b4101e4847b746aa8d6387",
+      "fold2.json": "e14ff1d27bd2fbf80eff1ff297c8a1e6467e42090997d757acc63dce1329dda9",
+      "initial224_fold0.csv": "d7694944dceb748b4a68681b5602922e931b5ebd8aee18e87c5917f497a61d5e",
+      "initial224_fold1.csv": "397b61617046f88b18ee0902ba1463cf6608fedf5519c826b22e0f0f7d1b00c9",
+      "initial224_fold2.csv": "94942b0dfc37bd2f623c8574dab22b0fc4f7fa66bedfaed0b4af81c3f42172f4",
+      "member1_gpu_runtime_handoff.zip": "1c2d507739da68ce5f2827f425109f67e4451cf7978f49c2c34d39e6ee31552d",
+      "README.md": "3c50d09c55c8ae104b5590387b8a42c2c32b8beda79111b984651424bd69de04",
+      "reference_crop_fold0.csv": "5757f2ae1a0fb4a993ed6d94afcae16fc023b165c7e67bdb847499ec74c134ca",
+      "reference_crop_fold1.csv": "2475e4186eedd0b9e5fcdad3432dd661a6150557fcc712b813b44c745b295110",
+      "reference_crop_fold2.csv": "8f4efff270dce95c2456d9217faf4fdbf10162c0304563beb12d514fb5510607",
+      "reference_paired.csv": "1cb576894834c651886a7b0cd29d3c6f17d4ae72ae389335c70ebef5899a4dab",
+      "reference_thresholds0.json": "d45de2806461ee7986accc92f4b347cc1ca105359c82c391e919aa0a605b08bf",
+      "reference_thresholds1.json": "d00bfcb39fd396e583e58c5a8d6822a675e7ae3ba2d90f3f93d1638348339871",
+      "reference_thresholds2.json": "3f3ef157afecf3af687352e1febf030fda1b7996a7363ab8e5f389d77d1d8c47",
+      "run_crops.py": "e6eab42818d62615c1619fa2e4320cf2471590a8c2d237ffeb5c38e58d32672d"
+    }
+  },
+  "paths": [
+    "A",
+    "B"
+  ],
+  "repeats_each_path_each_fold": 3,
+  "job_order_each_fold": [
+    "A1",
+    "B1",
+    "B2",
+    "A2",
+    "A3",
+    "B3"
+  ],
+  "fresh_process_per_job": true,
+  "warmup": "One full200-image batch of the same path before one measured full batch per process",
+  "batch_size": 1,
+  "review_budget_per_B_batch": 40,
+  "route": "Released images only; average tie ranks of initial score ascending and negative central gray mean ascending;0.75score_rank+0.25darkness_rank descending,path ascending tie break",
+  "crop": "Real old448 detector first prediction, no GT; identical pair low geometry224->96 only; frozen ImageNet global pool512 features, CPU float64 sigmoid linear head",
+  "thresholds": "224 threshold from each full model; crop threshold from timed CPU rebuild inner validation only, frozen before GPU benchmark",
+  "cache": "OS cache not flushed, no decoded PNG/tensor cache; A opens200PNG, B opens200initial+40review PNG, within each review one decode shared by detector/low crop",
+  "timed_scope": "Wall clock from reading PNG through final alarm objects, CUDA synchronization; model/weight loading, warmup, head rebuild and output CSV serialization separately reported",
+  "latency_scope": "Batch-selected review requires waiting for full initial pass; per-image compute P95 is not online final response latency; sorting,queue wait,decision ready times reported",
+  "models_only_needed_by_path": true,
+  "cpu_rebuild_max_low_score_difference": 0.0068849899831036065,
+  "cpu_rebuild_final_alarm_differences": 0,
+  "source_artifact_sha256": {
+    "resolution_development_20261205\\dev_224_fold0\\baseline_resnet18_full.pt": "bbe5060f0d8066b895174978e9e6d320929f1068ac3cb245204b6d4394ffcf20",
+    "localization_448_20261206\\det_fold0\\detector.pt": "a4fafc4e4062d1f1fdf18144c0d304f694cbf2080893e5c3af0e5fe68a110e55",
+    "runtime_20261206\\crop_rebuild_timed\\crop_head0.npz": "d252da46226d4789bc6e2079e60751eca52ddc8e37673a81de24f1e3040eead9",
+    "runtime_20261206\\crop_rebuild_timed\\thresholds0.json": "82084001ed562c98d1520b64d6d4c5f495620c74402f5cdf67e144ecae6fc738",
+    "runtime_20261206\\configs\\fold0.json": "f34474aa401a0a1ed4e36c9c84f5b4a881fdbb24ef619154140b013ee11ff2ac",
+    "resolution_development_20261205\\dev_224_fold1\\baseline_resnet18_full.pt": "f5da64d0c92071f06df5ce73d6823eefec412f3bd24f631490d3500f98cf29f6",
+    "localization_448_20261206\\det_fold1\\detector.pt": "d9d9e4ffb7e57c38a08c11e5d4f0f39ee8c7df6957a6e1a3136437d1f26d6a75",
+    "runtime_20261206\\crop_rebuild_timed\\crop_head1.npz": "84a2856be154f32d1356b7747b28647c4d3f654464c01dd095fab682d23ab026",
+    "runtime_20261206\\crop_rebuild_timed\\thresholds1.json": "cc5a1f1c6609284751b443579719cbaabd5efaf46f6a1df68b532ff715ee5fe4",
+    "runtime_20261206\\configs\\fold1.json": "bd0d77eb2c89e72fb4317ad8d8c7f03e6555e98bd4515797b504981af345d1ef",
+    "resolution_development_20261205\\dev_224_fold2\\baseline_resnet18_full.pt": "71f1c93a99b459aee5d927de3d6d5fe833d3c994fdc0ab6c4998457d86034b4a",
+    "localization_448_20261206\\det_fold2\\detector.pt": "44dce8eace1023cc3df883924128ccd7fca89882115879ff70f4fd4304c78555",
+    "runtime_20261206\\crop_rebuild_timed\\crop_head2.npz": "b1364c514e1b01c1a434c03938b1ba4d32b1ae88f0fcc8e2d6870a6e2e6d1f79",
+    "runtime_20261206\\crop_rebuild_timed\\thresholds2.json": "f93e9747fbdf2dbad5eaa0b929df1329fcd6661d50c1767f5f3b181d31f9bf71",
+    "runtime_20261206\\configs\\fold2.json": "01bb48bf59895753d7eccb0d762fb558b0795d61ce9cbd1552fe5bb3cb835318",
+    "motor_unsup_20261205\\weights\\resnet18-f37072fd.pth": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "localization_448_20261206\\detector_run.py": "efdc4a1e93f05a8d4e744cadd7dbb9704b8fd078836ca11edb310de022e6f466",
+    "runtime_20261206\\run_crops.py": "e6eab42818d62615c1619fa2e4320cf2471590a8c2d237ffeb5c38e58d32672d"
+  },
+  "publication": "Local GPU timing handoff, no automatic upload.",
+  "development_limit": "Previously inspected originaltrain specimens; score/decision reproduction and deployment timing only, not independent accuracy validation."
+}

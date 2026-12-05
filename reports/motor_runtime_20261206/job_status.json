@@ -1,0 +1,380 @@
+[
+  {
+    "name": "fold0_A_repeat1",
+    "fold": 0,
+    "path": "A",
+    "repeat": 1,
+    "exit_code": 0,
+    "whole_process_wall_seconds": 18.33314070000779,
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\benchmark_worker.py",
+      "--config",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\configs\\fold0.json",
+      "--path",
+      "A",
+      "--repeat",
+      "1",
+      "--out",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\runs\\fold0_A_repeat1"
+    ]
+  },
+  {
+    "name": "fold0_B_repeat1",
+    "fold": 0,
+    "path": "B",
+    "repeat": 1,
+    "exit_code": 0,
+    "whole_process_wall_seconds": 22.747744099993724,
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\benchmark_worker.py",
+      "--config",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\configs\\fold0.json",
+      "--path",
+      "B",
+      "--repeat",
+      "1",
+      "--out",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\runs\\fold0_B_repeat1"
+    ]
+  },
+  {
+    "name": "fold0_B_repeat2",
+    "fold": 0,
+    "path": "B",
+    "repeat": 2,
+    "exit_code": 0,
+    "whole_process_wall_seconds": 23.09227659998578,
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\benchmark_worker.py",
+      "--config",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\configs\\fold0.json",
+      "--path",
+      "B",
+      "--repeat",
+      "2",
+      "--out",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\runs\\fold0_B_repeat2"
+    ]
+  },
+  {
+    "name": "fold0_A_repeat2",
+    "fold": 0,
+    "path": "A",
+    "repeat": 2,
+    "exit_code": 0,
+    "whole_process_wall_seconds": 18.285829999978887,
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\benchmark_worker.py",
+      "--config",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\configs\\fold0.json",
+      "--path",
+      "A",
+      "--repeat",
+      "2",
+      "--out",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\runs\\fold0_A_repeat2"
+    ]
+  },
+  {
+    "name": "fold0_A_repeat3",
+    "fold": 0,
+    "path": "A",
+    "repeat": 3,
+    "exit_code": 0,
+    "whole_process_wall_seconds": 18.15712409999105,
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\benchmark_worker.py",
+      "--config",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\configs\\fold0.json",
+      "--path",
+      "A",
+      "--repeat",
+      "3",
+      "--out",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\runs\\fold0_A_repeat3"
+    ]
+  },
+  {
+    "name": "fold0_B_repeat3",
+    "fold": 0,
+    "path": "B",
+    "repeat": 3,
+    "exit_code": 0,
+    "whole_process_wall_seconds": 22.993176300020423,
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\benchmark_worker.py",
+      "--config",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\configs\\fold0.json",
+      "--path",
+      "B",
+      "--repeat",
+      "3",
+      "--out",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\runs\\fold0_B_repeat3"
+    ]
+  },
+  {
+    "name": "fold1_A_repeat1",
+    "fold": 1,
+    "path": "A",
+    "repeat": 1,
+    "exit_code": 0,
+    "whole_process_wall_seconds": 18.22479629999725,
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\benchmark_worker.py",
+      "--config",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\configs\\fold1.json",
+      "--path",
+      "A",
+      "--repeat",
+      "1",
+      "--out",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\runs\\fold1_A_repeat1"
+    ]
+  },
+  {
+    "name": "fold1_B_repeat1",
+    "fold": 1,
+    "path": "B",
+    "repeat": 1,
+    "exit_code": 0,
+    "whole_process_wall_seconds": 22.89162720000604,
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\benchmark_worker.py",
+      "--config",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\configs\\fold1.json",
+      "--path",
+      "B",
+      "--repeat",
+      "1",
+      "--out",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\runs\\fold1_B_repeat1"
+    ]
+  },
+  {
+    "name": "fold1_B_repeat2",
+    "fold": 1,
+    "path": "B",
+    "repeat": 2,
+    "exit_code": 0,
+    "whole_process_wall_seconds": 22.999962400004733,
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\benchmark_worker.py",
+      "--config",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\configs\\fold1.json",
+      "--path",
+      "B",
+      "--repeat",
+      "2",
+      "--out",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\runs\\fold1_B_repeat2"
+    ]
+  },
+  {
+    "name": "fold1_A_repeat2",
+    "fold": 1,
+    "path": "A",
+    "repeat": 2,
+    "exit_code": 0,
+    "whole_process_wall_seconds": 18.279707100009546,
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\benchmark_worker.py",
+      "--config",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\configs\\fold1.json",
+      "--path",
+      "A",
+      "--repeat",
+      "2",
+      "--out",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\runs\\fold1_A_repeat2"
+    ]
+  },
+  {
+    "name": "fold1_A_repeat3",
+    "fold": 1,
+    "path": "A",
+    "repeat": 3,
+    "exit_code": 0,
+    "whole_process_wall_seconds": 18.221078400005354,
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\benchmark_worker.py",
+      "--config",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\configs\\fold1.json",
+      "--path",
+      "A",
+      "--repeat",
+      "3",
+      "--out",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\runs\\fold1_A_repeat3"
+    ]
+  },
+  {
+    "name": "fold1_B_repeat3",
+    "fold": 1,
+    "path": "B",
+    "repeat": 3,
+    "exit_code": 0,
+    "whole_process_wall_seconds": 23.02068610000424,
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\benchmark_worker.py",
+      "--config",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\configs\\fold1.json",
+      "--path",
+      "B",
+      "--repeat",
+      "3",
+      "--out",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\runs\\fold1_B_repeat3"
+    ]
+  },
+  {
+    "name": "fold2_A_repeat1",
+    "fold": 2,
+    "path": "A",
+    "repeat": 1,
+    "exit_code": 0,
+    "whole_process_wall_seconds": 18.057922599982703,
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\benchmark_worker.py",
+      "--config",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\configs\\fold2.json",
+      "--path",
+      "A",
+      "--repeat",
+      "1",
+      "--out",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\runs\\fold2_A_repeat1"
+    ]
+  },
+  {
+    "name": "fold2_B_repeat1",
+    "fold": 2,
+    "path": "B",
+    "repeat": 1,
+    "exit_code": 0,
+    "whole_process_wall_seconds": 23.113860200013733,
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\benchmark_worker.py",
+      "--config",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\configs\\fold2.json",
+      "--path",
+      "B",
+      "--repeat",
+      "1",
+      "--out",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\runs\\fold2_B_repeat1"
+    ]
+  },
+  {
+    "name": "fold2_B_repeat2",
+    "fold": 2,
+    "path": "B",
+    "repeat": 2,
+    "exit_code": 0,
+    "whole_process_wall_seconds": 23.117258400016,
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\benchmark_worker.py",
+      "--config",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\configs\\fold2.json",
+      "--path",
+      "B",
+      "--repeat",
+      "2",
+      "--out",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\runs\\fold2_B_repeat2"
+    ]
+  },
+  {
+    "name": "fold2_A_repeat2",
+    "fold": 2,
+    "path": "A",
+    "repeat": 2,
+    "exit_code": 0,
+    "whole_process_wall_seconds": 18.244623699982185,
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\benchmark_worker.py",
+      "--config",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\configs\\fold2.json",
+      "--path",
+      "A",
+      "--repeat",
+      "2",
+      "--out",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\runs\\fold2_A_repeat2"
+    ]
+  },
+  {
+    "name": "fold2_A_repeat3",
+    "fold": 2,
+    "path": "A",
+    "repeat": 3,
+    "exit_code": 0,
+    "whole_process_wall_seconds": 18.393556299997726,
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\benchmark_worker.py",
+      "--config",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\configs\\fold2.json",
+      "--path",
+      "A",
+      "--repeat",
+      "3",
+      "--out",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\runs\\fold2_A_repeat3"
+    ]
+  },
+  {
+    "name": "fold2_B_repeat3",
+    "fold": 2,
+    "path": "B",
+    "repeat": 3,
+    "exit_code": 0,
+    "whole_process_wall_seconds": 23.08305279997876,
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\benchmark_worker.py",
+      "--config",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\configs\\fold2.json",
+      "--path",
+      "B",
+      "--repeat",
+      "3",
+      "--out",
+      "<STUDY_WORKSPACE>\\runtime_20261206\\runs\\fold2_B_repeat3"
+    ]
+  }
+]

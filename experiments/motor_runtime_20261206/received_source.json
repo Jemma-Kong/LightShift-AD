@@ -1,0 +1,23 @@
+{
+  "repository": "https://github.com/Jemma-Kong/LightShift-AD",
+  "branch": "experiments/motor-runtime-handoff",
+  "commit": "37b776d",
+  "files": {
+    "fold0.json": "9fe15e06b30419e5e80c537ddd75b826e2b83d0621f0fb9d37fa494387fbe99d",
+    "fold1.json": "aaebede596d0ad0e7aa8239d31328ffafcf54f2909b4101e4847b746aa8d6387",
+    "fold2.json": "e14ff1d27bd2fbf80eff1ff297c8a1e6467e42090997d757acc63dce1329dda9",
+    "initial224_fold0.csv": "d7694944dceb748b4a68681b5602922e931b5ebd8aee18e87c5917f497a61d5e",
+    "initial224_fold1.csv": "397b61617046f88b18ee0902ba1463cf6608fedf5519c826b22e0f0f7d1b00c9",
+    "initial224_fold2.csv": "94942b0dfc37bd2f623c8574dab22b0fc4f7fa66bedfaed0b4af81c3f42172f4",
+    "member1_gpu_runtime_handoff.zip": "1c2d507739da68ce5f2827f425109f67e4451cf7978f49c2c34d39e6ee31552d",
+    "README.md": "3c50d09c55c8ae104b5590387b8a42c2c32b8beda79111b984651424bd69de04",
+    "reference_crop_fold0.csv": "5757f2ae1a0fb4a993ed6d94afcae16fc023b165c7e67bdb847499ec74c134ca",
+    "reference_crop_fold1.csv": "2475e4186eedd0b9e5fcdad3432dd661a6150557fcc712b813b44c745b295110",
+    "reference_crop_fold2.csv": "8f4efff270dce95c2456d9217faf4fdbf10162c0304563beb12d514fb5510607",
+    "reference_paired.csv": "1cb576894834c651886a7b0cd29d3c6f17d4ae72ae389335c70ebef5899a4dab",
+    "reference_thresholds0.json": "d45de2806461ee7986accc92f4b347cc1ca105359c82c391e919aa0a605b08bf",
+    "reference_thresholds1.json": "d00bfcb39fd396e583e58c5a8d6822a675e7ae3ba2d90f3f93d1638348339871",
+    "reference_thresholds2.json": "3f3ef157afecf3af687352e1febf030fda1b7996a7363ab8e5f389d77d1d8c47",
+    "run_crops.py": "e6eab42818d62615c1619fa2e4320cf2471590a8c2d237ffeb5c38e58d32672d"
+  }
+}

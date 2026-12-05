@@ -1,0 +1,26 @@
+[
+  {
+    "fold": 0,
+    "actual_gpu_score_route_diff_images": 2,
+    "frozen_score_same_actual_gray_route_diff_images": 0,
+    "paths_exchanged_due_to_initial_score_ranks": [
+      "Motor/Good/015/A000_I02.png",
+      "Motor/Good/042/A000_I05.png"
+    ],
+    "off_timing_only": true
+  },
+  {
+    "fold": 1,
+    "actual_gpu_score_route_diff_images": 0,
+    "frozen_score_same_actual_gray_route_diff_images": 0,
+    "paths_exchanged_due_to_initial_score_ranks": [],
+    "off_timing_only": true
+  },
+  {
+    "fold": 2,
+    "actual_gpu_score_route_diff_images": 0,
+    "frozen_score_same_actual_gray_route_diff_images": 0,
+    "paths_exchanged_due_to_initial_score_ranks": [],
+    "off_timing_only": true
+  }
+]

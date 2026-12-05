@@ -1,0 +1,7 @@
+﻿fold,path_arm,repeat,path,initial_reference_score,actual_initial_score,initial_score_delta,initial_alarm_changed,reference_review,actual_review,review_changed,reference_final_alarm,actual_final_alarm,final_alarm_changed,candidate_geometry_changed,actual_low_score,frozen_cpu_reference_low_score,rebuilt_cpu_low_score,gpu_minus_rebuilt_cpu_low
+0,B,1,Motor/Good/015/A000_I02.png,1.0730312851592316e-06,1.0596122592687607e-06,-1.3419025890470948e-08,False,False,True,True,False,False,False,False,0.8676924190857658,0.8669909259148572,0.8669789022344021,0.0007135168513636714
+0,B,1,Motor/Good/042/A000_I05.png,5.957098437647801e-06,5.7999673117592465e-06,-1.5713112588855438e-07,False,True,False,True,False,False,False,,,,,
+0,B,2,Motor/Good/015/A000_I02.png,1.0730312851592316e-06,1.0596122592687607e-06,-1.3419025890470948e-08,False,False,True,True,False,False,False,False,0.8676924190857658,0.8669909259148572,0.8669789022344021,0.0007135168513636714
+0,B,2,Motor/Good/042/A000_I05.png,5.957098437647801e-06,5.7999673117592465e-06,-1.5713112588855438e-07,False,True,False,True,False,False,False,,,,,
+0,B,3,Motor/Good/015/A000_I02.png,1.0730312851592316e-06,1.0596122592687607e-06,-1.3419025890470948e-08,False,False,True,True,False,False,False,False,0.8676924190857658,0.8669909259148572,0.8669789022344021,0.0007135168513636714
+0,B,3,Motor/Good/042/A000_I05.png,5.957098437647801e-06,5.7999673117592465e-06,-1.5713112588855438e-07,False,True,False,True,False,False,False,,,,,
