@@ -1,0 +1,102 @@
+[
+  {
+    "kind": "false_positive",
+    "path": "test_public/good/008_shift_3.png",
+    "label": 0,
+    "score": 3.4054648876190186,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "kind": "false_positive",
+    "path": "test_public/good/008_shift_2.png",
+    "label": 0,
+    "score": 3.3623147010803223,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "kind": "false_positive",
+    "path": "test_public/good/000_shift_2.png",
+    "label": 0,
+    "score": 3.31400990486145,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "kind": "false_negative",
+    "path": "test_public/bad/003_regular.png",
+    "label": 1,
+    "score": 2.4199280738830566,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 4
+  },
+  {
+    "kind": "false_negative",
+    "path": "test_public/bad/000_regular.png",
+    "label": 1,
+    "score": 2.427625894546509,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "kind": "false_negative",
+    "path": "test_public/bad/009_overexposed.png",
+    "label": 1,
+    "score": 2.439857244491577,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 6
+  },
+  {
+    "kind": "true_positive",
+    "path": "test_public/bad/002_shift_2.png",
+    "label": 1,
+    "score": 3.503068447113037,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "kind": "true_positive",
+    "path": "test_public/bad/007_shift_2.png",
+    "label": 1,
+    "score": 3.467731475830078,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "kind": "true_negative",
+    "path": "test_public/good/000_regular.png",
+    "label": 0,
+    "score": 2.482828378677368,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "kind": "true_negative",
+    "path": "test_public/good/000_overexposed.png",
+    "label": 0,
+    "score": 2.490504026412964,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  }
+]

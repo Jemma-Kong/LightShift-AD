@@ -1,0 +1,1460 @@
+[
+  {
+    "path": "test_public/good/000_overexposed.png",
+    "label": 0,
+    "score": 2.861567974090576,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/000_regular.png",
+    "label": 0,
+    "score": 2.877002239227295,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/000_shift_1.png",
+    "label": 0,
+    "score": 3.0175957679748535,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/000_shift_2.png",
+    "label": 0,
+    "score": 3.43347430229187,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/000_shift_3.png",
+    "label": 0,
+    "score": 3.3895974159240723,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/000_underexposed.png",
+    "label": 0,
+    "score": 2.9539055824279785,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/001_overexposed.png",
+    "label": 0,
+    "score": 2.830939769744873,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/001_regular.png",
+    "label": 0,
+    "score": 2.8383092880249023,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/001_shift_1.png",
+    "label": 0,
+    "score": 2.919330596923828,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/001_shift_2.png",
+    "label": 0,
+    "score": 3.210726499557495,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/001_shift_3.png",
+    "label": 0,
+    "score": 3.073112964630127,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/001_underexposed.png",
+    "label": 0,
+    "score": 2.8590760231018066,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/002_overexposed.png",
+    "label": 0,
+    "score": 2.7796168327331543,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/002_regular.png",
+    "label": 0,
+    "score": 2.7649600505828857,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/002_shift_1.png",
+    "label": 0,
+    "score": 2.9934098720550537,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/002_shift_2.png",
+    "label": 0,
+    "score": 3.2142374515533447,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/002_shift_3.png",
+    "label": 0,
+    "score": 3.13834285736084,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/002_underexposed.png",
+    "label": 0,
+    "score": 2.7981884479522705,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/003_overexposed.png",
+    "label": 0,
+    "score": 2.7250401973724365,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/003_regular.png",
+    "label": 0,
+    "score": 2.7134878635406494,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/003_shift_1.png",
+    "label": 0,
+    "score": 2.7272725105285645,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/003_shift_2.png",
+    "label": 0,
+    "score": 2.7960431575775146,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/003_shift_3.png",
+    "label": 0,
+    "score": 2.7556393146514893,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/003_underexposed.png",
+    "label": 0,
+    "score": 2.7076525688171387,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/004_overexposed.png",
+    "label": 0,
+    "score": 2.830564022064209,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/004_regular.png",
+    "label": 0,
+    "score": 2.8339338302612305,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/004_shift_1.png",
+    "label": 0,
+    "score": 2.9666593074798584,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/004_shift_2.png",
+    "label": 0,
+    "score": 3.260822296142578,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/004_shift_3.png",
+    "label": 0,
+    "score": 3.164030075073242,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/004_underexposed.png",
+    "label": 0,
+    "score": 2.8875622749328613,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/005_overexposed.png",
+    "label": 0,
+    "score": 2.799015760421753,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/005_regular.png",
+    "label": 0,
+    "score": 2.74890398979187,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/005_shift_1.png",
+    "label": 0,
+    "score": 2.9115447998046875,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/005_shift_2.png",
+    "label": 0,
+    "score": 3.2376842498779297,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/005_shift_3.png",
+    "label": 0,
+    "score": 3.134679079055786,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/005_underexposed.png",
+    "label": 0,
+    "score": 2.8331329822540283,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/006_overexposed.png",
+    "label": 0,
+    "score": 2.5947978496551514,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/006_regular.png",
+    "label": 0,
+    "score": 2.579453945159912,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/006_shift_1.png",
+    "label": 0,
+    "score": 2.9515743255615234,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/006_shift_2.png",
+    "label": 0,
+    "score": 3.1476359367370605,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/006_shift_3.png",
+    "label": 0,
+    "score": 3.0731821060180664,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/006_underexposed.png",
+    "label": 0,
+    "score": 2.8013522624969482,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/007_overexposed.png",
+    "label": 0,
+    "score": 2.97009539604187,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/007_regular.png",
+    "label": 0,
+    "score": 2.9438095092773438,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/007_shift_1.png",
+    "label": 0,
+    "score": 2.9183144569396973,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/007_shift_2.png",
+    "label": 0,
+    "score": 3.2074968814849854,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/007_shift_3.png",
+    "label": 0,
+    "score": 3.07977032661438,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/007_underexposed.png",
+    "label": 0,
+    "score": 2.9210715293884277,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/008_overexposed.png",
+    "label": 0,
+    "score": 2.5342578887939453,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/008_regular.png",
+    "label": 0,
+    "score": 2.504927635192871,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/008_shift_1.png",
+    "label": 0,
+    "score": 2.7162513732910156,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/008_shift_2.png",
+    "label": 0,
+    "score": 3.3450331687927246,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/008_shift_3.png",
+    "label": 0,
+    "score": 3.327808380126953,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/008_underexposed.png",
+    "label": 0,
+    "score": 2.775299549102783,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/009_overexposed.png",
+    "label": 0,
+    "score": 2.5149106979370117,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/009_regular.png",
+    "label": 0,
+    "score": 2.5076353549957275,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/009_shift_1.png",
+    "label": 0,
+    "score": 2.7294068336486816,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/009_shift_2.png",
+    "label": 0,
+    "score": 3.007458209991455,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/009_shift_3.png",
+    "label": 0,
+    "score": 2.9369730949401855,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/009_underexposed.png",
+    "label": 0,
+    "score": 2.8435051441192627,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/010_overexposed.png",
+    "label": 0,
+    "score": 2.872882843017578,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/010_regular.png",
+    "label": 0,
+    "score": 2.8336329460144043,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/010_shift_1.png",
+    "label": 0,
+    "score": 2.9242777824401855,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/010_shift_2.png",
+    "label": 0,
+    "score": 3.2139365673065186,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/010_shift_3.png",
+    "label": 0,
+    "score": 3.065786361694336,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/010_underexposed.png",
+    "label": 0,
+    "score": 2.8837339878082275,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/011_overexposed.png",
+    "label": 0,
+    "score": 2.6024293899536133,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/011_regular.png",
+    "label": 0,
+    "score": 2.5737814903259277,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/011_shift_1.png",
+    "label": 0,
+    "score": 2.7984204292297363,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/011_shift_2.png",
+    "label": 0,
+    "score": 3.1765036582946777,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/011_shift_3.png",
+    "label": 0,
+    "score": 3.0763933658599854,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/good/011_underexposed.png",
+    "label": 0,
+    "score": 2.872650146484375,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/bad/000_overexposed.png",
+    "label": 1,
+    "score": 2.7076871395111084,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "path": "test_public/bad/000_regular.png",
+    "label": 1,
+    "score": 2.677961587905884,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "path": "test_public/bad/000_shift_1.png",
+    "label": 1,
+    "score": 2.803535223007202,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "path": "test_public/bad/000_shift_2.png",
+    "label": 1,
+    "score": 2.8907687664031982,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "path": "test_public/bad/000_shift_3.png",
+    "label": 1,
+    "score": 2.818946123123169,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "path": "test_public/bad/000_underexposed.png",
+    "label": 1,
+    "score": 2.8762617111206055,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "path": "test_public/bad/001_overexposed.png",
+    "label": 1,
+    "score": 2.7720022201538086,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 7
+  },
+  {
+    "path": "test_public/bad/001_regular.png",
+    "label": 1,
+    "score": 2.733184337615967,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 7
+  },
+  {
+    "path": "test_public/bad/001_shift_1.png",
+    "label": 1,
+    "score": 2.935988426208496,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 7
+  },
+  {
+    "path": "test_public/bad/001_shift_2.png",
+    "label": 1,
+    "score": 2.8262689113616943,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 7
+  },
+  {
+    "path": "test_public/bad/001_shift_3.png",
+    "label": 1,
+    "score": 2.9062087535858154,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 7
+  },
+  {
+    "path": "test_public/bad/001_underexposed.png",
+    "label": 1,
+    "score": 2.8013763427734375,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 7
+  },
+  {
+    "path": "test_public/bad/002_overexposed.png",
+    "label": 1,
+    "score": 2.5920586585998535,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/bad/002_regular.png",
+    "label": 1,
+    "score": 2.560725688934326,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/bad/002_shift_1.png",
+    "label": 1,
+    "score": 2.8198375701904297,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/bad/002_shift_2.png",
+    "label": 1,
+    "score": 3.384735107421875,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/bad/002_shift_3.png",
+    "label": 1,
+    "score": 3.3624658584594727,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/bad/002_underexposed.png",
+    "label": 1,
+    "score": 2.8847296237945557,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "path": "test_public/bad/003_overexposed.png",
+    "label": 1,
+    "score": 2.738219976425171,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 4
+  },
+  {
+    "path": "test_public/bad/003_regular.png",
+    "label": 1,
+    "score": 2.6967034339904785,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 4
+  },
+  {
+    "path": "test_public/bad/003_shift_1.png",
+    "label": 1,
+    "score": 2.87509822845459,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 4
+  },
+  {
+    "path": "test_public/bad/003_shift_2.png",
+    "label": 1,
+    "score": 3.0664448738098145,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 4
+  },
+  {
+    "path": "test_public/bad/003_shift_3.png",
+    "label": 1,
+    "score": 2.976940631866455,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 4
+  },
+  {
+    "path": "test_public/bad/003_underexposed.png",
+    "label": 1,
+    "score": 2.93228816986084,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 4
+  },
+  {
+    "path": "test_public/bad/004_overexposed.png",
+    "label": 1,
+    "score": 2.7733154296875,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 2
+  },
+  {
+    "path": "test_public/bad/004_regular.png",
+    "label": 1,
+    "score": 2.7516250610351562,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 2
+  },
+  {
+    "path": "test_public/bad/004_shift_1.png",
+    "label": 1,
+    "score": 2.814362049102783,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 2
+  },
+  {
+    "path": "test_public/bad/004_shift_2.png",
+    "label": 1,
+    "score": 3.2628283500671387,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 2
+  },
+  {
+    "path": "test_public/bad/004_shift_3.png",
+    "label": 1,
+    "score": 3.3306386470794678,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 2
+  },
+  {
+    "path": "test_public/bad/004_underexposed.png",
+    "label": 1,
+    "score": 2.7415478229522705,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 2
+  },
+  {
+    "path": "test_public/bad/005_overexposed.png",
+    "label": 1,
+    "score": 2.761993885040283,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 5
+  },
+  {
+    "path": "test_public/bad/005_regular.png",
+    "label": 1,
+    "score": 2.736661434173584,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 5
+  },
+  {
+    "path": "test_public/bad/005_shift_1.png",
+    "label": 1,
+    "score": 2.753103494644165,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 5
+  },
+  {
+    "path": "test_public/bad/005_shift_2.png",
+    "label": 1,
+    "score": 2.868124008178711,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 5
+  },
+  {
+    "path": "test_public/bad/005_shift_3.png",
+    "label": 1,
+    "score": 2.789243221282959,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 5
+  },
+  {
+    "path": "test_public/bad/005_underexposed.png",
+    "label": 1,
+    "score": 2.876776933670044,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 5
+  },
+  {
+    "path": "test_public/bad/006_overexposed.png",
+    "label": 1,
+    "score": 2.803807258605957,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 2
+  },
+  {
+    "path": "test_public/bad/006_regular.png",
+    "label": 1,
+    "score": 2.7846384048461914,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 2
+  },
+  {
+    "path": "test_public/bad/006_shift_1.png",
+    "label": 1,
+    "score": 2.9090542793273926,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 2
+  },
+  {
+    "path": "test_public/bad/006_shift_2.png",
+    "label": 1,
+    "score": 2.9127492904663086,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 2
+  },
+  {
+    "path": "test_public/bad/006_shift_3.png",
+    "label": 1,
+    "score": 2.891063690185547,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 2
+  },
+  {
+    "path": "test_public/bad/006_underexposed.png",
+    "label": 1,
+    "score": 2.8881475925445557,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 2
+  },
+  {
+    "path": "test_public/bad/007_overexposed.png",
+    "label": 1,
+    "score": 2.5495877265930176,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "path": "test_public/bad/007_regular.png",
+    "label": 1,
+    "score": 2.5269999504089355,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "path": "test_public/bad/007_shift_1.png",
+    "label": 1,
+    "score": 2.6890454292297363,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "path": "test_public/bad/007_shift_2.png",
+    "label": 1,
+    "score": 3.3787176609039307,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "path": "test_public/bad/007_shift_3.png",
+    "label": 1,
+    "score": 3.3288815021514893,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "path": "test_public/bad/007_underexposed.png",
+    "label": 1,
+    "score": 2.8179197311401367,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "path": "test_public/bad/008_overexposed.png",
+    "label": 1,
+    "score": 2.7260494232177734,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 13
+  },
+  {
+    "path": "test_public/bad/008_regular.png",
+    "label": 1,
+    "score": 2.7249302864074707,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 13
+  },
+  {
+    "path": "test_public/bad/008_shift_1.png",
+    "label": 1,
+    "score": 3.071343421936035,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 13
+  },
+  {
+    "path": "test_public/bad/008_shift_2.png",
+    "label": 1,
+    "score": 2.8513741493225098,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 13
+  },
+  {
+    "path": "test_public/bad/008_shift_3.png",
+    "label": 1,
+    "score": 3.0538249015808105,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 13
+  },
+  {
+    "path": "test_public/bad/008_underexposed.png",
+    "label": 1,
+    "score": 2.8598906993865967,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 13
+  },
+  {
+    "path": "test_public/bad/009_overexposed.png",
+    "label": 1,
+    "score": 2.8858306407928467,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 6
+  },
+  {
+    "path": "test_public/bad/009_regular.png",
+    "label": 1,
+    "score": 2.870060920715332,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 6
+  },
+  {
+    "path": "test_public/bad/009_shift_1.png",
+    "label": 1,
+    "score": 2.8831193447113037,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 6
+  },
+  {
+    "path": "test_public/bad/009_shift_2.png",
+    "label": 1,
+    "score": 3.0985493659973145,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 6
+  },
+  {
+    "path": "test_public/bad/009_shift_3.png",
+    "label": 1,
+    "score": 2.96639347076416,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 6
+  },
+  {
+    "path": "test_public/bad/009_underexposed.png",
+    "label": 1,
+    "score": 2.9267287254333496,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 6
+  },
+  {
+    "path": "test_public/bad/010_overexposed.png",
+    "label": 1,
+    "score": 2.7077836990356445,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 2
+  },
+  {
+    "path": "test_public/bad/010_regular.png",
+    "label": 1,
+    "score": 2.6915931701660156,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 2
+  },
+  {
+    "path": "test_public/bad/010_shift_1.png",
+    "label": 1,
+    "score": 2.8811593055725098,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 2
+  },
+  {
+    "path": "test_public/bad/010_shift_2.png",
+    "label": 1,
+    "score": 3.0881729125976562,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 2
+  },
+  {
+    "path": "test_public/bad/010_shift_3.png",
+    "label": 1,
+    "score": 3.0276012420654297,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 2
+  },
+  {
+    "path": "test_public/bad/010_underexposed.png",
+    "label": 1,
+    "score": 3.0551133155822754,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 2
+  },
+  {
+    "path": "test_public/bad/011_overexposed.png",
+    "label": 1,
+    "score": 2.619459390640259,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 7
+  },
+  {
+    "path": "test_public/bad/011_regular.png",
+    "label": 1,
+    "score": 2.5979726314544678,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 7
+  },
+  {
+    "path": "test_public/bad/011_shift_1.png",
+    "label": 1,
+    "score": 2.7070021629333496,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 7
+  },
+  {
+    "path": "test_public/bad/011_shift_2.png",
+    "label": 1,
+    "score": 2.633657455444336,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 7
+  },
+  {
+    "path": "test_public/bad/011_shift_3.png",
+    "label": 1,
+    "score": 2.681410312652588,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 7
+  },
+  {
+    "path": "test_public/bad/011_underexposed.png",
+    "label": 1,
+    "score": 2.819373369216919,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 7
+  },
+  {
+    "path": "test_public/bad/012_overexposed.png",
+    "label": 1,
+    "score": 2.5527138710021973,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 9
+  },
+  {
+    "path": "test_public/bad/012_regular.png",
+    "label": 1,
+    "score": 2.5398173332214355,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 9
+  },
+  {
+    "path": "test_public/bad/012_shift_1.png",
+    "label": 1,
+    "score": 2.7622647285461426,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 9
+  },
+  {
+    "path": "test_public/bad/012_shift_2.png",
+    "label": 1,
+    "score": 3.384098768234253,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 9
+  },
+  {
+    "path": "test_public/bad/012_shift_3.png",
+    "label": 1,
+    "score": 3.3165712356567383,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 9
+  },
+  {
+    "path": "test_public/bad/012_underexposed.png",
+    "label": 1,
+    "score": 2.7319283485412598,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 9
+  },
+  {
+    "path": "test_public/bad/013_overexposed.png",
+    "label": 1,
+    "score": 2.827152729034424,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 18
+  },
+  {
+    "path": "test_public/bad/013_regular.png",
+    "label": 1,
+    "score": 2.794795036315918,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 18
+  },
+  {
+    "path": "test_public/bad/013_shift_1.png",
+    "label": 1,
+    "score": 3.096252202987671,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 18
+  },
+  {
+    "path": "test_public/bad/013_shift_2.png",
+    "label": 1,
+    "score": 3.5258054733276367,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 18
+  },
+  {
+    "path": "test_public/bad/013_shift_3.png",
+    "label": 1,
+    "score": 3.537825345993042,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 18
+  },
+  {
+    "path": "test_public/bad/013_underexposed.png",
+    "label": 1,
+    "score": 2.864560604095459,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 18
+  },
+  {
+    "path": "test_public/bad/014_overexposed.png",
+    "label": 1,
+    "score": 2.8200156688690186,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "path": "test_public/bad/014_regular.png",
+    "label": 1,
+    "score": 2.7957968711853027,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "path": "test_public/bad/014_shift_1.png",
+    "label": 1,
+    "score": 2.839719772338867,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "path": "test_public/bad/014_shift_2.png",
+    "label": 1,
+    "score": 3.088442087173462,
+    "predicted": 1,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "path": "test_public/bad/014_shift_3.png",
+    "label": 1,
+    "score": 2.963953733444214,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "path": "test_public/bad/014_underexposed.png",
+    "label": 1,
+    "score": 2.924696922302246,
+    "predicted": 0,
+    "light": "unknown",
+    "scene": "unknown",
+    "positive_mask_pixels_at_256": 1
+  }
+]

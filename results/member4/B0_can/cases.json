@@ -1,0 +1,102 @@
+[
+  {
+    "kind": "false_positive",
+    "path": "test_public/good/008_shift_2.png",
+    "scene": "008",
+    "light": "shift_2",
+    "label": 0,
+    "score": 3.2008423805236816,
+    "predicted": 1,
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "kind": "false_positive",
+    "path": "test_public/good/008_shift_3.png",
+    "scene": "008",
+    "light": "shift_3",
+    "label": 0,
+    "score": 3.121102809906006,
+    "predicted": 1,
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "kind": "false_positive",
+    "path": "test_public/good/000_shift_3.png",
+    "scene": "000",
+    "light": "shift_3",
+    "label": 0,
+    "score": 2.9549973011016846,
+    "predicted": 1,
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "kind": "false_negative",
+    "path": "test_public/bad/000_regular.png",
+    "scene": "000",
+    "light": "regular",
+    "label": 1,
+    "score": 2.2727959156036377,
+    "predicted": 0,
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "kind": "false_negative",
+    "path": "test_public/bad/000_overexposed.png",
+    "scene": "000",
+    "light": "overexposed",
+    "label": 1,
+    "score": 2.296938180923462,
+    "predicted": 0,
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "kind": "false_negative",
+    "path": "test_public/bad/010_overexposed.png",
+    "scene": "010",
+    "light": "overexposed",
+    "label": 1,
+    "score": 2.29919171333313,
+    "predicted": 0,
+    "positive_mask_pixels_at_256": 2
+  },
+  {
+    "kind": "true_positive",
+    "path": "test_public/bad/002_shift_2.png",
+    "scene": "002",
+    "light": "shift_2",
+    "label": 1,
+    "score": 3.2629265785217285,
+    "predicted": 1,
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "kind": "true_positive",
+    "path": "test_public/bad/007_shift_2.png",
+    "scene": "007",
+    "light": "shift_2",
+    "label": 1,
+    "score": 3.1798923015594482,
+    "predicted": 1,
+    "positive_mask_pixels_at_256": 1
+  },
+  {
+    "kind": "true_negative",
+    "path": "test_public/good/009_regular.png",
+    "scene": "009",
+    "light": "regular",
+    "label": 0,
+    "score": 2.2695319652557373,
+    "predicted": 0,
+    "positive_mask_pixels_at_256": 0
+  },
+  {
+    "kind": "true_negative",
+    "path": "test_public/good/003_regular.png",
+    "scene": "003",
+    "light": "regular",
+    "label": 0,
+    "score": 2.299071788787842,
+    "predicted": 0,
+    "positive_mask_pixels_at_256": 0
+  }
+]
