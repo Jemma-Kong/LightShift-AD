@@ -1,0 +1,5 @@
+﻿file,img_path,comparison,change
+case_01.jpg,Motor/NG/hole_1_003/A000_I01.png,hard_vs_random,hole_reference
+case_02.jpg,Motor/NG/hole_2_011/A000_I01.png,hard_vs_random,hole_reference
+case_03.jpg,Motor/NG/hole_2_012/A000_I01.png,hard_vs_random,hole_reference
+case_04.jpg,Motor/NG/hole_2_013/A000_I01.png,hard_vs_random,hole_reference

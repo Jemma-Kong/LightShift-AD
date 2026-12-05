@@ -3,3 +3,8 @@
 *.md text eol=lf
 *.yml text eol=lf
 *.json text eol=lf
+
+# Preserve paired-RoI execution source and fixed evidence bytes.
+experiments/motor_hard_negative_20261206/** -text
+reports/motor_hard_negative_20261206/** -text
+docs/handoffs/motor_hard_negative_20261206/publication_provenance.json -text

@@ -1,0 +1,10 @@
+﻿fold,arm,threshold,normal_validation_n,rule
+0,original,0.03423977270722389,40,"normal validation max,strict>"
+0,random,0.08902592211961746,40,"normal validation max,strict>"
+0,hard,0.0826323926448822,40,"normal validation max,strict>"
+1,original,0.887141227722168,40,"normal validation max,strict>"
+1,random,0.941329300403595,40,"normal validation max,strict>"
+1,hard,0.9384392499923706,40,"normal validation max,strict>"
+2,original,0.9263316988945007,40,"normal validation max,strict>"
+2,random,0.9545079469680786,40,"normal validation max,strict>"
+2,hard,0.9466995596885681,40,"normal validation max,strict>"
