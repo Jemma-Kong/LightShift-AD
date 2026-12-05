@@ -1,0 +1,25 @@
+{
+  "start_utc": "2026-12-05T17:41:42.445099+00:00",
+  "source_commit": "23da918",
+  "source_runner_sha256": "efdc4a1e93f05a8d4e744cadd7dbb9704b8fd078836ca11edb310de022e6f466",
+  "fold_json_sha256": "0b82a07a31e50a1b30e3f1c9ea57af8bfaa3b8ad8454f19747edb7deb08821e1",
+  "study_root": "<STUDY_WORKSPACE>\\motor_unsup_20261205",
+  "fold": 2,
+  "seed": 42,
+  "torch": "2.11.0+cu130",
+  "torchvision": "0.26.0+cu130",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "cpu_threads": 6,
+  "epochs": 12,
+  "batch_size": 2,
+  "effective_fit_images": 318,
+  "trainable_parameters_by_group": {
+    "layer4": 8393728,
+    "FPN": 713728,
+    "RPN": 149519,
+    "ROI": 7483402
+  },
+  "optimizer": "Original AdamW lr0.0002, weight_decay default0.01",
+  "source_recipe_changed": false,
+  "epochs_or_checkpoints_selected_using_held": false
+}

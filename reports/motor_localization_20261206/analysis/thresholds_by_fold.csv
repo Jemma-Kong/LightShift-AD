@@ -1,0 +1,4 @@
+﻿fold,baseline_threshold,detector_threshold,rule,normal_validation_images
+0,0.007112670689821243,0.03423977270722389,"max inner-validation normal score, strict greater-than",40
+1,0.3304458260536194,0.887141227722168,"max inner-validation normal score, strict greater-than",40
+2,0.2191287726163864,0.9263316988945007,"max inner-validation normal score, strict greater-than",40

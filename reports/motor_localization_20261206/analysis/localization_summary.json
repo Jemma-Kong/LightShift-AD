@@ -1,0 +1,9 @@
+{
+  "hole_objects": 4,
+  "hole_images": 40,
+  "visible_hole_images": 39,
+  "visible_hole_baseline_detected": 29,
+  "visible_hole_detector_detected": 15,
+  "visible_hole_detector_localized": 10,
+  "interpretation": "Any above-threshold predicted box IoU>=0.5 to any GT box, per image. Not all holes/boxes covered."
+}

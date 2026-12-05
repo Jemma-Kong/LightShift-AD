@@ -1,0 +1,9 @@
+﻿file,img_path,change,localized
+case_01.jpg,Motor/NG/hole_1_003/A000_I01.png,recovered_defect,1
+case_02.jpg,Motor/NG/hole_2_011/A000_I01.png,newly_missed_defect,0
+case_03.jpg,Motor/NG/hole_2_012/A000_I01.png,newly_missed_defect,0
+case_04.jpg,Motor/Good/017/A000_I06.png,new_false_alarm,0
+case_05.jpg,Motor/Good/009/A000_I01.png,resolved_false_alarm,0
+case_06.jpg,Motor/NG/bending_1_048/A000_I03.png,missed_both,0
+case_07.jpg,Motor/NG/damage_1_005/A000_I02.png,missed_both,0
+case_08.jpg,Motor/NG/hole_2_013/A000_I01.png,detected_both,1

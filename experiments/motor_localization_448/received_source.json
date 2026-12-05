@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/Jemma-Kong/LightShift-AD",
+  "branch": "experiments/motor-localization-448",
+  "commit": "23da918",
+  "files": {
+    "detector_run.py": "efdc4a1e93f05a8d4e744cadd7dbb9704b8fd078836ca11edb310de022e6f466",
+    "fold0.json": "48fa73a4a96a0a8c1bde87c7f30e5a2e033fbe4373375d72455a77f4bf52dcf6",
+    "fold1.json": "69d6d156a9a8b307bb6500684a11dfca0445eb2cb0821d283a62b35e1ea2f4c5",
+    "fold2.json": "0b82a07a31e50a1b30e3f1c9ea57af8bfaa3b8ad8454f19747edb7deb08821e1",
+    "从这里开始.txt": "57773470eefcf2581d00bb5d131a4adfd7b0b7e815c7e92131fe24ad77f9da79",
+    "成员一GPU_448孔洞定位三折.zip": "8d30742b61a57908c20909261db9ae3ef6bd24d0c77e103a5d34bfc546507e8f"
+  }
+}

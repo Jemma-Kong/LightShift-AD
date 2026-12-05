@@ -1,0 +1,4 @@
+﻿metric,detector_minus_baseline,ci95_low,ci95_high,unit,resamples
+recall,-0.37,-0.5333333333333332,-0.20666666666666667,"class-stratified official specimen, paired; conditional on fixed threefold models",1000
+fpr,0.0,-0.02,0.02,"class-stratified official specimen, paired; conditional on fixed threefold models",1000
+balanced_accuracy,-0.18500000000000005,-0.268375,-0.10333333333333328,"class-stratified official specimen, paired; conditional on fixed threefold models",1000
