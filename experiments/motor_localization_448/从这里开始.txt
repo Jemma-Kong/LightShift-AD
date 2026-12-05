@@ -1,0 +1,7 @@
+在上次完整 Motor 环境解压。从本目录运行，替换 STUDY 为包含 data/Motor 和 weights/resnet18-f37072fd.pth 的路径。
+python detector_run.py --study-root "STUDY" --fold 0 --out det_fold0
+python detector_run.py --study-root "STUDY" --fold 1 --out det_fold1
+python detector_run.py --study-root "STUDY" --fold 2 --out det_fold2
+每个输出目录须为新目录。交回三份 held.json、val.json、thresholds.json 和运行日志，保留 detector.pt。
+目的：在 448 输入上检验加入位置监督后的整套检测方法。ResNet18 + FPN + Faster R-CNN，原始标注坐标，冻结早期骨干与 BN 统计，12 轮固定训练，批次 2，无增广。沿用既有分类器每折实际训练、内部验证、折外 ID。不可辨识缺陷图从检测训练排除，折外图像级指标全部保留。检测器架构、训练方案、监督信息和分类器不同。每模型用内部验证正常图最高分冻结报警线。
+验收：每折 200 条折外预测，共 600 条；逐折报告实际误报和漏检。单列每个孔洞实物的十灯检出数与可辨识图命中数；localized 指至少一个报警框在原图坐标与任一标注框 IoU≥0.5。观察两个方法实际误报差距。历史测试集不参与。源码已用 CPU 合成正负样本跑通前向、反向与推理，真实训练成绩由 GPU 产生。
