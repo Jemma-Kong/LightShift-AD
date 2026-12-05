@@ -1,0 +1,6 @@
+numpy==2.5.2
+scikit-learn==1.9.0
+Pillow==12.3.0
+joblib
+# Install matching torch/torchvision for your CUDA runtime separately.
+# Actual GPU run: torch2.11.0+cu130 / torchvision0.26.0+cu130.

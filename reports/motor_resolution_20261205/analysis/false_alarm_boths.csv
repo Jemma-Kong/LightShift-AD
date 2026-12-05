@@ -1,0 +1,1 @@
+﻿img_path,object_name,development_fold,illumination,defect_type,label,detectable,score_224,threshold_224,predicted_224,score_448,threshold_448,predicted_448,change,boxes_xyxy_json,smallest_box_short_side_original,smallest_box_short_side_224,smallest_box_short_side_448

@@ -1,0 +1,50 @@
+{
+  "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:26:47) [MSC v.1942 64 bit (AMD64)]",
+  "packages": {
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "numpy": "2.5.2",
+    "scikit-learn": "1.9.0",
+    "Pillow": "12.3.0"
+  },
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "wall_clock_seconds": [
+    {
+      "size": 224,
+      "fold": 0,
+      "exit_code": 0,
+      "seconds": 55.76600000000326
+    },
+    {
+      "size": 224,
+      "fold": 1,
+      "exit_code": 0,
+      "seconds": 50.4369999999908
+    },
+    {
+      "size": 224,
+      "fold": 2,
+      "exit_code": 0,
+      "seconds": 47.73500000000058
+    },
+    {
+      "size": 448,
+      "fold": 0,
+      "exit_code": 0,
+      "seconds": 68.35900000001129
+    },
+    {
+      "size": 448,
+      "fold": 1,
+      "exit_code": 0,
+      "seconds": 52.14099999998871
+    },
+    {
+      "size": 448,
+      "fold": 2,
+      "exit_code": 0,
+      "seconds": 54.687000000005355
+    }
+  ],
+  "publication": "LOCAL ONLY"
+}

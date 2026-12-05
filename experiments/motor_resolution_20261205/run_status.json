@@ -1,0 +1,38 @@
+[
+  {
+    "size": 224,
+    "fold": 0,
+    "exit_code": 0,
+    "seconds": 55.76600000000326
+  },
+  {
+    "size": 224,
+    "fold": 1,
+    "exit_code": 0,
+    "seconds": 50.4369999999908
+  },
+  {
+    "size": 224,
+    "fold": 2,
+    "exit_code": 0,
+    "seconds": 47.73500000000058
+  },
+  {
+    "size": 448,
+    "fold": 0,
+    "exit_code": 0,
+    "seconds": 68.35900000001129
+  },
+  {
+    "size": 448,
+    "fold": 1,
+    "exit_code": 0,
+    "seconds": 52.14099999998871
+  },
+  {
+    "size": 448,
+    "fold": 2,
+    "exit_code": 0,
+    "seconds": 54.687000000005355
+  }
+]

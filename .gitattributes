@@ -3,3 +3,9 @@
 *.md text eol=lf
 *.yml text eol=lf
 *.json text eol=lf
+# Preserve the exact resolution-study source and frozen CSV/JSON artifact bytes.
+experiments/motor_resolution_20261205/** -text
+experiments/motor_unsup_20261205/** -text
+experiments/motor_20261205/download_motor.py -text
+reports/motor_resolution_20261205/** -text
+docs/handoffs/motor_resolution_20261205/publication_provenance.json -text

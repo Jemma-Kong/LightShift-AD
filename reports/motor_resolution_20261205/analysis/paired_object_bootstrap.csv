@@ -1,0 +1,5 @@
+﻿metric,delta_448_minus_224,ci_95_low,ci_95_high,resamples,unit
+recall,-0.01666666666666672,-0.07674999999999998,0.033333333333333326,2000,"paired official object_name stratified by binary label; conditional on fixed fitted fold models, not a retraining uncertainty estimate"
+fpr,-0.003333333333333333,-0.02333333333333333,0.016666666666666666,2000,"paired official object_name stratified by binary label; conditional on fixed fitted fold models, not a retraining uncertainty estimate"
+balanced_accuracy,-0.00666666666666671,-0.03833333333333333,0.019999999999999907,2000,"paired official object_name stratified by binary label; conditional on fixed fitted fold models, not a retraining uncertainty estimate"
+accuracy,-0.00666666666666671,-0.03833333333333333,0.020000000000000018,2000,"paired official object_name stratified by binary label; conditional on fixed fitted fold models, not a retraining uncertainty estimate"
