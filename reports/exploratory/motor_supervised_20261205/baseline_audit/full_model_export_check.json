@@ -1,0 +1,10 @@
+{
+  "full_model_sha256": "d3e821352e063c847640c2d5c389f34531f062425abf462ff09b9e03b23b30bc",
+  "full_checkpoint_has_no_label_or_filename_lookup": true,
+  "all_frozen_stem_to_layer3_weights_equal_official_initialization": true,
+  "all_layer4_and_fc_equal_original_finetuned_checkpoint": true,
+  "fresh200_image_max_score_error": 0.0001424551010131836,
+  "score_tolerance": 0.0005,
+  "all200_decisions_match_frozen_baseline": true,
+  "passed": true
+}

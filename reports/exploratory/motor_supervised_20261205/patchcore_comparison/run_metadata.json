@@ -1,0 +1,13 @@
+{
+  "started_at": "2026-12-05T14:41:40.821669+08:00",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "torch": "2.11.0+cu130",
+  "anomalib": "2.2.0",
+  "source_sha256": "66fe7ed1c4baf323cafb0b46988159de67d8d550c48e772f6deda834c844e6f5",
+  "manifest_sha256": "dc3ce859ce99533619a5b6e26ee726b9ad291d786ea1366de6c66083ecd8ef94",
+  "ended_at": "2026-12-05T14:42:08.645798+08:00",
+  "elapsed_seconds": 27.847189499996603,
+  "fit_seconds": 10.073808000001009,
+  "cuda_peak_allocated_bytes": 518480896,
+  "exit_code": 0
+}

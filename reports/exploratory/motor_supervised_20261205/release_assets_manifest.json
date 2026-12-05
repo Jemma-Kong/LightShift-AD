@@ -1,0 +1,50 @@
+{
+  "release": "https://github.com/Jemma-Kong/LightShift-AD/releases/tag/motor-handoff-20261205",
+  "assets": [
+    {
+      "name": "full_archive_parts.json",
+      "bytes": 1127,
+      "sha256": "4bde692d1faf6692f4049111c8e1a151bac1f993055707ad9c74b1f1a0df83de"
+    },
+    {
+      "name": "join_handoff_parts.py",
+      "bytes": 687,
+      "sha256": "f737c55a5a5283e26a0627b4e464e42b8f912d9aec18a26ed5faee45fcc6607a"
+    },
+    {
+      "name": "motor_handoff_20261205_full.zip.part01",
+      "bytes": 536870912,
+      "sha256": "a9dcfcbff24f1a52fbe667f9929f7388960489297d75bb9e8995c2bb1be25ae8"
+    },
+    {
+      "name": "motor_handoff_20261205_full.zip.part02",
+      "bytes": 536870912,
+      "sha256": "87ae35c42bf9fb6e05ec99f9ab6b99f9e0bfe2d6f273eb742b364f331c84ef41"
+    },
+    {
+      "name": "motor_handoff_20261205_full.zip.part03",
+      "bytes": 536870912,
+      "sha256": "7b936aec7313510cfee9ec3424b3d245858e675bb565d1dbc99f0964d19cd003"
+    },
+    {
+      "name": "motor_handoff_20261205_full.zip.part04",
+      "bytes": 536870912,
+      "sha256": "f14a6ce3a3ee6f6ade378443427d793b32d97eb224e5c91bd1fb8d21ebba64de"
+    },
+    {
+      "name": "motor_handoff_20261205_full.zip.part05",
+      "bytes": 211815963,
+      "sha256": "f0c4fac6c4ec51edff9b41016d2fa7dd165ccf41affd2bbbd5dc37de8073f4ad"
+    },
+    {
+      "name": "motor_handoff_20261205_reading.zip",
+      "bytes": 30871811,
+      "sha256": "af9cda0cdcd11145484991a3c5e36ea4d9f894333ff40862ec3eb9e24760212b"
+    },
+    {
+      "name": "motor_supervised_baseline_20261205.zip",
+      "bytes": 53777362,
+      "sha256": "7a0b00dddb5084ed969b431201fe1e79d144b16c2eb07b6ef13454f27822087f"
+    }
+  ]
+}

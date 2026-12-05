@@ -1,0 +1,4 @@
+﻿"event","img_path","object_name","illumination","truth","global_score","routed_score","global_prediction","routed_prediction"
+"added_FP","Motor/Good/048/A000_I01.png","048","01","0","0.7159327268600464","0.8869137763977051","0","1"
+"added_FN","Motor/NG/hole_1_000/A000_I04.png","hole_1_000","04","1","0.8781007528305054","0.07286331802606583","1","0"
+"added_FN","Motor/NG/hole_1_001/A000_I04.png","hole_1_001","04","1","0.8292611241340637","0.02221374586224556","1","0"

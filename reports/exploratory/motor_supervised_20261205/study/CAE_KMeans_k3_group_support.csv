@@ -1,0 +1,4 @@
+﻿"candidate","cluster","train_label0_images","train_label0_objects","train_label1_images","train_label1_objects","validation_label0_images","validation_label0_objects","validation_label1_images","validation_label1_objects"
+"CAE_KMeans_k3","0","60","30","60","30","20","10","20","10"
+"CAE_KMeans_k3","1","179","30","192","30","60","10","67","10"
+"CAE_KMeans_k3","2","61","30","48","30","20","10","13","10"

@@ -1,0 +1,6 @@
+﻿"model","operating_rule","train_information","backbone","input_size","threshold","fp","fn","recall","fpr","balanced_accuracy","f1","auroc","ap"
+"global","validation_balanced_accuracy","normal+defect labels","ResNet18","224","0.728207916021347","5","5","0.95","0.05","0.95","0.95","0.991","0.9913907824913957"
+"CAE_KMeans_k2","validation_balanced_accuracy","normal+defect labels","ResNet18","224","0.2465323507785797","6","7","0.93","0.06","0.935","0.9346733668341709","0.9909000000000001","0.9913986056975997"
+"PatchCore","primary_validation_balanced_accuracy","normal_only; primary threshold additionally uses defect validation labels","Wide_ResNet50_2","256","1.706281840801239","46","36","0.64","0.46","0.5900000000000001","0.6095238095238096","0.6824","0.7058526881579078"
+"PatchCore","normal_only_q95_linear","normal_only training and calibration","Wide_ResNet50_2","256","1.8805028736591338","10","65","0.35","0.1","0.625","0.4827586206896552","0.6824","0.7058526881579078"
+"PatchCore","normal_only_mean_plus_3std","normal_only training and calibration","Wide_ResNet50_2","256","1.9937852821528181","1","83","0.17","0.01","0.58","0.288135593220339","0.6824","0.7058526881579078"

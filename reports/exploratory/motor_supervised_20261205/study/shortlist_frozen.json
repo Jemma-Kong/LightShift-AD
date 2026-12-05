@@ -1,0 +1,48 @@
+{
+  "frozen_at": "2026-12-05T14:10:22.979738+08:00",
+  "rule": "Unsupervised top2 K per method plus K2; label support gates only at supervised stage. Test labels unused.",
+  "shortlist": [
+    {
+      "candidate": "CAE_KMeans_k2",
+      "method": "CAE_KMeans",
+      "k": 2,
+      "viable": true,
+      "screen_score": 1.0926493406295776
+    },
+    {
+      "candidate": "CAE_KMeans_k3",
+      "method": "CAE_KMeans",
+      "k": 3,
+      "viable": true,
+      "screen_score": 0.9695421886865655
+    },
+    {
+      "candidate": "VAE_GMM_k2",
+      "method": "VAE_GMM",
+      "k": 2,
+      "viable": true,
+      "screen_score": 0.9846984148025513
+    },
+    {
+      "candidate": "VAE_GMM_k4",
+      "method": "VAE_GMM",
+      "k": 4,
+      "viable": true,
+      "screen_score": 0.9769314141501333
+    },
+    {
+      "candidate": "IDEC_k2",
+      "method": "IDEC",
+      "k": 2,
+      "viable": true,
+      "screen_score": 1.1010162234306335
+    },
+    {
+      "candidate": "IDEC_k4",
+      "method": "IDEC",
+      "k": 4,
+      "viable": true,
+      "screen_score": 0.9179698927886765
+    }
+  ]
+}
