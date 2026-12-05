@@ -36,3 +36,8 @@ python -m unittest discover -s tests -v
 can、sheet_metal、vial均已观察结果，作为探索范围。零误报不等于可靠检测；报告同时给出召回、样本量、分光照表现与资源成本。
 
 本项目许可证尚未确定，不默认授予开源复用许可。代码、数据、预训练权重分别遵循各自适用条件。
+
+
+## 2026-12-05 Motor分辨率开发对照
+
+[224/448三折完整交接](docs/handoffs/motor_resolution_20261205/README.md)：同600张原训练图的折外配对结果，224 FP3/FN14，448 FP2/FN19。448找回6张、新漏11张，不宣称分辨率提高必然带来改进。六份预测、实际代码、实物隔离审计与[模型Release](https://github.com/Jemma-Kong/LightShift-AD/releases/tag/motor-resolution-224-448-20261205)均提供；原验证/测试未参与本轮，不能与原测试95%直接比较。

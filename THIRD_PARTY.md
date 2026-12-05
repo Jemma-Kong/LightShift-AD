@@ -6,3 +6,9 @@
 - MVTec AD 2：https://www.mvtec.com/research-teaching/datasets/mvtec-ad-2 。不分发数据、案例图或掩码；Kaggle镜像尚未核实逐文件一致性。
 - reports/exploratory为组员提交的轻量配置和预测快照，文件哈希见provenance.json。
 项目代码许可证尚未确定；本记录不替代各组件、数据或权重的许可。
+
+## Motor分辨率开发对照（2026-12-05）
+- 原图/标注来自[ChengYuQi99/M2AD](https://huggingface.co/datasets/ChengYuQi99/M2AD/tree/05abc5d03167354a7ef98541236b5c0bd00abadf)，固定revision `05abc5d03167354a7ef98541236b5c0bd00abadf`；不将原始图像或完整数据归档加入Git。案例为预测后的真值标注示意，非定位模型输出。
+- ResNet18采用torchvision官方ImageNet初始化；必要预训练/微调权重仅随Release提供，上游条款各自适用。
+- 收到的run_resolution.py、开发标注和训练源码保持原内容；新增包装器只记录数据访问、协议和比较结果。
+- 这是使用缺陷标签的监督开发对照，不作为原normal-only主线改进成绩；项目许可证仍未确定。

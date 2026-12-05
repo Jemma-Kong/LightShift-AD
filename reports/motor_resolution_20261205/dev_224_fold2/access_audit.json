@@ -1,0 +1,12 @@
+{
+  "fit_function_algorithm_unchanged": true,
+  "received_runner_unmodified": true,
+  "image_opens": 1200,
+  "unique_original_train_images_read": 600,
+  "original_validation_or_test_image_reads": 0,
+  "outer_held_feature_reads_during_fit": 0,
+  "train_validation_feature_rows_read": 10000,
+  "held_inference_after_inner_threshold_freeze": true,
+  "train_validation_held_objects_disjoint": true,
+  "cache_forward_not_a_model_fit": true
+}

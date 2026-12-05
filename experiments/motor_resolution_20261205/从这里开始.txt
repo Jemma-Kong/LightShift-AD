@@ -1,0 +1,7 @@
+﻿在原完整 Motor GPU 环境运行，--study-root 指向含 experiment.py、models.py、weights、data/Motor、manifest_1000.csv 的原研究目录。先解压本包。在原环境里运行以下六条命令，把 STUDY 换成该目录路径。每次使用新输出目录，448 特征缓存每折约 0.5 GB。每折 32 个训练实物、8 个内部验证实物、20 个折外实物。只使用原训练集，不读取原验证或测试图。每个尺寸合并三份 held_predictions.csv，可得到相同 600 张图的折外预测。交回逐图结果、训练日志、配置及错误原文。不要横向比较本交叉验证与原测试 95%。开发标注 boxes_xyxy 采用原图坐标、右下边界不含；detectable=False 的缺陷保留图级真值，位置学习单列，不能当正常负样本。本包实现分辨率对照，定位检测器单独评测。
+python run_resolution.py --study-root "STUDY" --size 224 --fold 0 --out dev_224_fold0
+python run_resolution.py --study-root "STUDY" --size 224 --fold 1 --out dev_224_fold1
+python run_resolution.py --study-root "STUDY" --size 224 --fold 2 --out dev_224_fold2
+python run_resolution.py --study-root "STUDY" --size 448 --fold 0 --out dev_448_fold0
+python run_resolution.py --study-root "STUDY" --size 448 --fold 1 --out dev_448_fold1
+python run_resolution.py --study-root "STUDY" --size 448 --fold 2 --out dev_448_fold2

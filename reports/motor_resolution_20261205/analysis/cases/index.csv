@@ -1,0 +1,11 @@
+﻿file,img_path,change,enhancement
+recovered_defect_1.jpg,Motor/NG/bending_1_044/A000_I01.png,recovered_defect,none; displayed model input resized with nearest-neighbor for inspection; red ground-truth boxes added after predictions
+recovered_defect_2.jpg,Motor/NG/damage_1_005/A000_I05.png,recovered_defect,none; displayed model input resized with nearest-neighbor for inspection; red ground-truth boxes added after predictions
+newly_missed_defect_1.jpg,Motor/NG/bending_1_048/A000_I03.png,newly_missed_defect,none; displayed model input resized with nearest-neighbor for inspection; red ground-truth boxes added after predictions
+newly_missed_defect_2.jpg,Motor/NG/hole_1_003/A000_I03.png,newly_missed_defect,none; displayed model input resized with nearest-neighbor for inspection; red ground-truth boxes added after predictions
+newly_missed_defect_3.jpg,Motor/NG/hole_2_012/A000_I08.png,newly_missed_defect,none; displayed model input resized with nearest-neighbor for inspection; red ground-truth boxes added after predictions
+new_false_alarm_1.jpg,Motor/Good/009/A000_I01.png,new_false_alarm,none; displayed model input resized with nearest-neighbor for inspection; red ground-truth boxes added after predictions
+resolved_false_alarm_1.jpg,Motor/Good/047/A000_I07.png,resolved_false_alarm,none; displayed model input resized with nearest-neighbor for inspection; red ground-truth boxes added after predictions
+resolved_false_alarm_2.jpg,Motor/Good/049/A000_I07.png,resolved_false_alarm,none; displayed model input resized with nearest-neighbor for inspection; red ground-truth boxes added after predictions
+still_missed_defect_1.jpg,Motor/NG/damage_1_005/A000_I02.png,still_missed_defect,none; displayed model input resized with nearest-neighbor for inspection; red ground-truth boxes added after predictions
+still_missed_defect_2.jpg,Motor/NG/hole_1_003/A000_I01.png,still_missed_defect,none; displayed model input resized with nearest-neighbor for inspection; red ground-truth boxes added after predictions

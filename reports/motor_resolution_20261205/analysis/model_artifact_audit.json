@@ -1,0 +1,68 @@
+[
+  {
+    "size": 224,
+    "fold": 0,
+    "prefix_tensor_count": 75,
+    "frozen_prefix_exactly_equals_ImageNet": true,
+    "exported_layer4_and_fc_exactly_equal_trained_head": true,
+    "layer4_weight_delta_l2": 4.740487575531006,
+    "epochs": 35,
+    "head_sha256": "9e86090eed4bb7ee54793effd1bdc7b852c8492473e04c61514858f2cb801eaa",
+    "full_network_sha256": "bbe5060f0d8066b895174978e9e6d320929f1068ac3cb245204b6d4394ffcf20"
+  },
+  {
+    "size": 224,
+    "fold": 1,
+    "prefix_tensor_count": 75,
+    "frozen_prefix_exactly_equals_ImageNet": true,
+    "exported_layer4_and_fc_exactly_equal_trained_head": true,
+    "layer4_weight_delta_l2": 5.416843414306641,
+    "epochs": 35,
+    "head_sha256": "92d1065abaa1faf663808d36fdb28f2643bc4531a4b75cf56869e6e4e7959e53",
+    "full_network_sha256": "f5da64d0c92071f06df5ce73d6823eefec412f3bd24f631490d3500f98cf29f6"
+  },
+  {
+    "size": 224,
+    "fold": 2,
+    "prefix_tensor_count": 75,
+    "frozen_prefix_exactly_equals_ImageNet": true,
+    "exported_layer4_and_fc_exactly_equal_trained_head": true,
+    "layer4_weight_delta_l2": 3.381746768951416,
+    "epochs": 25,
+    "head_sha256": "be757b324107b249bdcd27f500b7d2b100889ee9e29f53f4287b5032352660ee",
+    "full_network_sha256": "71f1c93a99b459aee5d927de3d6d5fe833d3c994fdc0ab6c4998457d86034b4a"
+  },
+  {
+    "size": 448,
+    "fold": 0,
+    "prefix_tensor_count": 75,
+    "frozen_prefix_exactly_equals_ImageNet": true,
+    "exported_layer4_and_fc_exactly_equal_trained_head": true,
+    "layer4_weight_delta_l2": 3.3552732467651367,
+    "epochs": 35,
+    "head_sha256": "83ebae15cb84b61df9f2315c3138a7b52bcbc004fa16d4727cb4145d71c02fe0",
+    "full_network_sha256": "9f11c5d891323b2a6c7a9de9d50f2903d326886250334b62ce07e68bec96049d"
+  },
+  {
+    "size": 448,
+    "fold": 1,
+    "prefix_tensor_count": 75,
+    "frozen_prefix_exactly_equals_ImageNet": true,
+    "exported_layer4_and_fc_exactly_equal_trained_head": true,
+    "layer4_weight_delta_l2": 2.835440158843994,
+    "epochs": 13,
+    "head_sha256": "a9db61816acb5b6695d7208292f43910551d6cfa059091afd1538d0cbdf4067c",
+    "full_network_sha256": "6d923ed22dd8dd219df6b59d1eba96cfc08c8ea8ac3a32b601e827e741beccc7"
+  },
+  {
+    "size": 448,
+    "fold": 2,
+    "prefix_tensor_count": 75,
+    "frozen_prefix_exactly_equals_ImageNet": true,
+    "exported_layer4_and_fc_exactly_equal_trained_head": true,
+    "layer4_weight_delta_l2": 2.8466267585754395,
+    "epochs": 16,
+    "head_sha256": "bd139a1b3cc41da40f169f49af790b7bca219690d98ff432be9b55384fbb3068",
+    "full_network_sha256": "30df65edf92628419bc1d9b1ea476029ae8557c3620e035885b9a0cbca0b2c50"
+  }
+]

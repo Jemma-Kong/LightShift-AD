@@ -1,0 +1,7 @@
+﻿img_path,object_name,development_fold,illumination,defect_type,label,detectable,score_224,threshold_224,predicted_224,score_448,threshold_448,predicted_448,change,boxes_xyxy_json,smallest_box_short_side_original,smallest_box_short_side_224,smallest_box_short_side_448
+Motor/NG/bending_1_044/A000_I01.png,bending_1_044,0,01,bending_1,1,True,0.24432964622974396,0.5,0,0.9924744963645935,0.5,1,recovered_defect,"[[295, 342, 342, 359]]",17,3.71875,7.4375
+Motor/NG/bending_1_044/A000_I07.png,bending_1_044,0,07,bending_1,1,True,0.08169400691986084,0.5,0,0.9644086956977844,0.5,1,recovered_defect,"[[295, 342, 342, 359]]",17,3.71875,7.4375
+Motor/NG/bending_1_044/A000_I08.png,bending_1_044,0,08,bending_1,1,True,0.2328968197107315,0.5,0,0.9995878338813782,0.5,1,recovered_defect,"[[295, 342, 342, 359]]",17,3.71875,7.4375
+Motor/NG/damage_1_005/A000_I05.png,damage_1_005,2,05,damage_1,1,True,0.04891509190201759,0.15950144082307816,0,0.9592916965484619,0.26965051144361496,1,recovered_defect,"[[512, 468, 560, 525]]",48,10.5,21.0
+Motor/NG/damage_1_005/A000_I06.png,damage_1_005,2,06,damage_1,1,True,0.010092507116496563,0.15950144082307816,0,0.346555233001709,0.26965051144361496,1,recovered_defect,"[[512, 468, 560, 525]]",48,10.5,21.0
+Motor/NG/damage_1_005/A000_I07.png,damage_1_005,2,07,damage_1,1,True,0.07648171484470367,0.15950144082307816,0,0.8362864851951599,0.26965051144361496,1,recovered_defect,"[[512, 468, 560, 525]]",48,10.5,21.0
