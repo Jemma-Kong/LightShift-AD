@@ -1,0 +1,4 @@
+arm,threshold,fp,fn,visible_hole_hits
+original,0.03423977270722389,2,12,5
+random,0.08902592211961746,1,12,5
+hard,0.0826323926448822,1,12,5

@@ -1,0 +1,5 @@
+﻿object_name,fold,images,visible_images,original_detected_all,original_detected_visible,original_localized_visible,random_detected_all,random_detected_visible,random_localized_visible,hard_detected_all,hard_detected_visible,hard_localized_visible
+hole_1_003,2,10,10,10,10,5,10,10,5,10,10,5
+hole_2_011,2,10,9,0,0,0,0,0,0,0,0,0
+hole_2_012,1,10,10,0,0,0,0,0,0,0,0,0
+hole_2_013,0,10,10,5,5,5,5,5,5,5,5,5

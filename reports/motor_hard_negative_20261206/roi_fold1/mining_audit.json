@@ -1,0 +1,1282 @@
+[
+  {
+    "img_path": "Motor/Good/004/A000_I01.png",
+    "hard_score": 0.0027395046781748533,
+    "random_score": 5.3125432113339255e-15,
+    "same_box": false,
+    "hard_vector_sha256": "19f9c49b257ade83189947a0946b74160e1ca1865353a38e02ca97f923165ce9",
+    "random_vector_sha256": "215f264a0214a7fbceae492b05705dd27281a8d48a2736946cc84f649fdf948b"
+  },
+  {
+    "img_path": "Motor/Good/004/A000_I02.png",
+    "hard_score": 0.002623987849801779,
+    "random_score": 9.826590652295408e-10,
+    "same_box": false,
+    "hard_vector_sha256": "b9a593fe680385352b29effb52d13e7f092aedcbc743820f8322821bd69ec6ad",
+    "random_vector_sha256": "fea179d0b4c1fffa54377e98cf640de1cead827d2a6dd92b7b2e91951613f83e"
+  },
+  {
+    "img_path": "Motor/Good/004/A000_I03.png",
+    "hard_score": 0.0009486484341323376,
+    "random_score": 2.2398131349632422e-08,
+    "same_box": false,
+    "hard_vector_sha256": "38c0108cbccded6c3b0edcbe46694008c483758b9bd614be5c38bf8a82ebd585",
+    "random_vector_sha256": "ee0ebc0d71d37c3caf72813be1c3dc8c797c675776f7e4512b75538b4a90072b"
+  },
+  {
+    "img_path": "Motor/Good/004/A000_I04.png",
+    "hard_score": 0.0006253192550502717,
+    "random_score": 1.3332113936600186e-14,
+    "same_box": false,
+    "hard_vector_sha256": "0fe41d8389f33b5277b549a735f027e103f8c889c2ac2dbc415d7807ac3f46c2",
+    "random_vector_sha256": "d55857d573bb1630179c7a9bf6b9e80da45a438bdfdcb21bd5f97918097f21a6"
+  },
+  {
+    "img_path": "Motor/Good/004/A000_I05.png",
+    "hard_score": 0.004448210820555687,
+    "random_score": 5.222980901942176e-12,
+    "same_box": false,
+    "hard_vector_sha256": "b3f90890da728077217da78eeb46863254b91cdd8920d28d3ce8eecfcb7a9f2b",
+    "random_vector_sha256": "bf39160fe25801cc438ced067981ff9ffd841fef754f6f5c4c1d002f7a1fa916"
+  },
+  {
+    "img_path": "Motor/Good/004/A000_I06.png",
+    "hard_score": 0.002668950008228421,
+    "random_score": 7.475194508527183e-13,
+    "same_box": false,
+    "hard_vector_sha256": "6dcbbb584ddc9e1fb32222a2cba42fe13a8d9e29e8971b94b80b7a2eaaa419c3",
+    "random_vector_sha256": "2f94a86b96bbb4f90c2357c6a2439ec47281aba787542b07ce1051f88308bc53"
+  },
+  {
+    "img_path": "Motor/Good/004/A000_I07.png",
+    "hard_score": 0.10093729943037033,
+    "random_score": 6.942277308574774e-11,
+    "same_box": false,
+    "hard_vector_sha256": "8d1ee62b3f7a2cd0a26412b8999d5bfba920840c30f1b4cd9f0da47d12d84c1a",
+    "random_vector_sha256": "2aef62fadba15065c47c40798d69d36569236ecb827ce47c00aae5f01608e2f5"
+  },
+  {
+    "img_path": "Motor/Good/004/A000_I08.png",
+    "hard_score": 0.0026211170479655266,
+    "random_score": 2.3953766487699868e-12,
+    "same_box": false,
+    "hard_vector_sha256": "46921e1b6e4b0d7a52459fef077fa98f5c80f37b6b54a6e5d27728b84836ac93",
+    "random_vector_sha256": "ba53f7b7430103089c7806ea1911e6736702af11b4a08a7b96cc5e3b6208b82d"
+  },
+  {
+    "img_path": "Motor/Good/004/A000_I09.png",
+    "hard_score": 0.0008587106713093817,
+    "random_score": 4.115852623998162e-12,
+    "same_box": false,
+    "hard_vector_sha256": "ac9013cabf4d41d6dc80f5fb1c2e5558fa5ff063595e14362dee3caf4cb26744",
+    "random_vector_sha256": "27df05bcb3e52c7b0a415b6ba5246513fa077482869b582efc346148ef876c49"
+  },
+  {
+    "img_path": "Motor/Good/004/A000_I10.png",
+    "hard_score": 0.0006614500307478011,
+    "random_score": 3.943755044755193e-11,
+    "same_box": false,
+    "hard_vector_sha256": "2256b5793b481acee84fa1d52281f6a9e89324cfe70e5d9901c395fa5e63d70b",
+    "random_vector_sha256": "8351a8862b02bd7980b07771cc5de6541345fda968392e1113ce752ec6378593"
+  },
+  {
+    "img_path": "Motor/Good/015/A000_I01.png",
+    "hard_score": 0.0021042439620941877,
+    "random_score": 1.7363752961030714e-15,
+    "same_box": false,
+    "hard_vector_sha256": "d38bd38f6eb308ee8668c862832316f1cfae880a9b743a678a34094c36d42d34",
+    "random_vector_sha256": "4f20a8b2787843d70f59644f27ff339c95643518aebc5f9d49a50a520aa7655c"
+  },
+  {
+    "img_path": "Motor/Good/015/A000_I02.png",
+    "hard_score": 0.00043659048969857395,
+    "random_score": 5.115531076978219e-17,
+    "same_box": false,
+    "hard_vector_sha256": "efa44ba254dabfafe52a2cc347a6023d827bc8fcf10e5c09628b993f4a56b89b",
+    "random_vector_sha256": "96c5d84af6e4d1b49200f81ddb4931f4cd8db4ca488cf3c45367a0bca422bf66"
+  },
+  {
+    "img_path": "Motor/Good/015/A000_I03.png",
+    "hard_score": 0.01555789727717638,
+    "random_score": 1.5802814440748684e-16,
+    "same_box": false,
+    "hard_vector_sha256": "0bba207a4c9d2a678eb225406bab567c320460e645af9e1cca5ce25026ea0341",
+    "random_vector_sha256": "4e4bf4b160d14b8d32075b7c484fdf44eb3add9d54cdb8b2898c54a55f3bc29e"
+  },
+  {
+    "img_path": "Motor/Good/015/A000_I04.png",
+    "hard_score": 0.00021623025531880558,
+    "random_score": 2.70946013961729e-16,
+    "same_box": false,
+    "hard_vector_sha256": "c5a14940900fd444cc36b95892b3d337fcb3281c2de77747af44a04a79961410",
+    "random_vector_sha256": "a605d747e526c745858a5db25d01b130c87f9b000147e9e01a0ee25d43915b6e"
+  },
+  {
+    "img_path": "Motor/Good/015/A000_I05.png",
+    "hard_score": 0.001291049993596971,
+    "random_score": 2.7677640446199803e-07,
+    "same_box": false,
+    "hard_vector_sha256": "858005385d6231d2080398d44e8b4ec717aeb94126cd636512ba797515548e82",
+    "random_vector_sha256": "e7a8e1852f43858e4ff1146199bee835c2f2548ade0de34d6b74d0ecef10fe8b"
+  },
+  {
+    "img_path": "Motor/Good/015/A000_I06.png",
+    "hard_score": 0.0014567543985322118,
+    "random_score": 7.421676875807068e-17,
+    "same_box": false,
+    "hard_vector_sha256": "041f4dbf87f8067da1b3470e16bef1de8b2cc9f9fedf2b5391fa4b429cb35cc2",
+    "random_vector_sha256": "025499ca3ccee20bf0259c34968d6796192a4af3cb6ff1be29d4be8c1fce9d06"
+  },
+  {
+    "img_path": "Motor/Good/015/A000_I07.png",
+    "hard_score": 0.12507925927639008,
+    "random_score": 1.3041013602332896e-08,
+    "same_box": false,
+    "hard_vector_sha256": "d12f5c78290b47e1791b02c6486e8e7f79a0aad04ff02953be105a6edaf3963e",
+    "random_vector_sha256": "8a05bb7b5959aca7be015306b94f857c64479fc5aec3afa59d7138e49ee37912"
+  },
+  {
+    "img_path": "Motor/Good/015/A000_I08.png",
+    "hard_score": 0.0020917013753205538,
+    "random_score": 6.780086096114246e-06,
+    "same_box": false,
+    "hard_vector_sha256": "27e45b4bcf5d0f5809e63b523dd6811e8606a5e65e40907aa94d53781b6835e4",
+    "random_vector_sha256": "7d69e772b93f433ea32aa9cdd08de3508fb63c8d4369712bc7d197009166880c"
+  },
+  {
+    "img_path": "Motor/Good/015/A000_I09.png",
+    "hard_score": 0.0003808269393630326,
+    "random_score": 6.174067124220528e-08,
+    "same_box": false,
+    "hard_vector_sha256": "2acbca90b0a648221aab4848e0c1bbf5fe0f02faa970430c05bb75ab14ea0423",
+    "random_vector_sha256": "6eca613337266506fa5ff2d42d079f6f20cad58d382c29134788142751c07997"
+  },
+  {
+    "img_path": "Motor/Good/015/A000_I10.png",
+    "hard_score": 0.0005573916714638472,
+    "random_score": 1.37365296914993e-09,
+    "same_box": false,
+    "hard_vector_sha256": "4a37f584e82803248bc5bb4783d0026c3137980a06513f44ec4c1e40b8cab55d",
+    "random_vector_sha256": "e47602533ce0dd723d992cf8f1e0e6e8489d54497b13eea962280f79115d58fe"
+  },
+  {
+    "img_path": "Motor/Good/016/A000_I01.png",
+    "hard_score": 0.02443772181868553,
+    "random_score": 4.0432816816871053e-11,
+    "same_box": false,
+    "hard_vector_sha256": "9639c18ac4ff9858bba73b165e6c154c9443df49b40db2f84db8d9da0c9b7365",
+    "random_vector_sha256": "819bd5fc604279c52738730b7ad6720b459c442705f368d7c6f78eebc8d23949"
+  },
+  {
+    "img_path": "Motor/Good/016/A000_I02.png",
+    "hard_score": 0.001702339155599475,
+    "random_score": 3.0191010282065722e-12,
+    "same_box": false,
+    "hard_vector_sha256": "e1c40043d2d29af56c2ee061ca2843ea804309ffbff1838aa4aaa6149a5dddd1",
+    "random_vector_sha256": "8914d645520fb98a8057fc56e961eb24f0c424ce7539a03a7ba6029b78062bf8"
+  },
+  {
+    "img_path": "Motor/Good/016/A000_I03.png",
+    "hard_score": 0.0010417650919407606,
+    "random_score": 3.0661137911518763e-15,
+    "same_box": false,
+    "hard_vector_sha256": "e5dae05b2d96efaba1101632c9429269af4351acaedb86536d20af92430b67e7",
+    "random_vector_sha256": "27018eb510f165f505336659034f9ea1263d518830f89efb577b1dbb35f8d314"
+  },
+  {
+    "img_path": "Motor/Good/016/A000_I04.png",
+    "hard_score": 0.001576663926243782,
+    "random_score": 1.4350818439406304e-14,
+    "same_box": false,
+    "hard_vector_sha256": "e986e34042f2454257c0b53909f23511ebe1fd3e8e3519cbd1a886b0a8824852",
+    "random_vector_sha256": "5e4a928af34e73dfe0d30fa16fc56f512a0e4bb6ed608bf3c4241303ab2809c2"
+  },
+  {
+    "img_path": "Motor/Good/016/A000_I05.png",
+    "hard_score": 0.014044532552361488,
+    "random_score": 4.136893494433025e-06,
+    "same_box": false,
+    "hard_vector_sha256": "5a0b2259bd774d4594c61d7e4fb2f3c3550fbca689e5f48e966ba78176072a76",
+    "random_vector_sha256": "ea8114511a9642349b51b7b9ead88b2de0c8525d7979f0f9de87af5a58c57233"
+  },
+  {
+    "img_path": "Motor/Good/016/A000_I06.png",
+    "hard_score": 0.00497823441401124,
+    "random_score": 2.243132471489804e-14,
+    "same_box": false,
+    "hard_vector_sha256": "a590164ad46158e810d35dc6138507b0692f9fa15b6ea3080e4c3d1f4bc58e31",
+    "random_vector_sha256": "0cb5fd7e84ac49daacea0fa17c16375f76be326f2db3503bef691adf789899cd"
+  },
+  {
+    "img_path": "Motor/Good/016/A000_I07.png",
+    "hard_score": 0.12201264500617981,
+    "random_score": 4.965434072801145e-07,
+    "same_box": false,
+    "hard_vector_sha256": "7b2881bf6cb433a06c955f83dff618efcb7b5766a7dfb5104878f2b76b1caf05",
+    "random_vector_sha256": "2192af80794a92080d54e3a82c9cc26bfccba3f8157db897bdf0a7fe7f7cd6d9"
+  },
+  {
+    "img_path": "Motor/Good/016/A000_I08.png",
+    "hard_score": 0.02808845415711403,
+    "random_score": 4.00950626527701e-15,
+    "same_box": false,
+    "hard_vector_sha256": "ffe20a24902648dcefc334c2f051d63075babc297adc6fa48fc00cbfef89372a",
+    "random_vector_sha256": "492ba43721c5afc99ada1346fe2a4fc7d89a5a9b46c123976e0c38a61f218f7e"
+  },
+  {
+    "img_path": "Motor/Good/016/A000_I09.png",
+    "hard_score": 0.0026855117175728083,
+    "random_score": 9.591589336470883e-16,
+    "same_box": false,
+    "hard_vector_sha256": "7648c70bbf7affb9ce4084e14fb5a95b09888a04dbd21e63e96ec54a923a46b6",
+    "random_vector_sha256": "d9039732688d8d6d52b7cc1d5360be1311706895889181b152db8ee143889f97"
+  },
+  {
+    "img_path": "Motor/Good/016/A000_I10.png",
+    "hard_score": 0.008737302385270596,
+    "random_score": 1.884901921216627e-17,
+    "same_box": false,
+    "hard_vector_sha256": "a06036d763d2807d6655dae1affd48c0444a5f64b89a9cc9a53e64a723f58e36",
+    "random_vector_sha256": "f322d8202a0afc6a6335c0f2f3876308646aded9562e9605734f7496dd925a25"
+  },
+  {
+    "img_path": "Motor/Good/017/A000_I01.png",
+    "hard_score": 0.03544947877526283,
+    "random_score": 1.2179503011602172e-13,
+    "same_box": false,
+    "hard_vector_sha256": "2db0a67de22ce654172d8636917b58561d143304c9b1fa084fb3f312bb7e08af",
+    "random_vector_sha256": "37c5d3efa7b0330164a29434cb8cf59d6851d51d475a9454b4910377817b1c79"
+  },
+  {
+    "img_path": "Motor/Good/017/A000_I02.png",
+    "hard_score": 0.0005049434257671237,
+    "random_score": 2.5700142635636722e-17,
+    "same_box": false,
+    "hard_vector_sha256": "16ae121fb074ea2911e78fd58229008a50fc371f415b447a3f575dd14883dcaf",
+    "random_vector_sha256": "479ef337f1cc89f785b69c0a3b43d0fb398c02f90e5c6b3a87bfa9499a649274"
+  },
+  {
+    "img_path": "Motor/Good/017/A000_I03.png",
+    "hard_score": 0.016712915152311325,
+    "random_score": 9.696355940391754e-10,
+    "same_box": false,
+    "hard_vector_sha256": "f9a006c1d4620240ce3584332f974427adf299e965b692890746eabda363a90a",
+    "random_vector_sha256": "0346e9b4bd19d2c81d1bce4745265365d85ab9fcfce932521b9f49406606cb1e"
+  },
+  {
+    "img_path": "Motor/Good/017/A000_I04.png",
+    "hard_score": 0.002139199525117874,
+    "random_score": 7.251973374838416e-15,
+    "same_box": false,
+    "hard_vector_sha256": "4b3352b94bf69b08d245a2bf78b30a38a1eea8a7440811a786af6f3b0d5ebbd9",
+    "random_vector_sha256": "e511c3e3e5501272e79397e4210341d48450e3ad4b76ac843bafaf56a3eb4c89"
+  },
+  {
+    "img_path": "Motor/Good/017/A000_I05.png",
+    "hard_score": 0.0058462899178266525,
+    "random_score": 1.6011667288378727e-17,
+    "same_box": false,
+    "hard_vector_sha256": "107226099102808e67d0d07f9e7f3f58e71dabbd1ff3d842e4bea2ca726d0062",
+    "random_vector_sha256": "2bb0e26c8f5d181556179c29fcb94b44b887868ef48019d3b88bb2ae9246a08f"
+  },
+  {
+    "img_path": "Motor/Good/017/A000_I06.png",
+    "hard_score": 0.013459717854857445,
+    "random_score": 2.3443872982243513e-15,
+    "same_box": false,
+    "hard_vector_sha256": "74a8e91b17d9a44bb6a177d6b5a7df7d12b4a84c8b5fdaf682728a80fb04f557",
+    "random_vector_sha256": "be131b33d03b28344536f3c9701133227e3dcf194b1058d6560416eb9d3d1ef8"
+  },
+  {
+    "img_path": "Motor/Good/017/A000_I07.png",
+    "hard_score": 0.08690956234931946,
+    "random_score": 2.569391366336049e-10,
+    "same_box": false,
+    "hard_vector_sha256": "ef37bdde01bfdd2b726913515af85d445332e78879645cbce8d114be2896fbcd",
+    "random_vector_sha256": "19b47ea7b312796eb85ae8b374a3d2b704ea71065088b47e460d42928c882b60"
+  },
+  {
+    "img_path": "Motor/Good/017/A000_I08.png",
+    "hard_score": 0.07599109411239624,
+    "random_score": 3.2655193653308157e-14,
+    "same_box": false,
+    "hard_vector_sha256": "973ef9994e4bb586e1a0f3680ee388dc0e6eb19fde7f11cbb834ee6d76319b83",
+    "random_vector_sha256": "77b9de710c461d05bdc4a144effd39046c56666fee7757da16141674dfda3c0b"
+  },
+  {
+    "img_path": "Motor/Good/017/A000_I09.png",
+    "hard_score": 0.00047617717063985765,
+    "random_score": 6.231660876210299e-08,
+    "same_box": false,
+    "hard_vector_sha256": "0e5db092a315ab4d5c84eef4be23e5083c698a4a448f8f2a2153966c55a63c76",
+    "random_vector_sha256": "1fe3992e951911e62d675f69668ecdf16f220768bf25f2e7adf7588f746d44c7"
+  },
+  {
+    "img_path": "Motor/Good/017/A000_I10.png",
+    "hard_score": 0.0009778795065358281,
+    "random_score": 1.1487678379163923e-17,
+    "same_box": false,
+    "hard_vector_sha256": "91ce4923b420391e808ffbc9b88133f667b92dd74629efb4ba2154549ab6cac4",
+    "random_vector_sha256": "295aba737d79e4667eed5d0c617cf8508b2a55c9a68e65ce69ccbbdba01b8617"
+  },
+  {
+    "img_path": "Motor/Good/020/A000_I01.png",
+    "hard_score": 5.095116648590192e-05,
+    "random_score": 3.90209682303233e-17,
+    "same_box": false,
+    "hard_vector_sha256": "4785d8e2e2626ad2c84b3dd2938d3539e2b59353b11053a4251904fccf192f27",
+    "random_vector_sha256": "ac7c22a7013d2b03d49f7635b225a00ad69b60929d7c8bef3b6f1890edb00baa"
+  },
+  {
+    "img_path": "Motor/Good/020/A000_I02.png",
+    "hard_score": 5.340823918231763e-06,
+    "random_score": 9.003224327088638e-14,
+    "same_box": false,
+    "hard_vector_sha256": "f25d7d6a19eb900954469ea5cdcf978bdfb587b99b407821690be9af4cdedbfd",
+    "random_vector_sha256": "28a710b4b9665a8b8b4ad4d96d36606f7af738c287ad743fa18600e467fdc43c"
+  },
+  {
+    "img_path": "Motor/Good/020/A000_I03.png",
+    "hard_score": 0.0014037243090569973,
+    "random_score": 1.5095546562002773e-17,
+    "same_box": false,
+    "hard_vector_sha256": "c234b9905cbe8dd18e153b86d00de16ae3cd8edbd55cfdbf1d22c1201bb80877",
+    "random_vector_sha256": "da27ab671beebd986640930a8a0e2617e1d2ca566c9410e76fa4d1efc98fc338"
+  },
+  {
+    "img_path": "Motor/Good/020/A000_I04.png",
+    "hard_score": 0.001329911407083273,
+    "random_score": 7.99552945529879e-18,
+    "same_box": false,
+    "hard_vector_sha256": "4d9faa362e772377050b9ff06097f668541c39070e6ff5dc26119ae1dadac5b2",
+    "random_vector_sha256": "0c8e5caa859d16dca73a9d1ddd98d705b16bcfdec6dce8b06b09f51e94532ab4"
+  },
+  {
+    "img_path": "Motor/Good/020/A000_I05.png",
+    "hard_score": 0.0010376019636169076,
+    "random_score": 7.890647228496472e-14,
+    "same_box": false,
+    "hard_vector_sha256": "6988bc7a933f8f5c65ac838c00adfbbcdcb23b2dfcbbff5ef5196074f730906f",
+    "random_vector_sha256": "9f301ca82e19cd0faaee6a14209922acee725af1ba6757de38f2ca5ba8d92113"
+  },
+  {
+    "img_path": "Motor/Good/020/A000_I06.png",
+    "hard_score": 0.00020014280744362622,
+    "random_score": 4.726726232640033e-10,
+    "same_box": false,
+    "hard_vector_sha256": "6afa09eedc4c378f3f87c736c7a5edb94ff242c634518060fc57e4c1f689864e",
+    "random_vector_sha256": "ebb1978a815f4cc8385f954a668300606e8fa7e9ef128ab558ca76b06a3f63f6"
+  },
+  {
+    "img_path": "Motor/Good/020/A000_I07.png",
+    "hard_score": 0.015289444476366043,
+    "random_score": 5.216489853410167e-07,
+    "same_box": false,
+    "hard_vector_sha256": "67755f6ab508eeea346329dc6fcb6e9ff3cb2f1c3768e50e6e80bf05fd696976",
+    "random_vector_sha256": "6f3ca7c5711266e41ce996bb38ddfdf1cee403ac44f42ccdaf63f2e9f9f7734a"
+  },
+  {
+    "img_path": "Motor/Good/020/A000_I08.png",
+    "hard_score": 0.00016581696399953216,
+    "random_score": 3.0141336555799256e-17,
+    "same_box": false,
+    "hard_vector_sha256": "61b04019d00ca71bd66b993b47a251015788c24ae0933ee9fe34cbe9662f53a7",
+    "random_vector_sha256": "dbed87453d2a19c5f27e88df2eb23f4c79b82420a7491c77c2ecd19c9db279e8"
+  },
+  {
+    "img_path": "Motor/Good/020/A000_I09.png",
+    "hard_score": 2.134393434971571e-05,
+    "random_score": 1.3778169956953773e-13,
+    "same_box": false,
+    "hard_vector_sha256": "846fb5690ddc97b6b4901e21cd491567391db91be87db0a509e1f66735708843",
+    "random_vector_sha256": "5b6aa7f3e6e6686a2703d662bda0cbd559fdfc16e179204800b16b2ecb95e049"
+  },
+  {
+    "img_path": "Motor/Good/020/A000_I10.png",
+    "hard_score": 4.1055373003473505e-05,
+    "random_score": 1.3454982841863e-15,
+    "same_box": false,
+    "hard_vector_sha256": "bce5e216859f2e42d19b792314d0508e96f1b7d5ce852fd981d7f3248cfdc67c",
+    "random_vector_sha256": "69b72482a71764dfa0abe81cbd161f43d1dfc9271f01d6a7113cfe86aa4620be"
+  },
+  {
+    "img_path": "Motor/Good/021/A000_I01.png",
+    "hard_score": 1.2488242646213621e-05,
+    "random_score": 6.536773697594681e-18,
+    "same_box": false,
+    "hard_vector_sha256": "c85df5327f2409962fa871c5171330f058426249211b33fe991f3a5046548f8e",
+    "random_vector_sha256": "56f519958f4b5c69f3d385f41922c3ea5ebfb7db3f29d09bb801f4b1183b56bc"
+  },
+  {
+    "img_path": "Motor/Good/021/A000_I02.png",
+    "hard_score": 3.098261004197411e-05,
+    "random_score": 2.2872904958948226e-11,
+    "same_box": false,
+    "hard_vector_sha256": "e9f505e39a76bb234376b6d6379a651cfed83cfdfffd3f37270473530e6dfd20",
+    "random_vector_sha256": "d264d681447162ce7afa4b6c153878b4de37932121fac27ceb4f5e578eb0b151"
+  },
+  {
+    "img_path": "Motor/Good/021/A000_I03.png",
+    "hard_score": 0.0003857400733977556,
+    "random_score": 6.628543742538684e-13,
+    "same_box": false,
+    "hard_vector_sha256": "dbe915d57100fb96d24e8bfcd1aba271cc0b23b64863ca7c4972e70387513826",
+    "random_vector_sha256": "feebd921312270c10ef667070d75104ce30fc31a61249a3f238833248b614487"
+  },
+  {
+    "img_path": "Motor/Good/021/A000_I04.png",
+    "hard_score": 1.2903396964247804e-05,
+    "random_score": 6.558063232140485e-15,
+    "same_box": false,
+    "hard_vector_sha256": "6d1c6ae312cebb1b5984e2da5d8effdef5e399f020473af4ee305f72d263fca9",
+    "random_vector_sha256": "594e8e3b0c6037080c948516173bcbd0141e27f6a8102fc74bdffafa84565a8e"
+  },
+  {
+    "img_path": "Motor/Good/021/A000_I05.png",
+    "hard_score": 0.0005651141400448978,
+    "random_score": 1.0578785764048249e-10,
+    "same_box": false,
+    "hard_vector_sha256": "fa5416be2f1911ff94862d26746f6ed20dd6fc3c5be0c461bc73aadade46c9b1",
+    "random_vector_sha256": "61dc5313d95ca7c01a757c495efb1be3e7f3ecdae54637588232dad836400b5d"
+  },
+  {
+    "img_path": "Motor/Good/021/A000_I06.png",
+    "hard_score": 0.001029759761877358,
+    "random_score": 1.0925525620927162e-14,
+    "same_box": false,
+    "hard_vector_sha256": "7942ea95c2892987ac9a63ba1383eb359b6ec693bb83eae69ebc44d4c2edee87",
+    "random_vector_sha256": "679a03c755661a2e5f1edd344e6f05fb3c36942332abf806432afc00969d6e53"
+  },
+  {
+    "img_path": "Motor/Good/021/A000_I07.png",
+    "hard_score": 0.005576360039412975,
+    "random_score": 3.1511043774301584e-11,
+    "same_box": false,
+    "hard_vector_sha256": "568fef4658282cf7ae3b4a1245b56d181dca3e16d459921683969b516d8f7cc6",
+    "random_vector_sha256": "7c2d2fba537d7f603f30dc7e77ad51625b43d553ac89c3da6575d5c6ec0483e0"
+  },
+  {
+    "img_path": "Motor/Good/021/A000_I08.png",
+    "hard_score": 0.0001429268013453111,
+    "random_score": 8.983493372208707e-15,
+    "same_box": false,
+    "hard_vector_sha256": "3dd0b8e7a2fb34d653c57d779fad1ac82423c1d709a0d1bfb22ae1bb5e4ae0f7",
+    "random_vector_sha256": "ff830c14e779704d43c56d80c85a66835ea273a93b2ae5c9e4936567adf41e30"
+  },
+  {
+    "img_path": "Motor/Good/021/A000_I09.png",
+    "hard_score": 0.00025502321659587324,
+    "random_score": 1.4132626934418774e-16,
+    "same_box": false,
+    "hard_vector_sha256": "65909c75398ff9afc640797ae9f37e8f2f4bab5dcc1469873eba599e9f5f5fe4",
+    "random_vector_sha256": "728202f08b947d02486ea0cbe113cb143f0470abfed017f5412d3903476983b7"
+  },
+  {
+    "img_path": "Motor/Good/021/A000_I10.png",
+    "hard_score": 0.00013280732673592865,
+    "random_score": 2.408613359691672e-15,
+    "same_box": false,
+    "hard_vector_sha256": "f5cc8d0e03bc9052f464a1f40e03ad962b90ad3c0036d2878946818ee7599d1b",
+    "random_vector_sha256": "94c44e6aa7e65c580f74af2bc447af9104821bcf6b6dec621c6716f6ae9e57d1"
+  },
+  {
+    "img_path": "Motor/Good/023/A000_I01.png",
+    "hard_score": 0.0010971359442919493,
+    "random_score": 7.831492198601589e-19,
+    "same_box": false,
+    "hard_vector_sha256": "734a9c5c5157f716723f403a285ef184df7310ba9ef0aec603ff5d385c688dae",
+    "random_vector_sha256": "ee67cb805ab36203168cc9ed9327fda966a5e58131a01a1b2f6927a440a38770"
+  },
+  {
+    "img_path": "Motor/Good/023/A000_I02.png",
+    "hard_score": 6.0731679695891216e-05,
+    "random_score": 5.129800584313671e-08,
+    "same_box": false,
+    "hard_vector_sha256": "8590f6f3993305a3f44807df1b4e6a187f8f092930d1f029cdd8c3384cd7115c",
+    "random_vector_sha256": "f342cef14a1817376b8ef81dccb77ab9fc47145c53ec6b345ed3656147fca9e8"
+  },
+  {
+    "img_path": "Motor/Good/023/A000_I03.png",
+    "hard_score": 1.2566422810778022e-05,
+    "random_score": 1.422310097196962e-17,
+    "same_box": false,
+    "hard_vector_sha256": "ba1f875ac5b12850589c239aa8e43c730088bb1cabed16caa9e2ed8416638576",
+    "random_vector_sha256": "8c3ba816ebcc6fe184b2e9aa7089284cacc86574be15e830881e5684dce09af6"
+  },
+  {
+    "img_path": "Motor/Good/023/A000_I04.png",
+    "hard_score": 4.249048652127385e-05,
+    "random_score": 1.5579158514460179e-13,
+    "same_box": false,
+    "hard_vector_sha256": "aa3ee678374900f455050ec111fed34847e49ab90339910e35aa67a462577dec",
+    "random_vector_sha256": "f7ec8a3bdfc579efe2b6af2844aa9a962aa3c8010af75674b2786607b57a0de8"
+  },
+  {
+    "img_path": "Motor/Good/023/A000_I05.png",
+    "hard_score": 0.00031086942180991173,
+    "random_score": 1.4883668570612324e-13,
+    "same_box": false,
+    "hard_vector_sha256": "b3fda4b0616a576190ed028fdd827b2b7c35428f29ba0df17075524afecaaa8c",
+    "random_vector_sha256": "56917a81565e96f7224e3aa90a75237d1352015d141e3dfc286908e921b3d539"
+  },
+  {
+    "img_path": "Motor/Good/023/A000_I06.png",
+    "hard_score": 0.0004861638881266117,
+    "random_score": 9.411560419891885e-09,
+    "same_box": false,
+    "hard_vector_sha256": "92bf2d7e00e9db59ff02b8b8f85d2621fd7f052e527508797faebd1b5c5da5cd",
+    "random_vector_sha256": "626aba77013d112ff05b980bcda400b1dae4fcdd8fcdf4ebedf95e537cdbe7e1"
+  },
+  {
+    "img_path": "Motor/Good/023/A000_I07.png",
+    "hard_score": 0.18671110272407532,
+    "random_score": 5.464034780189309e-10,
+    "same_box": false,
+    "hard_vector_sha256": "211fa25157efa5c1bb20f6f4dd00bcf33084315d1fb6f5e5751541e768cafdb4",
+    "random_vector_sha256": "aea68d3316b905c556549b1417a1219164bc8ef4ec1a94f9138af2bc324ae288"
+  },
+  {
+    "img_path": "Motor/Good/023/A000_I08.png",
+    "hard_score": 0.0009829772170633078,
+    "random_score": 3.3376877303243035e-19,
+    "same_box": false,
+    "hard_vector_sha256": "af1f1ee52c84ee9abaf37ff1e4d7101a7a63d37e17a6e6c40940939882d5c7d9",
+    "random_vector_sha256": "b17c321aac70a856be94fa816e3c03808cad44367e0cb40e5873efa272e95822"
+  },
+  {
+    "img_path": "Motor/Good/023/A000_I09.png",
+    "hard_score": 0.0001390328980050981,
+    "random_score": 8.246472064909615e-18,
+    "same_box": false,
+    "hard_vector_sha256": "5acc8c1709cec6574549af3ac54a5a41cf67565c8d3445c088488ef21eb56eed",
+    "random_vector_sha256": "c78900fdb4b97091193a5e9ce7d4ce7cfc5f982721a696dff1142f984b9779b6"
+  },
+  {
+    "img_path": "Motor/Good/023/A000_I10.png",
+    "hard_score": 0.00013930971908848733,
+    "random_score": 1.4306968942889853e-08,
+    "same_box": false,
+    "hard_vector_sha256": "2a207c05ebb4b2c7618c164e7e669c15d32fc29b3052121890762ef769a98230",
+    "random_vector_sha256": "d257086886e9195d5601d1bd4d008ba0890da95af28dcd912323e6961560b3f0"
+  },
+  {
+    "img_path": "Motor/Good/025/A000_I01.png",
+    "hard_score": 8.662752406962682e-06,
+    "random_score": 8.301055020231915e-15,
+    "same_box": false,
+    "hard_vector_sha256": "d2391b1a929cc52c526cc44a8e1aaa8d3faf5f27cdced02a80d54b4e2a0f7523",
+    "random_vector_sha256": "927120c213102bbb7ada47a4ddf0dd78bf8c42f7edd2690ea9c40cd60662690e"
+  },
+  {
+    "img_path": "Motor/Good/025/A000_I02.png",
+    "hard_score": 8.967404028226156e-06,
+    "random_score": 6.04120567590169e-14,
+    "same_box": false,
+    "hard_vector_sha256": "ad929dc6791a49b6fbe628838702afa0af51bd2ff8979e0877b5d3815fc057f2",
+    "random_vector_sha256": "52378813e1b3d529d6b97d7a13920bf0a8ab09511cfb154f9b1cb1b75585b829"
+  },
+  {
+    "img_path": "Motor/Good/025/A000_I03.png",
+    "hard_score": 2.3430959572579013e-06,
+    "random_score": 9.059419338840191e-13,
+    "same_box": false,
+    "hard_vector_sha256": "50be0a1b25ebc57ae312ef54cd6e3d84c0c4744e2ede5bfe8336a1d89358b13e",
+    "random_vector_sha256": "ec41be7932f0b30514c1b676018a2bd5557389c7d72c2f229efb5ffdb18690bf"
+  },
+  {
+    "img_path": "Motor/Good/025/A000_I04.png",
+    "hard_score": 1.6688843970769085e-05,
+    "random_score": 6.758429536499189e-13,
+    "same_box": false,
+    "hard_vector_sha256": "4bdc5787ceed56bc0f3f626502c036cc893082154d9f44a431b958e86f605888",
+    "random_vector_sha256": "5948d2065b49ba3a9abf76addd130274f9a4d4a8be43d0ce2d707d770ae9d5f7"
+  },
+  {
+    "img_path": "Motor/Good/025/A000_I05.png",
+    "hard_score": 2.7088801289210096e-05,
+    "random_score": 2.9510138777055772e-09,
+    "same_box": false,
+    "hard_vector_sha256": "ce3b115d4c2c983bac6ce578752e2226c647405f7a4addcee3718c9edc01fdf9",
+    "random_vector_sha256": "bef991ce806bf6a7e5ecbf97e27f6c666e1b8d7b6bb5008f83b22ce2dd23d7fc"
+  },
+  {
+    "img_path": "Motor/Good/025/A000_I06.png",
+    "hard_score": 8.089939910860267e-06,
+    "random_score": 2.9716171190408147e-10,
+    "same_box": false,
+    "hard_vector_sha256": "20c4523543c93422f7fe463b51e7dd5f1747d0abfb4f0e78eeede32d369430a3",
+    "random_vector_sha256": "4f7a52149f7219c64ef1fa3bc35fd23de55de1e78e6442862a7a636ef7d80642"
+  },
+  {
+    "img_path": "Motor/Good/025/A000_I07.png",
+    "hard_score": 0.0003167269751429558,
+    "random_score": 2.8965768450461837e-08,
+    "same_box": false,
+    "hard_vector_sha256": "169d3d4e2ed8a470e0e122d17d8d9a6406f0556e101d329bcb59bc1699ed4bfc",
+    "random_vector_sha256": "de1b0f9c52d18588cad4c6b6eba2ecbcdac0fbe06ea9c51d308733c1e4621089"
+  },
+  {
+    "img_path": "Motor/Good/025/A000_I08.png",
+    "hard_score": 7.603778158227215e-06,
+    "random_score": 5.408146153129678e-11,
+    "same_box": false,
+    "hard_vector_sha256": "7682ecb17bc3e1bdff4b39b40dc497757a1b07b78fa01efaa45135340c2aa8dd",
+    "random_vector_sha256": "09564f1762a6337caba43fae602eacb1dac4fc7550bbc0df8000e1a83613fc53"
+  },
+  {
+    "img_path": "Motor/Good/025/A000_I09.png",
+    "hard_score": 9.727233191370033e-06,
+    "random_score": 1.540352284471521e-14,
+    "same_box": false,
+    "hard_vector_sha256": "6a60269ebdc62ea74eb7ff84c231e196cd9ab9e2163a20b1be350000bccf7096",
+    "random_vector_sha256": "c58e8ae0f8256ae14eae485035540a047d685d3e6d024baaf18dd32211d42d58"
+  },
+  {
+    "img_path": "Motor/Good/025/A000_I10.png",
+    "hard_score": 7.066919806675287e-06,
+    "random_score": 4.935550926288279e-11,
+    "same_box": false,
+    "hard_vector_sha256": "909dd2dc6f42a0830657ccedecd4b6d30b231ed8bc64dc18b5ed35a974e714fc",
+    "random_vector_sha256": "e332fe58aa14eef860da81c89beb1e168ebf4284d9d94b1b4bdba6933344dc8c"
+  },
+  {
+    "img_path": "Motor/Good/026/A000_I01.png",
+    "hard_score": 1.3415891771728639e-05,
+    "random_score": 1.1910529507108691e-10,
+    "same_box": false,
+    "hard_vector_sha256": "3017bf41e0f12cbf9caa9b1983d081832087b4875a5f147059cdad49ec6fccd1",
+    "random_vector_sha256": "a26769e2386c44d82190e31b9a8900dc983c6333103f9148cf6a6a3430636c31"
+  },
+  {
+    "img_path": "Motor/Good/026/A000_I02.png",
+    "hard_score": 7.278171779034892e-06,
+    "random_score": 7.382257027899186e-10,
+    "same_box": false,
+    "hard_vector_sha256": "1a23513a1eedc07a9e616a97f508760d5a7100c45b3107b7c9663086c74956cd",
+    "random_vector_sha256": "4c2361314dc34922fa42434888742246cbf7a95c73f1c991461e1832bca601f0"
+  },
+  {
+    "img_path": "Motor/Good/026/A000_I03.png",
+    "hard_score": 1.4323441973829176e-05,
+    "random_score": 5.730723273700278e-08,
+    "same_box": false,
+    "hard_vector_sha256": "638df6cdc1a25fd23d2abbd09819ac91aad10c1e25ac31a16d7b286debb67f87",
+    "random_vector_sha256": "e8ad85a3dbafd3c806df3a600e6d2e384f62e535525c8e1ccc8e141d3a42dc10"
+  },
+  {
+    "img_path": "Motor/Good/026/A000_I04.png",
+    "hard_score": 8.797907503321767e-05,
+    "random_score": 1.8310349337278837e-15,
+    "same_box": false,
+    "hard_vector_sha256": "883f0d1b3efacb08ea109f3c5bd57477c457e72a2f63a4b65e553437df667dce",
+    "random_vector_sha256": "aee6256adff6006df17e1711f2f24e23dddccc121cf439640bcecba43c8941e3"
+  },
+  {
+    "img_path": "Motor/Good/026/A000_I05.png",
+    "hard_score": 0.001135525293648243,
+    "random_score": 1.3611995645229635e-12,
+    "same_box": false,
+    "hard_vector_sha256": "cc00d7183529ff2a557090690d4f5fd2121821727be4a3c2bf012cfbf34f1d33",
+    "random_vector_sha256": "144314ff0476cffbae52304eb0db9462224cc4163b253d9cf08be9ff1ecb1673"
+  },
+  {
+    "img_path": "Motor/Good/026/A000_I06.png",
+    "hard_score": 0.0005187487695366144,
+    "random_score": 2.1721902054849807e-11,
+    "same_box": false,
+    "hard_vector_sha256": "fb4330dbcda49e47dbeb3690c210dbec5873ec7d9203423b33cdfed61e1ceafa",
+    "random_vector_sha256": "fc4c4ebc49d6bcefaf66c16f687e4fb3ec5ecf7e89e2e7beddd5ebb55684c202"
+  },
+  {
+    "img_path": "Motor/Good/026/A000_I07.png",
+    "hard_score": 0.00988744292408228,
+    "random_score": 1.5435215772185984e-08,
+    "same_box": false,
+    "hard_vector_sha256": "b6ff7799f5acb3f31494ecfcd7ddfd3823bc3f146d0dc5803af5067171644555",
+    "random_vector_sha256": "e8726e134152195e8b9290708a3f19360ffa690de5274a8c8126473eb54c2241"
+  },
+  {
+    "img_path": "Motor/Good/026/A000_I08.png",
+    "hard_score": 3.300315438536927e-05,
+    "random_score": 4.993979674239313e-10,
+    "same_box": false,
+    "hard_vector_sha256": "f80eebf2359c0f5fc90b4c97b22c80b510200fb5b89993852b2b9e0c6517f85c",
+    "random_vector_sha256": "49bf8536dbd19f0b23a01f7ecb66eea998096431868f1ec97b0b1cd7c11e61a9"
+  },
+  {
+    "img_path": "Motor/Good/026/A000_I09.png",
+    "hard_score": 3.6182314943289384e-05,
+    "random_score": 3.28859419452827e-15,
+    "same_box": false,
+    "hard_vector_sha256": "8ccb630f0da8f9fb20cb95442a26053d3957fdcfa336f3afe9f7cd1c85733a7a",
+    "random_vector_sha256": "0f5a358e2ba818aaeaa33cff0136995310bef558654d9cc629e7d934342205c9"
+  },
+  {
+    "img_path": "Motor/Good/026/A000_I10.png",
+    "hard_score": 2.1517918867175467e-05,
+    "random_score": 5.0984810123777535e-11,
+    "same_box": false,
+    "hard_vector_sha256": "b81523674ef12deae9444f24c3ed4e0483d489deed2ebf078897e4b40e012c35",
+    "random_vector_sha256": "92db2bb43ec649478cd780d3142124b3e1b31e889d62ff14c32251f26c33ba9f"
+  },
+  {
+    "img_path": "Motor/Good/027/A000_I01.png",
+    "hard_score": 0.0005766837857663631,
+    "random_score": 1.4607997970983444e-12,
+    "same_box": false,
+    "hard_vector_sha256": "7f05046f8581bd09aa991b8bb7d3bda352e6fd3a9308ec2a579af04b18c4ade2",
+    "random_vector_sha256": "c74cc24175c4e6b7a6c3e54c803c71dde0f8f87c742c47c85291efd3065bfac3"
+  },
+  {
+    "img_path": "Motor/Good/027/A000_I02.png",
+    "hard_score": 6.001513611408882e-05,
+    "random_score": 1.9044856802707955e-09,
+    "same_box": false,
+    "hard_vector_sha256": "b40cf9e77a7a9b623230aa09ced1b72ea9b631fb07147ab373b6789493dbb01e",
+    "random_vector_sha256": "da60ac5f41ac7b320041f120bab9046bf21d445c84aeb5314907939681d9b798"
+  },
+  {
+    "img_path": "Motor/Good/027/A000_I03.png",
+    "hard_score": 6.2465283008350525e-06,
+    "random_score": 5.362043274670381e-13,
+    "same_box": false,
+    "hard_vector_sha256": "5a4f3859b1d50746f0d9321d61ddb4004094e7f954e1c8b15423439a18b4e4df",
+    "random_vector_sha256": "f31baab66a0a606ce301d2efa931931e8092aa76fa300573a6baa284395794d5"
+  },
+  {
+    "img_path": "Motor/Good/027/A000_I04.png",
+    "hard_score": 6.40305552224163e-06,
+    "random_score": 1.0338858658087702e-09,
+    "same_box": false,
+    "hard_vector_sha256": "130d39360435642ea4af0d7cd4b31fa8b63383ad6e18defb8ce52baab3c94469",
+    "random_vector_sha256": "5ca96e69c8b6b9b8c059bee21cf437aac3fd91c7a829d47ab1ad7210f470476c"
+  },
+  {
+    "img_path": "Motor/Good/027/A000_I05.png",
+    "hard_score": 0.0005086127202957869,
+    "random_score": 5.848358602955628e-11,
+    "same_box": false,
+    "hard_vector_sha256": "0c9de39b74d3416024d70bdcb45b3d5fbc6be916f1e6298411c805ec47e9ed51",
+    "random_vector_sha256": "2ec8e891b04ed4019a538a135549ed48d5f8c405634368bd5fd5afbf05860b81"
+  },
+  {
+    "img_path": "Motor/Good/027/A000_I06.png",
+    "hard_score": 6.61026788293384e-05,
+    "random_score": 7.315355543546787e-10,
+    "same_box": false,
+    "hard_vector_sha256": "4442012aeb657b3deb8455097a0a13a3b5a60658424121176e5256707e2545b7",
+    "random_vector_sha256": "563c1dfd35eb3dcf49a6875c2fffe5981f92a4971ebd215ab4b59a2a3edf8330"
+  },
+  {
+    "img_path": "Motor/Good/027/A000_I07.png",
+    "hard_score": 0.0005276689771562815,
+    "random_score": 6.292839316301979e-08,
+    "same_box": false,
+    "hard_vector_sha256": "6cf20000f0a57d9a68f22f43235fba937710018ab022aba475683c1555442a8b",
+    "random_vector_sha256": "0493fed0b093083b43c0ef63bab01dd58599a518e6602bb47218c2b381a57023"
+  },
+  {
+    "img_path": "Motor/Good/027/A000_I08.png",
+    "hard_score": 3.0282652005553246e-05,
+    "random_score": 5.050371232329098e-10,
+    "same_box": false,
+    "hard_vector_sha256": "ca91d082446a79e3a3d6d3d03d49b428d2f73e329d4a5a1f6e66b67b4bb9c625",
+    "random_vector_sha256": "a6d446008079bc3d377ab8deadca5e7ce9b6b84c9ca4f04db057e99ed56bd254"
+  },
+  {
+    "img_path": "Motor/Good/027/A000_I09.png",
+    "hard_score": 1.2525301826826762e-05,
+    "random_score": 1.7168435076375665e-11,
+    "same_box": false,
+    "hard_vector_sha256": "f2ff0b4a1d001c19ca9993af2e8a71e104a7e4b2182d96481a3e582e2eaec9e1",
+    "random_vector_sha256": "92ae56e1c87b7c80d33a16495e06bcc0f5da4c9a8adf226fdca8951a01ce2135"
+  },
+  {
+    "img_path": "Motor/Good/027/A000_I10.png",
+    "hard_score": 4.892642027698457e-05,
+    "random_score": 8.539996916015133e-14,
+    "same_box": false,
+    "hard_vector_sha256": "7b282c2951f6345d0012d168931b81fb07b92561520d5fb53ad554bc6260cac7",
+    "random_vector_sha256": "5a390f35eb2e07072e2b7a9edb4161aad57488d6d9b08a4fac65bce8e1203ad8"
+  },
+  {
+    "img_path": "Motor/Good/038/A000_I01.png",
+    "hard_score": 1.7490827985966462e-06,
+    "random_score": 7.439811960940901e-11,
+    "same_box": false,
+    "hard_vector_sha256": "16641f1311d592a62cbf2ec35f7157a363dbd8ecd6b087a28f0c80ed21b7ff26",
+    "random_vector_sha256": "dda8257d91c42dd5dfd5952a6fc1d77ed09dd276157e2be9ebcc5648b80ebe4c"
+  },
+  {
+    "img_path": "Motor/Good/038/A000_I02.png",
+    "hard_score": 1.6853698525665095e-06,
+    "random_score": 1.4416049951004872e-11,
+    "same_box": false,
+    "hard_vector_sha256": "cb1c7d74fd89916b337369015c91e6182335457ae99879144163c585b1e34394",
+    "random_vector_sha256": "03d8956d4bcd43734c0e2d1ab0d303848752c19311372bca667fa7566ddd5707"
+  },
+  {
+    "img_path": "Motor/Good/038/A000_I03.png",
+    "hard_score": 1.6407672092100256e-06,
+    "random_score": 1.2954645169094281e-11,
+    "same_box": false,
+    "hard_vector_sha256": "cc7b2b3b8ea06744e0408944d427ad687c52e6532c7826fcb548486626d81ec8",
+    "random_vector_sha256": "2f1cf8395ca67fa16194e0dac274ba5647ad6ac13c77807f5d0c0b72b158900b"
+  },
+  {
+    "img_path": "Motor/Good/038/A000_I04.png",
+    "hard_score": 6.692217198178696e-07,
+    "random_score": 1.4434196060619797e-09,
+    "same_box": false,
+    "hard_vector_sha256": "4ca100214129611472fba6a1007c2826d42a69c94179081a4042893fb8b5f1cb",
+    "random_vector_sha256": "ffb3d223b81b219d6b4245faaa03c129511fde6bb3e9131ed2800b8a6593dfdb"
+  },
+  {
+    "img_path": "Motor/Good/038/A000_I05.png",
+    "hard_score": 5.831680937262718e-06,
+    "random_score": 1.4164074427225337e-11,
+    "same_box": false,
+    "hard_vector_sha256": "8fd261476636b2dfff4b2821433667eda78d61380b7fd54f2a95d49821f3f5d0",
+    "random_vector_sha256": "0d32b5e6fbab20669262e5623be7629f98308a54a8dc22d09015588e9a56da06"
+  },
+  {
+    "img_path": "Motor/Good/038/A000_I06.png",
+    "hard_score": 6.323403340502409e-06,
+    "random_score": 7.74523782783032e-13,
+    "same_box": false,
+    "hard_vector_sha256": "6b130cec632b58606af059ab77806b57265aee7bddc33a8935f78bd0c58bf07b",
+    "random_vector_sha256": "e80dabdd43cc80c31a4c1b3f093f9f6d8dc2da864194c7a857d572b37b27a8a7"
+  },
+  {
+    "img_path": "Motor/Good/038/A000_I07.png",
+    "hard_score": 0.0011914174538105726,
+    "random_score": 3.072938126180702e-09,
+    "same_box": false,
+    "hard_vector_sha256": "c902dd8ad30856fee45a8e8dc3bd46a266be89f2091a6f7e2a28765e76c3a00a",
+    "random_vector_sha256": "b51d65ee963314040813cc193287b470e059e0679d389f9a562fb0a0c968f27b"
+  },
+  {
+    "img_path": "Motor/Good/038/A000_I08.png",
+    "hard_score": 1.586041798873339e-05,
+    "random_score": 1.5834034116420787e-13,
+    "same_box": false,
+    "hard_vector_sha256": "8a808e3fe760b160cd8c998ba321040486e4bfacaa786b22d437d7cf22bd4b82",
+    "random_vector_sha256": "222208db8c26e72550998729c2f23b63cdf30649e57ef6fb7d65d2e395744a8c"
+  },
+  {
+    "img_path": "Motor/Good/038/A000_I09.png",
+    "hard_score": 2.448761506457231e-06,
+    "random_score": 3.856121644219002e-09,
+    "same_box": false,
+    "hard_vector_sha256": "b3b52fad6a3735bc7ae11818da54966e809bcc4599ad4f98402f3c2c1d905bb9",
+    "random_vector_sha256": "f8f4f0698b1c46599cef291ac65a248796f642c96711471c42568e3a344a35aa"
+  },
+  {
+    "img_path": "Motor/Good/038/A000_I10.png",
+    "hard_score": 3.482858801362454e-06,
+    "random_score": 1.731322377129807e-11,
+    "same_box": false,
+    "hard_vector_sha256": "6f852bbf0bc4f3edfa3abf244134003bb63bed1537123b2c23fefd4ef31bc91d",
+    "random_vector_sha256": "cbc47d624d1396c5d6b3c08a952fbd4ddf969a1a8404f6fc19b49b3a58020c14"
+  },
+  {
+    "img_path": "Motor/Good/039/A000_I01.png",
+    "hard_score": 2.7560361559153534e-05,
+    "random_score": 1.5501996908362514e-10,
+    "same_box": false,
+    "hard_vector_sha256": "951e71afd60223e22eca6a7d440d1330f989448a67eb005158f63a713b9330ff",
+    "random_vector_sha256": "da00d82a54cdbad93259d5e59a8e6e8dae366ebc25de0aed10754aa1e86f587f"
+  },
+  {
+    "img_path": "Motor/Good/039/A000_I02.png",
+    "hard_score": 7.65888671594439e-06,
+    "random_score": 1.7542902686074058e-09,
+    "same_box": false,
+    "hard_vector_sha256": "a574a586ec8fb418a696740a9c3b5dbe04144eba77b479b62d408206bbc80a05",
+    "random_vector_sha256": "2b89d5b7150f79b4a80fa4dc7a4b4624b9eccbfd196e22acca5333c10c6a62a8"
+  },
+  {
+    "img_path": "Motor/Good/039/A000_I03.png",
+    "hard_score": 2.987236030094209e-06,
+    "random_score": 1.2990845378590965e-11,
+    "same_box": false,
+    "hard_vector_sha256": "005310204d310a66c072ba8ccfb11cfb1dc3d4ef4b33d58e187edd3335613c07",
+    "random_vector_sha256": "30c6d1dcc68026ca3ad9553d8dab0a661914fbbd5d0b509c3c14f34d75fbde9d"
+  },
+  {
+    "img_path": "Motor/Good/039/A000_I04.png",
+    "hard_score": 7.008074476289039e-07,
+    "random_score": 8.261878160775726e-12,
+    "same_box": false,
+    "hard_vector_sha256": "681d2938b798ba66e4bcc4ccf1251df07f6b3328a3170bc1fd2d0994198622ef",
+    "random_vector_sha256": "7b37484d8d1ca79f7aada83d40c404ed67338bb24af302f65af1d5492444bb98"
+  },
+  {
+    "img_path": "Motor/Good/039/A000_I05.png",
+    "hard_score": 1.4423972970689647e-05,
+    "random_score": 8.328099321275317e-10,
+    "same_box": false,
+    "hard_vector_sha256": "8641d6edd21e77500367bbf9f257345f1be37d0757012140a111883460e88d07",
+    "random_vector_sha256": "0d870d76c15d6889f71780ebf9d8f1ea594e0969fadadf59071790a8c7f30e5f"
+  },
+  {
+    "img_path": "Motor/Good/039/A000_I06.png",
+    "hard_score": 1.0746477528300602e-05,
+    "random_score": 1.2775647206808571e-10,
+    "same_box": false,
+    "hard_vector_sha256": "130036bc9b59211cfd4d22e090c2e947cb07e55c3ae3fe45cf7142bab6911a9c",
+    "random_vector_sha256": "0c2e34e47d734b00a90b536eda67c5d162ea8cd80010a11f07719e5fb1af30aa"
+  },
+  {
+    "img_path": "Motor/Good/039/A000_I07.png",
+    "hard_score": 0.00028727995231747627,
+    "random_score": 8.46215264527217e-10,
+    "same_box": false,
+    "hard_vector_sha256": "1e29f4ed30f2bea69bcb854189b31ffe4529d04a84071d142d7a61d377be6b25",
+    "random_vector_sha256": "8d1cea427b9a5b3fee24ba6f4a744885e7085a65c5536ce36e05c164c0f7bcfd"
+  },
+  {
+    "img_path": "Motor/Good/039/A000_I08.png",
+    "hard_score": 2.3392927687382326e-05,
+    "random_score": 1.9645129611944867e-07,
+    "same_box": false,
+    "hard_vector_sha256": "90354bfe17de54f726d31d34bb3e70248e15861c59c1251c44df4c6e7bda2201",
+    "random_vector_sha256": "965fabef9e889cf8e7af248b7379be7f4f81bc7fe0b2852aba9ac99e1cf87f7e"
+  },
+  {
+    "img_path": "Motor/Good/039/A000_I09.png",
+    "hard_score": 0.00014127053145784885,
+    "random_score": 1.8561044923259828e-09,
+    "same_box": false,
+    "hard_vector_sha256": "407fe0a4757875777df6ad77a1e3dc5d4ab175193f3ec5611e91510938239a2d",
+    "random_vector_sha256": "36b56270d2b95a4b9b7471c86ec70c0fa2d84c9173b460f11060e92a32f05006"
+  },
+  {
+    "img_path": "Motor/Good/039/A000_I10.png",
+    "hard_score": 4.8368980060331523e-05,
+    "random_score": 1.3453712423082067e-28,
+    "same_box": false,
+    "hard_vector_sha256": "729f25dadc16450bd3f3cb645b853d0fd9fd01e1b0f3cae8be0d4fbb46405bbe",
+    "random_vector_sha256": "b7b7ddf9f9f3986427ddba4a60494c3a59f488dea4434ef9c79c1b0285024348"
+  },
+  {
+    "img_path": "Motor/Good/041/A000_I01.png",
+    "hard_score": 1.0590852980385534e-05,
+    "random_score": 2.08362785358851e-10,
+    "same_box": false,
+    "hard_vector_sha256": "5205cd3ee7ec917f83823981d0db2ec4ad45c1073a98180170e32aa2b8c47426",
+    "random_vector_sha256": "1783368cfe36e78c10b803df100d1ee1cc60879e1a4a463e883693f87c2d0445"
+  },
+  {
+    "img_path": "Motor/Good/041/A000_I02.png",
+    "hard_score": 1.9870931282639503e-06,
+    "random_score": 8.934218365119762e-10,
+    "same_box": false,
+    "hard_vector_sha256": "4795ee340e0699e01846c69ba5de1d4432ae03477bcf2e779e3ed67ccc606360",
+    "random_vector_sha256": "0f5fbaf4f694c740cb7f0cd6c75c78cac21877c000c3bd137254f4eb23aeb987"
+  },
+  {
+    "img_path": "Motor/Good/041/A000_I03.png",
+    "hard_score": 5.045031684858259e-06,
+    "random_score": 1.3397569512130225e-11,
+    "same_box": false,
+    "hard_vector_sha256": "d2b35fbe0e83548bc69513c6fddfb2ecee4bda25f170edadd0766aa9b378fa00",
+    "random_vector_sha256": "9431f5665a5dddd5f61f73ad61c97d08f69744e660c9fe8b9c822c4929d6f84f"
+  },
+  {
+    "img_path": "Motor/Good/041/A000_I04.png",
+    "hard_score": 2.0324459626408498e-07,
+    "random_score": 1.6751652842650344e-10,
+    "same_box": false,
+    "hard_vector_sha256": "83d395f591087667e5f1961f80cd33d6b69c12f40f6fb8eaaefad2e89b9d13b5",
+    "random_vector_sha256": "1f6718ed675f8b9c6695ffb5dd4107cb5a28d93f99b270c0c8af7fd44edc11b4"
+  },
+  {
+    "img_path": "Motor/Good/041/A000_I05.png",
+    "hard_score": 3.5971210309071466e-05,
+    "random_score": 3.76272494065355e-12,
+    "same_box": false,
+    "hard_vector_sha256": "3dc274360e031febcd73b6f2df127c33a569be2a71cbdc3d235ed66f2c4bad0b",
+    "random_vector_sha256": "08d0226dbfb52ad2159405bd670b0c8f96e9937e90333f9a68e12f3e93ecb727"
+  },
+  {
+    "img_path": "Motor/Good/041/A000_I06.png",
+    "hard_score": 1.0622058653098065e-05,
+    "random_score": 6.020480338223e-13,
+    "same_box": false,
+    "hard_vector_sha256": "cca33bacf0c8110781d2f7e727f4d34fa425b35bcb6ff52d440dca918a80f403",
+    "random_vector_sha256": "4a0ee813374aab3d5bda13a6f4f26d8c7436449688c18e7c6da914b4646d164f"
+  },
+  {
+    "img_path": "Motor/Good/041/A000_I07.png",
+    "hard_score": 0.0003585540398489684,
+    "random_score": 3.821941430004472e-09,
+    "same_box": false,
+    "hard_vector_sha256": "450bf53b3a317617f632960288afad242de1927e64544e0ab41d4302d5b589fd",
+    "random_vector_sha256": "af2e1b52a2d8fe247a1532112df2b34756dd880ba369ad3027edcb20861bb8b9"
+  },
+  {
+    "img_path": "Motor/Good/041/A000_I08.png",
+    "hard_score": 8.038375199248549e-06,
+    "random_score": 1.0721967313997993e-08,
+    "same_box": false,
+    "hard_vector_sha256": "a3a1d28f27199dff96fecaed360b4ce172e35fa3e74c6b5a0b7f570dce2de067",
+    "random_vector_sha256": "9e552e94f7cf98b4d9b86a6e8ba51672755ccdc5d49b26c9bc21bbb6c3deb132"
+  },
+  {
+    "img_path": "Motor/Good/041/A000_I09.png",
+    "hard_score": 3.408742031751899e-06,
+    "random_score": 3.852043684027251e-12,
+    "same_box": false,
+    "hard_vector_sha256": "62edfaccf7611cff65c09d874a57bb48443a78e3d7114b9660dde2ef8391168a",
+    "random_vector_sha256": "2e79ec80de58a1806495d3a4f9ea14010b23ff86dc1ee270ab0c622cf9f17649"
+  },
+  {
+    "img_path": "Motor/Good/041/A000_I10.png",
+    "hard_score": 5.52608889847761e-06,
+    "random_score": 9.284491578331888e-12,
+    "same_box": false,
+    "hard_vector_sha256": "fec83cb93cc43e40fcb1e399f18fb647ed4efbe64a1f028befdf0218e22d85c0",
+    "random_vector_sha256": "fff0a65a2cacc317f63af31070efc5406e331e03755201b5ce1c664ea75061d8"
+  },
+  {
+    "img_path": "Motor/Good/042/A000_I01.png",
+    "hard_score": 0.0024158277083188295,
+    "random_score": 9.930729572005248e-10,
+    "same_box": false,
+    "hard_vector_sha256": "c3cdcf59b30e6367c7b59d5a508c6808bc75c7e633f68d75aa06b3dd1a339092",
+    "random_vector_sha256": "47532225d6f735df93ae5cb1b733862f60ed10af57e99bd0b95401aaef83f38e"
+  },
+  {
+    "img_path": "Motor/Good/042/A000_I02.png",
+    "hard_score": 1.4984452718636021e-05,
+    "random_score": 1.1009495398672797e-10,
+    "same_box": false,
+    "hard_vector_sha256": "005ebd85458c57df6c2418e870a05b3e20a049db3083ec475fded47deeecb9a5",
+    "random_vector_sha256": "098c9606740ce7bc2087fb1b244fbc885b285d9bc20d70a42343d6f5f0d61fd9"
+  },
+  {
+    "img_path": "Motor/Good/042/A000_I03.png",
+    "hard_score": 3.309258772787871e-06,
+    "random_score": 4.600726910553021e-08,
+    "same_box": false,
+    "hard_vector_sha256": "06712b396c81eb19799b78b8402859f0742390d9f8a85d7aa537d60c465bb142",
+    "random_vector_sha256": "7edd85fd2dd3526d9333b5421e3f86f48e99b177a379b2f4f775ff59411f20fc"
+  },
+  {
+    "img_path": "Motor/Good/042/A000_I04.png",
+    "hard_score": 2.2050069674151018e-05,
+    "random_score": 3.042781651640958e-11,
+    "same_box": false,
+    "hard_vector_sha256": "2614959d66c4c79dd08b3b90c37a060cccb75837590468bc16f3c73f5ee7c8b8",
+    "random_vector_sha256": "8be626610f3a2d5c858eb6c433537703eb71f27cc64b797e6ace9d154b98dfe5"
+  },
+  {
+    "img_path": "Motor/Good/042/A000_I05.png",
+    "hard_score": 0.00032319946330972016,
+    "random_score": 1.1988831151790724e-12,
+    "same_box": false,
+    "hard_vector_sha256": "6fc86e8618a4338597f5d26ff59770b560322c51d110ad898dd25b5d8ae91f99",
+    "random_vector_sha256": "9f0cf9c8e212f2c51d4e503b61dbf16d53c1045a7769f2f8a6e470b03ec8eba7"
+  },
+  {
+    "img_path": "Motor/Good/042/A000_I06.png",
+    "hard_score": 0.00030240032356232405,
+    "random_score": 3.430513859092876e-11,
+    "same_box": false,
+    "hard_vector_sha256": "022630698e5ea07be996f86cb508010c461db1cb70567d3edb3ab49a7e9ffae5",
+    "random_vector_sha256": "0210f5045ab9f7d385e6186ed3e60649406c1fe3d85e98c59f4fa45afa460938"
+  },
+  {
+    "img_path": "Motor/Good/042/A000_I07.png",
+    "hard_score": 0.0007687550969421864,
+    "random_score": 3.6320941809719898e-09,
+    "same_box": false,
+    "hard_vector_sha256": "70bb5e9f85aa74fb987734a4f1ff9d761c05fda5511955aaa24ec8bad8248e17",
+    "random_vector_sha256": "91d0ddad3076fcf655537541d4042dd881caba2882bcd035045212cfcb167b0e"
+  },
+  {
+    "img_path": "Motor/Good/042/A000_I08.png",
+    "hard_score": 0.0040742941200733185,
+    "random_score": 4.178051682401929e-09,
+    "same_box": false,
+    "hard_vector_sha256": "34bc795acb1a2db819f698052edff798dc9b3e8e46892a09840a40ac76931add",
+    "random_vector_sha256": "783244d10ad808b063bf4699dcbe9510c7529c753d93fca6258c54c5e0935960"
+  },
+  {
+    "img_path": "Motor/Good/042/A000_I09.png",
+    "hard_score": 0.00019217070075683296,
+    "random_score": 1.5302693140428758e-11,
+    "same_box": false,
+    "hard_vector_sha256": "dd07af440c98b0ba1c13b965532a5d3d1c73e68040f7c79e6b76f4c388b4ba2d",
+    "random_vector_sha256": "dd4afcad1e872e1b04215c94a29d37883e066faaed6e062b83349313287fe60e"
+  },
+  {
+    "img_path": "Motor/Good/042/A000_I10.png",
+    "hard_score": 9.025361941894516e-05,
+    "random_score": 3.0179897209797746e-12,
+    "same_box": false,
+    "hard_vector_sha256": "9e32ab449dc23da1bbd9284640b2a70eb00f32a01fbc9383294d1a13bc551a8d",
+    "random_vector_sha256": "7db0753b7738be347f22d90c447a864b8647ea8181ce3cb5dc22a2b417e01646"
+  },
+  {
+    "img_path": "Motor/Good/047/A000_I01.png",
+    "hard_score": 9.978572961699683e-06,
+    "random_score": 3.105043132334284e-12,
+    "same_box": false,
+    "hard_vector_sha256": "62b760ab94b54ff42d0dd271d707c90b1d55de44b3de012e58cb13a1352ee29f",
+    "random_vector_sha256": "cacfec8ee19ebc2752d229fe4ce9190c8aa09c499bbc30544c3a4e8286f6bacb"
+  },
+  {
+    "img_path": "Motor/Good/047/A000_I02.png",
+    "hard_score": 9.893670949168154e-07,
+    "random_score": 3.154802807880941e-11,
+    "same_box": false,
+    "hard_vector_sha256": "f959d872f328f836b5cff9726d8292036d72374b4a1c4a3b3a6df796a7bfa5d2",
+    "random_vector_sha256": "0340a07bb3428ce0eb86ddab5632329eb5fc6491fc187db6007fe5c8d6c0f27c"
+  },
+  {
+    "img_path": "Motor/Good/047/A000_I03.png",
+    "hard_score": 8.8021415649564e-06,
+    "random_score": 3.7755666648653374e-11,
+    "same_box": false,
+    "hard_vector_sha256": "79ecadf2ebb239bd6577d1cfd2ba3e531f8290adfbed19eb5c6a9aadedb262a3",
+    "random_vector_sha256": "03d106725dff964ec8c5aca896e70a4e765bd0e851391fa3dd1670cf9f7d389a"
+  },
+  {
+    "img_path": "Motor/Good/047/A000_I04.png",
+    "hard_score": 1.043470638251165e-05,
+    "random_score": 5.417455980344377e-12,
+    "same_box": false,
+    "hard_vector_sha256": "136842c4c980d969b0291a6a0d9d62745ca0ebd067f369d9eb495617392253a5",
+    "random_vector_sha256": "a2bb7cc6473be2a000b89de1e9ec86bac457059b4d40cf99614dceb769ef10f1"
+  },
+  {
+    "img_path": "Motor/Good/047/A000_I05.png",
+    "hard_score": 0.0001938993518706411,
+    "random_score": 8.431895182070548e-10,
+    "same_box": false,
+    "hard_vector_sha256": "4a22c80b50dabdf6b6e5120be92d55cdee3783082f83ac1908bfc33b169faf7d",
+    "random_vector_sha256": "d2c6d2c41c8f58d33db79d21275a7ec19985a413e9b3fcd1b3ec0a8c6272a282"
+  },
+  {
+    "img_path": "Motor/Good/047/A000_I06.png",
+    "hard_score": 7.153843762353063e-05,
+    "random_score": 4.385635604675642e-11,
+    "same_box": false,
+    "hard_vector_sha256": "31f50a85efa9000ff33ef0c70701f1dea07adcb02d5a12d60f7313c128b1642e",
+    "random_vector_sha256": "425403a4534b6b9e40bceafe2279e563dd31d1e4656204f2ae53c0ab08f1fe6a"
+  },
+  {
+    "img_path": "Motor/Good/047/A000_I07.png",
+    "hard_score": 0.0021654735319316387,
+    "random_score": 1.1656212106636588e-10,
+    "same_box": false,
+    "hard_vector_sha256": "bb9f841766d395978f581399bb6b1bd047d7afd06a98f2a71b55a9ed14582f9a",
+    "random_vector_sha256": "6a42c09f14bb0031f2a697cde9b004d64d2d7fc0cfc90a8b585dd018acab4497"
+  },
+  {
+    "img_path": "Motor/Good/047/A000_I08.png",
+    "hard_score": 9.758113446878269e-05,
+    "random_score": 1.2822060080353026e-09,
+    "same_box": false,
+    "hard_vector_sha256": "611254768defb267e0757efeeec0d89d7e80b62f331340d13cd00cdf7db78808",
+    "random_vector_sha256": "5aeb8fd4d6be2526af5da3958f31e96672d7dd6455ff246ade081df6221227c3"
+  },
+  {
+    "img_path": "Motor/Good/047/A000_I09.png",
+    "hard_score": 1.0970917173835915e-05,
+    "random_score": 2.7207487374170114e-09,
+    "same_box": false,
+    "hard_vector_sha256": "b537b7c77663b130cb4270f053eb6fba30dd7f8dbda58bf5d3e8edcd2664232e",
+    "random_vector_sha256": "1970bf9b7fb4de9c429968c87449054c745405f09019afb597a29c0d7ec96eaf"
+  },
+  {
+    "img_path": "Motor/Good/047/A000_I10.png",
+    "hard_score": 1.3441685041470919e-05,
+    "random_score": 2.5636060657120707e-13,
+    "same_box": false,
+    "hard_vector_sha256": "319a2717ca5cecb36ddb5e7dac3ee97c69721149f03df158863f4b03474079fe",
+    "random_vector_sha256": "c68ae86572e13731e4d3c5734990a36b672937801fbd39ba16ccc575b0c2688a"
+  },
+  {
+    "img_path": "Motor/Good/049/A000_I01.png",
+    "hard_score": 1.1725072909030132e-05,
+    "random_score": 6.77110006518794e-13,
+    "same_box": false,
+    "hard_vector_sha256": "3c165c9040ef06b476677067324fcb94dba77571975848854eb1461aea261315",
+    "random_vector_sha256": "f0c407040b7d0c89d04ad21b21eb5e4de00de85134bc654b19756bb92387a66a"
+  },
+  {
+    "img_path": "Motor/Good/049/A000_I02.png",
+    "hard_score": 2.6934036213788204e-05,
+    "random_score": 2.6459941009082666e-12,
+    "same_box": false,
+    "hard_vector_sha256": "17635b9c812cddd30869dba7e7e7c11ee7dbc5783312f0f6e4921b23fd77c15e",
+    "random_vector_sha256": "44f01d4fe3fc998b9db384fc605b413208118fe695aa721b3d78653aa45ecb4b"
+  },
+  {
+    "img_path": "Motor/Good/049/A000_I03.png",
+    "hard_score": 9.85304268397158e-06,
+    "random_score": 4.046653290235014e-11,
+    "same_box": false,
+    "hard_vector_sha256": "da2d4794db2ac402f266d9519b5cf2990af0e94c181378a68e99d8c8aa07bc43",
+    "random_vector_sha256": "7233d4f28761f2c5ac5760aeeb57414ef64641b039e448507b516c3c72e7ca1a"
+  },
+  {
+    "img_path": "Motor/Good/049/A000_I04.png",
+    "hard_score": 0.0002912950876634568,
+    "random_score": 1.9623001001889406e-09,
+    "same_box": false,
+    "hard_vector_sha256": "d6ac06401010da9b00f310cc978477bb1c76be92b733d85d85a21082e0d10ccd",
+    "random_vector_sha256": "fe10413eb09c43f89de7b01fcac489b9ed3399950988fa3bb2acb0f02f93f5a9"
+  },
+  {
+    "img_path": "Motor/Good/049/A000_I05.png",
+    "hard_score": 0.00477386312559247,
+    "random_score": 1.6261979263187953e-10,
+    "same_box": false,
+    "hard_vector_sha256": "d49cffb3ebf64363cd82011f08ebf5948499837391b1f21fb654ec1d3d8382a2",
+    "random_vector_sha256": "5ba64decd3185238baf9aea3e40ce3aa53f9202643864fa93775881c748f64b6"
+  },
+  {
+    "img_path": "Motor/Good/049/A000_I06.png",
+    "hard_score": 0.00016402523033320904,
+    "random_score": 3.5450078428311826e-09,
+    "same_box": false,
+    "hard_vector_sha256": "d4af85801dd0126b041698fde27d35873d4c403d62002f191f1e7fec05ac25c4",
+    "random_vector_sha256": "964132bb38823e2ae894f30de99a96cbfe80d79e9e1fb372464dfae287970141"
+  },
+  {
+    "img_path": "Motor/Good/049/A000_I07.png",
+    "hard_score": 1.612025880604051e-05,
+    "random_score": 5.420378812459603e-09,
+    "same_box": false,
+    "hard_vector_sha256": "99052835a52ee3cf2ee7d45f52130e1657649079d0e19e328efed792a62ffb62",
+    "random_vector_sha256": "d0e494f2fbb7cbda3222f08aab7b978a9356ef0b412b1164b7c3e6b9c0972490"
+  },
+  {
+    "img_path": "Motor/Good/049/A000_I08.png",
+    "hard_score": 5.5402783800673205e-06,
+    "random_score": 9.56047578343916e-14,
+    "same_box": false,
+    "hard_vector_sha256": "98b8692cd8664e602acbc27c0b56652f5c5b9634554b76b2a9d0fec9c487b3f7",
+    "random_vector_sha256": "58a46f017396c613605cb64470aeabb98f90576956b4408242157e546bcfbb68"
+  },
+  {
+    "img_path": "Motor/Good/049/A000_I09.png",
+    "hard_score": 3.756429941859096e-05,
+    "random_score": 1.1276797273751527e-09,
+    "same_box": false,
+    "hard_vector_sha256": "394910f1b8a7270f7209f27cf4260c3c347c35efe8e3f0a430451228be7651f6",
+    "random_vector_sha256": "1486e9605fc1fa874cfdcf711bb83ba7450816598b75222de05d18aa135936ef"
+  },
+  {
+    "img_path": "Motor/Good/049/A000_I10.png",
+    "hard_score": 5.7916040532290936e-05,
+    "random_score": 1.2266930804472054e-09,
+    "same_box": false,
+    "hard_vector_sha256": "913f8e6a7751b330d0ed1aa6330b72cf5f1416dfa289a2927a899070f957cfc2",
+    "random_vector_sha256": "b807fa781b5f51b54735a0bcffc724e0110ea5eff202df041a6151794d61937e"
+  }
+]

@@ -1,0 +1,6 @@
+使用上一轮完整 GPU 环境。STUDY 内含 data/Motor，PREV 直接包含 det_fold0、det_fold1、det_fold2，每个目录内有上一轮 detector.pt。缺权重可从 https://github.com/Jemma-Kong/LightShift-AD/releases/tag/motor-localization-448-20261206 的完整包取得。
+python compare_roi.py --study-root "STUDY" --previous "PREV" --fold 0 --out roi_fold0
+python compare_roi.py --study-root "STUDY" --previous "PREV" --fold 1 --out roi_fold1
+python compare_roi.py --study-root "STUDY" --previous "PREV" --fold 2 --out roi_fold2
+
+冻结原检测器的特征、RPN 与框回归，仅更新 RoI 分类层。每张 fit 正常图取同一批 RPN 候选中分数最高的一个，配对对照从同批均匀随机抽一个；两者允许抽到同一个框。使用相同可辨识训练缺陷真值框、初始化、批次顺序和三轮预算。每组独立用内部验证正常最高分冻结阈值。按 fold 和 path 对齐前轮原检测器的 held 原始分数及报警，若复算不一致先报告差异。返还三个输出目录和日志。先对比 hard 与 random 的实际误报、漏检、39 张可辨识孔洞图中命中数及逐实物变化，再和 original 比。仅降低误报但增加漏检属于权衡。每折独立，组间相互不加载更新后的参数。相同折外实物已用于发现问题，结论属于开发探索。

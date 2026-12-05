@@ -1,0 +1,10 @@
+﻿comparison,metric,ci95_low,ci95_high,resamples,unit
+hard_vs_random,recall,-0.01333333333333342,0.00666666666666671,1000,"paired official specimen,class stratified; conditional on fixed development models"
+hard_vs_random,fpr,0.0,0.0,1000,"paired official specimen,class stratified; conditional on fixed development models"
+hard_vs_random,balanced_accuracy,-0.00666666666666671,0.0033333333333334103,1000,"paired official specimen,class stratified; conditional on fixed development models"
+hard_vs_original,recall,-0.00666666666666671,0.023333333333333317,1000,"paired official specimen,class stratified; conditional on fixed development models"
+hard_vs_original,fpr,-0.01,0.0,1000,"paired official specimen,class stratified; conditional on fixed development models"
+hard_vs_original,balanced_accuracy,-0.0016666666666667052,0.01333333333333342,1000,"paired official specimen,class stratified; conditional on fixed development models"
+random_vs_original,recall,0.0,0.023333333333333317,1000,"paired official specimen,class stratified; conditional on fixed development models"
+random_vs_original,fpr,-0.01,0.0,1000,"paired official specimen,class stratified; conditional on fixed development models"
+random_vs_original,balanced_accuracy,0.0016666666666665941,0.01333333333333342,1000,"paired official specimen,class stratified; conditional on fixed development models"

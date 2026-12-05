@@ -1,0 +1,6 @@
+{
+  "frozen_before_held_utc": "2026-12-05T18:36:36.067744+00:00",
+  "threshold": 0.887141227722168,
+  "source": "max inner-validation normal score; strict greater-than",
+  "held_not_used": true
+}

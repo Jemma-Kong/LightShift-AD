@@ -36,3 +36,8 @@ python -m unittest discover -s tests -v
 can、sheet_metal、vial均已观察结果，作为探索范围。零误报不等于可靠检测；报告同时给出召回、样本量、分光照表现与资源成本。
 
 本项目许可证尚未确定，不默认授予开源复用许可。代码、数据、预训练权重分别遵循各自适用条件。
+
+
+## 2026-12-06 困难正常RoI三折对照
+
+[完整交接](docs/handoffs/motor_hard_negative_20261206/README.md)：原检测器精确复现后，比较只微调分类层的random/hard两组。600张折外图original FP2/FN127、random FP1/FN124、hard FP1/FN125；39张可辨识孔洞图定位均为同10张，未显示困难挖掘的额外收益。[结果与分类层权重Release](https://github.com/Jemma-Kong/LightShift-AD/releases/tag/motor-hard-negative-20261206)。原验证/测试未参与，本轮为开发探索。

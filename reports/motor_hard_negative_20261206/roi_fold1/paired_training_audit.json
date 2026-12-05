@@ -1,0 +1,47 @@
+{
+  "fit_plans": [
+    {
+      "arm": "random",
+      "normal_roi_count": 160,
+      "positive_roi_count": 257,
+      "positive_feature_sha256": "c1bd451000e626616eaf1f2100cb1a6f9e629e157f1d4c1a4ff68c7630c561f6",
+      "label_order_sha256": "5283dca6f0b62daac2a9b20d68efd9de237b0f2bf8345ae8faaad18018f4b2f6",
+      "all_features_sha256": "0aecaf4b6ee100e0c3a5ff80d7924bdcbc6b2adf22221331c87b3fff23afd5ab",
+      "optimizer_steps": 42,
+      "batch_order_sha256": "ec74f20a8decdf3dc74facd16df6ed854304f4073f07d3ad575893c6cfb63ec1",
+      "nonhead_parameters_unchanged": true,
+      "head_initialized_from_original": true,
+      "trained_head_sha256": "15a01af64039eaaae3617d5bb88643c7c7e31763da7a107950a3c9591a8683f9"
+    },
+    {
+      "arm": "hard",
+      "normal_roi_count": 160,
+      "positive_roi_count": 257,
+      "positive_feature_sha256": "c1bd451000e626616eaf1f2100cb1a6f9e629e157f1d4c1a4ff68c7630c561f6",
+      "label_order_sha256": "5283dca6f0b62daac2a9b20d68efd9de237b0f2bf8345ae8faaad18018f4b2f6",
+      "all_features_sha256": "031dcd12ed03df8becbcf263f2315f20bae7e2363ae5c128e71f1684c36d1bcb",
+      "optimizer_steps": 42,
+      "batch_order_sha256": "ec74f20a8decdf3dc74facd16df6ed854304f4073f07d3ad575893c6cfb63ec1",
+      "nonhead_parameters_unchanged": true,
+      "head_initialized_from_original": true,
+      "trained_head_sha256": "42104eef15e7a1f36dc7043b51c9b36521815195f27e8cdf32a28a4d43e3b85a"
+    }
+  ],
+  "identical_positive_features_and_label_order": true,
+  "identical_initial_cls_layer_and_batch_order": true,
+  "non_cls_parameters_and_all_buffers_unchanged": true,
+  "original_reproduced_before_tuning": true,
+  "original_validation_test_or_excluded_fit_image_reads": 0,
+  "held_images_used_in_mining_or_tuning": 0,
+  "access_counts": {
+    "mining": 318,
+    "validation": 240,
+    "held": 600
+  },
+  "checkpoint_sha256": "d9d9e4ffb7e57c38a08c11e5d4f0f39ee8c7df6957a6e1a3136437d1f26d6a75",
+  "source_runner_sha256": "0c7604bd66de9e77f306365a9e4d11bdd0f406c88f25baed358ff2bbe64445c5",
+  "normal_rois_per_arm": 160,
+  "normal_hard_random_same_box_count": 0,
+  "torch": "2.11.0+cu130",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU"
+}

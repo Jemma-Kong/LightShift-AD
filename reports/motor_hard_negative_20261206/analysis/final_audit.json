@@ -1,0 +1,170 @@
+{
+  "all_three_folds_complete": true,
+  "original_scores_boxes_ious_and_alarms_exactly_reproduced_before_tuning": true,
+  "prior_checkpoints_and_predictions_unchanged": true,
+  "normal_roi_count_each_arm_each_fold": 160,
+  "positive_vectors_labels_initial_head_and_batches_identical": true,
+  "only_cls_score_updated_all_other_parameters_and_buffers_unchanged": true,
+  "held_not_used_for_mining_training_or_threshold_selection": true,
+  "original_validation_test_images_not_read": true,
+  "all_box_iou_independently_verified": true,
+  "paired_images": 600,
+  "normal": 300,
+  "defects": 300,
+  "visible_hole_images": 39,
+  "independent_hole_objects": 4,
+  "fold_audits": [
+    {
+      "fold": 0,
+      "fit_plans": [
+        {
+          "arm": "random",
+          "normal_roi_count": 160,
+          "positive_roi_count": 264,
+          "positive_feature_sha256": "9fceefe41780c1f2eaf870301befe7d750b2c2e557ead9ce6eb894527be6b12c",
+          "label_order_sha256": "e89ac36a4165fecd4e20d3d1461a9dbe107e8783d91ca374a0682d1533a0105e",
+          "all_features_sha256": "9e90d20cbd0e7e787a758cf3148cb83d833d184abdfda3a972d65738fbf6f357",
+          "optimizer_steps": 42,
+          "batch_order_sha256": "07024332ae5d2814a41fb154055b6468eb4fcfdf5248a5d66089765d6640b330",
+          "nonhead_parameters_unchanged": true,
+          "head_initialized_from_original": true,
+          "trained_head_sha256": "8082d1bc7a4d17dac734ad06ba32f283cbdfa5509adf18ef5f5735403c1954d1"
+        },
+        {
+          "arm": "hard",
+          "normal_roi_count": 160,
+          "positive_roi_count": 264,
+          "positive_feature_sha256": "9fceefe41780c1f2eaf870301befe7d750b2c2e557ead9ce6eb894527be6b12c",
+          "label_order_sha256": "e89ac36a4165fecd4e20d3d1461a9dbe107e8783d91ca374a0682d1533a0105e",
+          "all_features_sha256": "b33fd04ba827848fdb59d923715bc6350bfe7bd7821e27b41d74524cdfcbfbca",
+          "optimizer_steps": 42,
+          "batch_order_sha256": "07024332ae5d2814a41fb154055b6468eb4fcfdf5248a5d66089765d6640b330",
+          "nonhead_parameters_unchanged": true,
+          "head_initialized_from_original": true,
+          "trained_head_sha256": "d64cbd88be0c1356c63713c60279ec62ed22cbfec77992eb67b81b773f9f12bd"
+        }
+      ],
+      "identical_positive_features_and_label_order": true,
+      "identical_initial_cls_layer_and_batch_order": true,
+      "non_cls_parameters_and_all_buffers_unchanged": true,
+      "original_reproduced_before_tuning": true,
+      "original_validation_test_or_excluded_fit_image_reads": 0,
+      "held_images_used_in_mining_or_tuning": 0,
+      "access_counts": {
+        "mining": 316,
+        "validation": 240,
+        "held": 600
+      },
+      "checkpoint_sha256": "a4fafc4e4062d1f1fdf18144c0d304f694cbf2080893e5c3af0e5fe68a110e55",
+      "source_runner_sha256": "0c7604bd66de9e77f306365a9e4d11bdd0f406c88f25baed358ff2bbe64445c5",
+      "normal_rois_per_arm": 160,
+      "normal_hard_random_same_box_count": 0,
+      "torch": "2.11.0+cu130",
+      "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU"
+    },
+    {
+      "fold": 1,
+      "fit_plans": [
+        {
+          "arm": "random",
+          "normal_roi_count": 160,
+          "positive_roi_count": 257,
+          "positive_feature_sha256": "c1bd451000e626616eaf1f2100cb1a6f9e629e157f1d4c1a4ff68c7630c561f6",
+          "label_order_sha256": "5283dca6f0b62daac2a9b20d68efd9de237b0f2bf8345ae8faaad18018f4b2f6",
+          "all_features_sha256": "0aecaf4b6ee100e0c3a5ff80d7924bdcbc6b2adf22221331c87b3fff23afd5ab",
+          "optimizer_steps": 42,
+          "batch_order_sha256": "ec74f20a8decdf3dc74facd16df6ed854304f4073f07d3ad575893c6cfb63ec1",
+          "nonhead_parameters_unchanged": true,
+          "head_initialized_from_original": true,
+          "trained_head_sha256": "15a01af64039eaaae3617d5bb88643c7c7e31763da7a107950a3c9591a8683f9"
+        },
+        {
+          "arm": "hard",
+          "normal_roi_count": 160,
+          "positive_roi_count": 257,
+          "positive_feature_sha256": "c1bd451000e626616eaf1f2100cb1a6f9e629e157f1d4c1a4ff68c7630c561f6",
+          "label_order_sha256": "5283dca6f0b62daac2a9b20d68efd9de237b0f2bf8345ae8faaad18018f4b2f6",
+          "all_features_sha256": "031dcd12ed03df8becbcf263f2315f20bae7e2363ae5c128e71f1684c36d1bcb",
+          "optimizer_steps": 42,
+          "batch_order_sha256": "ec74f20a8decdf3dc74facd16df6ed854304f4073f07d3ad575893c6cfb63ec1",
+          "nonhead_parameters_unchanged": true,
+          "head_initialized_from_original": true,
+          "trained_head_sha256": "42104eef15e7a1f36dc7043b51c9b36521815195f27e8cdf32a28a4d43e3b85a"
+        }
+      ],
+      "identical_positive_features_and_label_order": true,
+      "identical_initial_cls_layer_and_batch_order": true,
+      "non_cls_parameters_and_all_buffers_unchanged": true,
+      "original_reproduced_before_tuning": true,
+      "original_validation_test_or_excluded_fit_image_reads": 0,
+      "held_images_used_in_mining_or_tuning": 0,
+      "access_counts": {
+        "mining": 318,
+        "validation": 240,
+        "held": 600
+      },
+      "checkpoint_sha256": "d9d9e4ffb7e57c38a08c11e5d4f0f39ee8c7df6957a6e1a3136437d1f26d6a75",
+      "source_runner_sha256": "0c7604bd66de9e77f306365a9e4d11bdd0f406c88f25baed358ff2bbe64445c5",
+      "normal_rois_per_arm": 160,
+      "normal_hard_random_same_box_count": 0,
+      "torch": "2.11.0+cu130",
+      "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU"
+    },
+    {
+      "fold": 2,
+      "fit_plans": [
+        {
+          "arm": "random",
+          "normal_roi_count": 160,
+          "positive_roi_count": 277,
+          "positive_feature_sha256": "42e2ccf0169f5cef5f9f528d81212af7b4efe3c219ad00b38486b96693ef7f7a",
+          "label_order_sha256": "0196296f18893ab773b2d129cc41034909e7708e0e0e7e4763839af0214873d3",
+          "all_features_sha256": "75b48ad266578ca380399bc769798d308fbc8cbcd9fc621df658b9d31992e187",
+          "optimizer_steps": 42,
+          "batch_order_sha256": "835069a4f7eec3b213ea9f28536dc1917a8205b6847abadedba1efca3b587f70",
+          "nonhead_parameters_unchanged": true,
+          "head_initialized_from_original": true,
+          "trained_head_sha256": "6bc55e292c0b01c28d9a910ebe33547a18fdd4a5554ccf254906426d9fb8d5fa"
+        },
+        {
+          "arm": "hard",
+          "normal_roi_count": 160,
+          "positive_roi_count": 277,
+          "positive_feature_sha256": "42e2ccf0169f5cef5f9f528d81212af7b4efe3c219ad00b38486b96693ef7f7a",
+          "label_order_sha256": "0196296f18893ab773b2d129cc41034909e7708e0e0e7e4763839af0214873d3",
+          "all_features_sha256": "34328cdf84a830011a0b0c7bf6583c0874ccf19ff1c457a607880685b757a76a",
+          "optimizer_steps": 42,
+          "batch_order_sha256": "835069a4f7eec3b213ea9f28536dc1917a8205b6847abadedba1efca3b587f70",
+          "nonhead_parameters_unchanged": true,
+          "head_initialized_from_original": true,
+          "trained_head_sha256": "63025c39fa2d361ab91e6dc9052ceb7e18a213531929630f2ca2e98fcd187e09"
+        }
+      ],
+      "identical_positive_features_and_label_order": true,
+      "identical_initial_cls_layer_and_batch_order": true,
+      "non_cls_parameters_and_all_buffers_unchanged": true,
+      "original_reproduced_before_tuning": true,
+      "original_validation_test_or_excluded_fit_image_reads": 0,
+      "held_images_used_in_mining_or_tuning": 0,
+      "access_counts": {
+        "mining": 318,
+        "validation": 240,
+        "held": 600
+      },
+      "checkpoint_sha256": "44dce8eace1023cc3df883924128ccd7fca89882115879ff70f4fd4304c78555",
+      "source_runner_sha256": "0c7604bd66de9e77f306365a9e4d11bdd0f406c88f25baed358ff2bbe64445c5",
+      "normal_rois_per_arm": 160,
+      "normal_hard_random_same_box_count": 0,
+      "torch": "2.11.0+cu130",
+      "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU"
+    }
+  ],
+  "head_checkpoint_sha256": {
+    "roi_fold0/random_cls_score.pt": "8518e25b41c716f494065dd1f88a35211636746fe6534893179e2f7249171700",
+    "roi_fold0/hard_cls_score.pt": "fba3dd7ee5e9b61e403f98ba0bd9fc83229da3823b537cf141012fea296c471c",
+    "roi_fold1/random_cls_score.pt": "666a8cfe874e4af3749714f187f63105a14ca57e560a730cfa561b26d0b05fa0",
+    "roi_fold1/hard_cls_score.pt": "5ee081e681dc26960a455075feb269ef48c12d7421cb4d2eedf81f5188b3a613",
+    "roi_fold2/random_cls_score.pt": "5602d82d6436362a98310a1c57eba7d39aec40b8bb3e64abaecd75749c8f84e5",
+    "roi_fold2/hard_cls_score.pt": "7c90c256bbc533a92ca5b06e5334e343388370127b8d10671fd9fdea20ea5363"
+  }
+}
