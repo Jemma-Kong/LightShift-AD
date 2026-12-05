@@ -1,0 +1,18 @@
+{
+  "synthetic_only": true,
+  "real_dataset_images_read": 0,
+  "trained_weights_used_in_formal_folds": false,
+  "torch": "2.11.0+cu130",
+  "torchvision": "0.26.0+cu130",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "cuda_forward_backward_roi_align_nms": "passed",
+  "losses": {
+    "loss_classifier": 0.5910496711730957,
+    "loss_box_reg": 0.00027448296896182,
+    "loss_objectness": 0.6926141977310181,
+    "loss_rpn_box_reg": 4.1706378397066146e-05
+  },
+  "predictions": 50,
+  "max_allocated_bytes": 284570112,
+  "seconds": 1.8289999999979045
+}

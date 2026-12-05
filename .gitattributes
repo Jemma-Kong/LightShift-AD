@@ -3,3 +3,8 @@
 *.md text eol=lf
 *.yml text eol=lf
 *.json text eol=lf
+
+# Keep exact localization input/source and frozen evidence bytes.
+experiments/motor_localization_448/** -text
+reports/motor_localization_20261206/** -text
+docs/handoffs/motor_localization_20261206/publication_provenance.json -text

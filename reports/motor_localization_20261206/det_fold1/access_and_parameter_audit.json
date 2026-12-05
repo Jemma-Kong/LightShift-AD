@@ -1,0 +1,21 @@
+{
+  "source_algorithm_unchanged": true,
+  "original_validation_and_test_image_reads": 0,
+  "outer_held_or_inner_validation_image_reads_during_fit": 0,
+  "excluded_invisible_fit_image_reads": 0,
+  "fit_image_reads": 3816,
+  "validation_image_reads": 80,
+  "held_image_reads": 200,
+  "unique_fit_images": 318,
+  "all_original_image_opens": 4096,
+  "optimizer_steps": 1908,
+  "fixed_epochs_completed": 12,
+  "frozen_prefix_parameters_exactly_unchanged": true,
+  "all_BN_running_statistics_exactly_unchanged": true,
+  "initial_frozen_prefix_sha256": "e664fe3d05f2342cad01f97d1aaeba034b7296b1cfe65d02af31690c0320a870",
+  "initial_BN_buffer_sha256": "609f08d6869ce46cc01425b17170a6ba77aac9d256624adcebdfea8621dc2650",
+  "detector_checkpoint_sha256": "d9d9e4ffb7e57c38a08c11e5d4f0f39ee8c7df6957a6e1a3136437d1f26d6a75",
+  "held_read_only_after_threshold_freeze": true,
+  "peak_cuda_allocated_bytes": 453768704,
+  "finished_utc": "2026-12-05T17:41:36.928858+00:00"
+}

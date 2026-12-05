@@ -1,0 +1,5 @@
+﻿object_name,fold,images,visible_images,baseline_detected_10_lights,detector_detected_10_lights,baseline_detected_visible,detector_detected_visible,detector_localized_visible_iou05,detector_localized_all,recovered,newly_missed
+hole_1_003,2,10,10,0,10,0,10,5,5,10,0
+hole_2_011,2,10,9,10,0,9,0,0,0,0,10
+hole_2_012,1,10,10,10,0,10,0,0,0,0,10
+hole_2_013,0,10,10,10,5,10,5,5,5,0,5

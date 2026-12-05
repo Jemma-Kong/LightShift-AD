@@ -1,0 +1,9 @@
+{
+  "normal_both": 296,
+  "new_false_alarm": 2,
+  "newly_missed_defect": 121,
+  "detected_both": 163,
+  "resolved_false_alarm": 2,
+  "missed_both": 6,
+  "recovered_defect": 10
+}

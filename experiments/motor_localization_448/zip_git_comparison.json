@@ -1,0 +1,37 @@
+[
+  {
+    "file": "detector_run.py",
+    "zip_sha256": "32efc29c75f444896ae3a995d36f16744d11337c6b07b0d9ad28c11495dfc2ee",
+    "git_sha256": "efdc4a1e93f05a8d4e744cadd7dbb9704b8fd078836ca11edb310de022e6f466",
+    "same_bytes": false,
+    "same_text_after_bom_newline_normalization": true
+  },
+  {
+    "file": "fold0.json",
+    "zip_sha256": "48fa73a4a96a0a8c1bde87c7f30e5a2e033fbe4373375d72455a77f4bf52dcf6",
+    "git_sha256": "48fa73a4a96a0a8c1bde87c7f30e5a2e033fbe4373375d72455a77f4bf52dcf6",
+    "same_bytes": true,
+    "same_text_after_bom_newline_normalization": true
+  },
+  {
+    "file": "fold1.json",
+    "zip_sha256": "69d6d156a9a8b307bb6500684a11dfca0445eb2cb0821d283a62b35e1ea2f4c5",
+    "git_sha256": "69d6d156a9a8b307bb6500684a11dfca0445eb2cb0821d283a62b35e1ea2f4c5",
+    "same_bytes": true,
+    "same_text_after_bom_newline_normalization": true
+  },
+  {
+    "file": "fold2.json",
+    "zip_sha256": "0b82a07a31e50a1b30e3f1c9ea57af8bfaa3b8ad8454f19747edb7deb08821e1",
+    "git_sha256": "0b82a07a31e50a1b30e3f1c9ea57af8bfaa3b8ad8454f19747edb7deb08821e1",
+    "same_bytes": true,
+    "same_text_after_bom_newline_normalization": true
+  },
+  {
+    "file": "从这里开始.txt",
+    "zip_sha256": "cbf512e1a92e04936cf1162937cf5eed90d22ac006bb43f454caf82519b00286",
+    "git_sha256": "57773470eefcf2581d00bb5d131a4adfd7b0b7e815c7e92131fe24ad77f9da79",
+    "same_bytes": false,
+    "same_text_after_bom_newline_normalization": true
+  }
+]

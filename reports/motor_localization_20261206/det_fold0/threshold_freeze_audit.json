@@ -1,0 +1,9 @@
+{
+  "frozen_before_held_utc": "2026-12-05T17:38:08.416723+00:00",
+  "thresholds": {
+    "score": 0.03423977270722389,
+    "baseline": 0.007112670689821243
+  },
+  "validation_normal_images": 40,
+  "held_predictions_not_yet_run": true
+}

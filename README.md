@@ -36,3 +36,8 @@ python -m unittest discover -s tests -v
 can、sheet_metal、vial均已观察结果，作为探索范围。零误报不等于可靠检测；报告同时给出召回、样本量、分光照表现与资源成本。
 
 本项目许可证尚未确定，不默认授予开源复用许可。代码、数据、预训练权重分别遵循各自适用条件。
+
+
+## 2026-12-06 Motor448孔洞定位三折GPU回传
+
+[完整结果与交接](docs/handoffs/motor_localization_20261206/README.md)：同600张原训练折外图，分类器FP2/FN16、检测器FP2/FN127；找回10、新漏121，当前配置整体未改善。39张可辨识孔洞图中定位10张。三份held/val/thresholds、实际代码、审计及[模型Release](https://github.com/Jemma-Kong/LightShift-AD/releases/tag/motor-localization-448-20261206)均提供；原验证/测试未参与，本轮为开发实验。
