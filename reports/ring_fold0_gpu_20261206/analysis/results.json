@@ -1,0 +1,486 @@
+{
+  "offline": {
+    "A": {
+      "N": 200,
+      "normal": 100,
+      "defect": 100,
+      "TP": 90,
+      "FP": 49,
+      "FN": 10,
+      "TN": 51,
+      "FPR": 0.49,
+      "FNR": 0.1,
+      "recall": 0.9,
+      "precision": 0.6474820143884892,
+      "accuracy": 0.705,
+      "balanced_accuracy": 0.705
+    },
+    "B": {
+      "N": 200,
+      "normal": 100,
+      "defect": 100,
+      "TP": 90,
+      "FP": 50,
+      "FN": 10,
+      "TN": 50,
+      "FPR": 0.5,
+      "FNR": 0.1,
+      "recall": 0.9,
+      "precision": 0.6428571428571429,
+      "accuracy": 0.7,
+      "balanced_accuracy": 0.7
+    },
+    "changes": {
+      "selected": 40,
+      "initial_missed": 10,
+      "selected_initial_misses": 2,
+      "best_possible_final_FN": 8,
+      "recovered_images": [],
+      "recovered_objects": [],
+      "new_FP_images": [
+        "Ring/Good/024/A000_I07.png"
+      ],
+      "new_FP_objects": [
+        "024"
+      ]
+    },
+    "crop_threshold": 0.9917676747015262
+  },
+  "runtime": [
+    {
+      "arm": "A",
+      "repeat": 1,
+      "metrics": {
+        "N": 200,
+        "normal": 100,
+        "defect": 100,
+        "TP": 90,
+        "FP": 49,
+        "FN": 10,
+        "TN": 51,
+        "FPR": 0.49,
+        "FNR": 0.1,
+        "recall": 0.9,
+        "precision": 0.6474820143884892,
+        "accuracy": 0.705,
+        "balanced_accuracy": 0.705
+      },
+      "offline_final_decision_differences": 0,
+      "offline_initial_decision_differences": 0,
+      "offline_initial_score_max_abs_delta": 0.00103759765625
+    },
+    {
+      "arm": "B",
+      "repeat": 1,
+      "metrics": {
+        "N": 200,
+        "normal": 100,
+        "defect": 100,
+        "TP": 90,
+        "FP": 50,
+        "FN": 10,
+        "TN": 50,
+        "FPR": 0.5,
+        "FNR": 0.1,
+        "recall": 0.9,
+        "precision": 0.6428571428571429,
+        "accuracy": 0.7,
+        "balanced_accuracy": 0.7
+      },
+      "offline_final_decision_differences": 0,
+      "offline_initial_decision_differences": 0,
+      "offline_initial_score_max_abs_delta": 0.00103759765625,
+      "changes": {
+        "selected": 40,
+        "initial_missed": 10,
+        "selected_initial_misses": 2,
+        "best_possible_final_FN": 8,
+        "recovered_images": [],
+        "recovered_objects": [],
+        "new_FP_images": [
+          "Ring/Good/024/A000_I07.png"
+        ],
+        "new_FP_objects": [
+          "024"
+        ]
+      },
+      "routing_symmetric_difference": 0,
+      "crop_score_max_abs_delta_shared_selected": 0.0
+    },
+    {
+      "arm": "A",
+      "repeat": 2,
+      "metrics": {
+        "N": 200,
+        "normal": 100,
+        "defect": 100,
+        "TP": 90,
+        "FP": 49,
+        "FN": 10,
+        "TN": 51,
+        "FPR": 0.49,
+        "FNR": 0.1,
+        "recall": 0.9,
+        "precision": 0.6474820143884892,
+        "accuracy": 0.705,
+        "balanced_accuracy": 0.705
+      },
+      "offline_final_decision_differences": 0,
+      "offline_initial_decision_differences": 0,
+      "offline_initial_score_max_abs_delta": 0.00103759765625
+    },
+    {
+      "arm": "B",
+      "repeat": 2,
+      "metrics": {
+        "N": 200,
+        "normal": 100,
+        "defect": 100,
+        "TP": 90,
+        "FP": 50,
+        "FN": 10,
+        "TN": 50,
+        "FPR": 0.5,
+        "FNR": 0.1,
+        "recall": 0.9,
+        "precision": 0.6428571428571429,
+        "accuracy": 0.7,
+        "balanced_accuracy": 0.7
+      },
+      "offline_final_decision_differences": 0,
+      "offline_initial_decision_differences": 0,
+      "offline_initial_score_max_abs_delta": 0.00103759765625,
+      "changes": {
+        "selected": 40,
+        "initial_missed": 10,
+        "selected_initial_misses": 2,
+        "best_possible_final_FN": 8,
+        "recovered_images": [],
+        "recovered_objects": [],
+        "new_FP_images": [
+          "Ring/Good/024/A000_I07.png"
+        ],
+        "new_FP_objects": [
+          "024"
+        ]
+      },
+      "routing_symmetric_difference": 0,
+      "crop_score_max_abs_delta_shared_selected": 0.0
+    },
+    {
+      "arm": "A",
+      "repeat": 3,
+      "metrics": {
+        "N": 200,
+        "normal": 100,
+        "defect": 100,
+        "TP": 90,
+        "FP": 49,
+        "FN": 10,
+        "TN": 51,
+        "FPR": 0.49,
+        "FNR": 0.1,
+        "recall": 0.9,
+        "precision": 0.6474820143884892,
+        "accuracy": 0.705,
+        "balanced_accuracy": 0.705
+      },
+      "offline_final_decision_differences": 0,
+      "offline_initial_decision_differences": 0,
+      "offline_initial_score_max_abs_delta": 0.00103759765625
+    },
+    {
+      "arm": "B",
+      "repeat": 3,
+      "metrics": {
+        "N": 200,
+        "normal": 100,
+        "defect": 100,
+        "TP": 90,
+        "FP": 50,
+        "FN": 10,
+        "TN": 50,
+        "FPR": 0.5,
+        "FNR": 0.1,
+        "recall": 0.9,
+        "precision": 0.6428571428571429,
+        "accuracy": 0.7,
+        "balanced_accuracy": 0.7
+      },
+      "offline_final_decision_differences": 0,
+      "offline_initial_decision_differences": 0,
+      "offline_initial_score_max_abs_delta": 0.00103759765625,
+      "changes": {
+        "selected": 40,
+        "initial_missed": 10,
+        "selected_initial_misses": 2,
+        "best_possible_final_FN": 8,
+        "recovered_images": [],
+        "recovered_objects": [],
+        "new_FP_images": [
+          "Ring/Good/024/A000_I07.png"
+        ],
+        "new_FP_objects": [
+          "024"
+        ]
+      },
+      "routing_symmetric_difference": 0,
+      "crop_score_max_abs_delta_shared_selected": 0.0
+    }
+  ],
+  "performance": {
+    "A": {
+      "milliseconds_per_input": {
+        "mean": 95.35434866668463,
+        "sample_sd": 0.5943991201955928,
+        "min": 94.7758905000228,
+        "max": 95.96349950006697
+      },
+      "batch_seconds": {
+        "mean": 19.070869733336924,
+        "sample_sd": 0.11887982403911858,
+        "min": 18.95517810000456,
+        "max": 19.192699900013395
+      },
+      "throughput_images_per_second": {
+        "mean": 10.48747023645798,
+        "sample_sd": 0.06534428466004202,
+        "min": 10.420628730815533,
+        "max": 10.55120658560058
+      },
+      "peak_allocated_bytes": {
+        "mean": 69453312,
+        "sample_sd": 0.0,
+        "min": 69453312,
+        "max": 69453312
+      },
+      "peak_reserved_bytes": {
+        "mean": 88080384,
+        "sample_sd": 0.0,
+        "min": 88080384,
+        "max": 88080384
+      },
+      "initial_compute_p95_ms": {
+        "mean": 35.73399501522847,
+        "sample_sd": 0.2576791516111318,
+        "min": 35.5016250105109,
+        "max": 36.01112000906141
+      },
+      "per_image_total_compute_p95_ms": {
+        "mean": 35.73399501522847,
+        "sample_sd": 0.2576791516111318,
+        "min": 35.5016250105109,
+        "max": 36.01112000906141
+      },
+      "batch_release_final_ready_p95_ms": {
+        "mean": 18122.202178338193,
+        "sample_sd": 113.52980682977174,
+        "min": 18010.833460008143,
+        "max": 18237.776215010672
+      },
+      "initial_png_read_decode_ms": {
+        "mean": 12444.175800114559,
+        "sample_sd": 105.25551649600291,
+        "min": 12342.432200122857,
+        "max": 12552.622800052632
+      },
+      "initial_preprocess_transfer_infer_score_ms": {
+        "mean": 6474.131266615586,
+        "sample_sd": 16.46693872160258,
+        "min": 6457.703499938361,
+        "max": 6490.637099806918
+      },
+      "brightness_ms": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "batch_sort_ms": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "review_png_reread_decode_ms": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "review_detector_ms": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "review_crop_low_ms": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "cuda_context_init_seconds": {
+        "mean": 0.3034376666667716,
+        "sample_sd": 0.02438128749143987,
+        "min": 0.2788853999809362,
+        "max": 0.3276443000067957
+      },
+      "warmup_seconds": {
+        "mean": 20.1023627333246,
+        "sample_sd": 0.22043311337396557,
+        "min": 19.855482399987523,
+        "max": 20.279452999995556
+      },
+      "repeated200_decisions_identical": true,
+      "model_loading_seconds": [
+        {
+          "classifier_load_seconds": 0.7498666000028607
+        },
+        {
+          "classifier_load_seconds": 0.6909378000127617
+        },
+        {
+          "classifier_load_seconds": 0.7224672000156716
+        }
+      ],
+      "crop_encoder_calls": [
+        0,
+        0,
+        0
+      ]
+    },
+    "B": {
+      "milliseconds_per_input": {
+        "mean": 142.80885516670727,
+        "sample_sd": 2.12064592573957,
+        "min": 140.3626444999827,
+        "max": 144.12776850003866
+      },
+      "batch_seconds": {
+        "mean": 28.561771033341454,
+        "sample_sd": 0.424129185147914,
+        "min": 28.07252889999654,
+        "max": 28.82555370000773
+      },
+      "throughput_images_per_second": {
+        "mean": 7.003405260808553,
+        "sample_sd": 0.10488855824265347,
+        "min": 6.938288231387776,
+        "max": 7.124402675386493
+      },
+      "peak_allocated_bytes": {
+        "mean": 253686784,
+        "sample_sd": 0.0,
+        "min": 253686784,
+        "max": 253686784
+      },
+      "peak_reserved_bytes": {
+        "mean": 327155712,
+        "sample_sd": 0.0,
+        "min": 327155712,
+        "max": 327155712
+      },
+      "initial_compute_p95_ms": {
+        "mean": 35.9089250031199,
+        "sample_sd": 0.37708435922416317,
+        "min": 35.49457500485004,
+        "max": 36.23197999695549
+      },
+      "per_image_total_compute_p95_ms": {
+        "mean": 174.17490832740438,
+        "sample_sd": 3.778313482850805,
+        "min": 169.9814299645368,
+        "max": 177.31409999687455
+      },
+      "batch_release_final_ready_p95_ms": {
+        "mean": 26416.871658335243,
+        "sample_sd": 359.25108547381944,
+        "min": 26003.59925999073,
+        "max": 26654.584955007882
+      },
+      "initial_png_read_decode_ms": {
+        "mean": 13016.163500181088,
+        "sample_sd": 79.09996515288954,
+        "min": 12926.772000035271,
+        "max": 13077.09730011993
+      },
+      "initial_preprocess_transfer_infer_score_ms": {
+        "mean": 6482.88883343533,
+        "sample_sd": 70.19411164725244,
+        "min": 6402.377800201066,
+        "max": 6531.249499996193
+      },
+      "brightness_ms": {
+        "mean": 367.7713666887333,
+        "sample_sd": 7.532557064237832,
+        "min": 359.81709996121936,
+        "max": 374.79590001748875
+      },
+      "batch_sort_ms": {
+        "mean": 1.6194333244735997,
+        "sample_sd": 0.6595457864191853,
+        "min": 0.9049999935086817,
+        "max": 2.2050999978091568
+      },
+      "review_png_reread_decode_ms": {
+        "mean": 2983.531266625505,
+        "sample_sd": 106.4360753114333,
+        "min": 2860.6538998137694,
+        "max": 3047.091900021769
+      },
+      "review_detector_ms": {
+        "mean": 3968.226700031664,
+        "sample_sd": 103.70176303399816,
+        "min": 3848.742099944502,
+        "max": 4034.797500120476
+      },
+      "review_crop_low_ms": {
+        "mean": 1467.2755999684643,
+        "sample_sd": 61.33619534189142,
+        "min": 1396.456099988427,
+        "max": 1503.4453999251127
+      },
+      "cuda_context_init_seconds": {
+        "mean": 0.29540073333191685,
+        "sample_sd": 0.01644944141130144,
+        "min": 0.2767726999882143,
+        "max": 0.30792900000233203
+      },
+      "warmup_seconds": {
+        "mean": 29.796807199988205,
+        "sample_sd": 0.5872982599121862,
+        "min": 29.224344599992037,
+        "max": 30.39789429999655
+      },
+      "repeated200_decisions_identical": true,
+      "model_loading_seconds": [
+        {
+          "classifier_load_seconds": 0.7373780000198167,
+          "detector_load_seconds": 0.9633669999893755,
+          "crop_net_and_head_load_seconds": 0.6807389999739826
+        },
+        {
+          "classifier_load_seconds": 0.673106900008861,
+          "detector_load_seconds": 0.9069686000002548,
+          "crop_net_and_head_load_seconds": 0.638034699979471
+        },
+        {
+          "classifier_load_seconds": 0.6840285999933258,
+          "detector_load_seconds": 0.9106278999825008,
+          "crop_net_and_head_load_seconds": 0.6760388999828137
+        }
+      ],
+      "crop_encoder_calls": [
+        40,
+        40,
+        40
+      ]
+    },
+    "B_over_A_walltime_ratio": 1.4976648381910926
+  },
+  "unique_held_images": 200,
+  "unique_held_objects": 20,
+  "timing_repeats_per_arm": 3,
+  "caveat": "Three timing repetitions reuse the same200 images. Offline CPU initial and GPU runtime actual decisions remain separate. One fixed development fold; trained Ring-specific models, no zero-shot Motor weight transfer."
+}

@@ -3,3 +3,8 @@
 *.md text eol=lf
 *.yml text eol=lf
 *.json text eol=lf
+
+# Retain exact executed source and recorded evidence bytes.
+experiments/ring_fold0_gpu_20261206/** -text
+reports/ring_fold0_gpu_20261206/** -text
+docs/handoffs/ring_fold0_gpu_20261206/publication_provenance.json -text

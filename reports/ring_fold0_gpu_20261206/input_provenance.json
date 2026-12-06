@@ -1,0 +1,9 @@
+{
+  "release": "https://github.com/Jemma-Kong/LightShift-AD/releases/tag/ring-fold0-gpu-20261206",
+  "asset_id": 840025658,
+  "download_source": "Git LFS media at handoff/ring-fold0-complete, commit 341b7c82ef63432b9a37b4bc6c9f5214cc66d0ea; release endpoint 404, asset state starter",
+  "bytes": 907786139,
+  "sha256": "2ad1680cd20d2097b05ec1500e6078d2c3cc08807e2414ac960761483fe0ac52",
+  "zip_crc": "all entries passed",
+  "git_source_commit": "1936e7487f9961461aef0b956cc640134f41d01c"
+}
