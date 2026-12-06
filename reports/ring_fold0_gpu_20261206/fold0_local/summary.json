@@ -1,0 +1,13 @@
+{
+  "threshold": 0.9917676747015262,
+  "reviewed": 40,
+  "initial_alarm": {
+    "FP": 49,
+    "FN": 10
+  },
+  "final_alarm": {
+    "FP": 50,
+    "FN": 10
+  },
+  "recovered_objects": []
+}

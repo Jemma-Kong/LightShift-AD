@@ -1,0 +1,108 @@
+{"event": "start", "seconds": 1.1390621662139893, "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU", "torch": "2.11.0+cu130", "threads": 6, "cudnn_benchmark": false, "initial_retrained": false}
+{"event": "supplied_entry_child", "seconds": 1.3981177806854248, "args": ["<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe", "-u", "ring_local.py"]}
+{"event": "detector_initialized", "seconds": 7.930416584014893, "trainable_parameters": ["backbone.body.layer4.0.conv1.weight", "backbone.body.layer4.0.bn1.weight", "backbone.body.layer4.0.bn1.bias", "backbone.body.layer4.0.conv2.weight", "backbone.body.layer4.0.bn2.weight", "backbone.body.layer4.0.bn2.bias", "backbone.body.layer4.0.downsample.0.weight", "backbone.body.layer4.0.downsample.1.weight", "backbone.body.layer4.0.downsample.1.bias", "backbone.body.layer4.1.conv1.weight", "backbone.body.layer4.1.bn1.weight", "backbone.body.layer4.1.bn1.bias", "backbone.body.layer4.1.conv2.weight", "backbone.body.layer4.1.bn2.weight", "backbone.body.layer4.1.bn2.bias", "backbone.fpn.inner_blocks.0.0.weight", "backbone.fpn.inner_blocks.0.0.bias", "backbone.fpn.inner_blocks.1.0.weight", "backbone.fpn.inner_blocks.1.0.bias", "backbone.fpn.inner_blocks.2.0.weight", "backbone.fpn.inner_blocks.2.0.bias", "backbone.fpn.inner_blocks.3.0.weight", "backbone.fpn.inner_blocks.3.0.bias", "backbone.fpn.layer_blocks.0.0.weight", "backbone.fpn.layer_blocks.0.0.bias", "backbone.fpn.layer_blocks.1.0.weight", "backbone.fpn.layer_blocks.1.0.bias", "backbone.fpn.layer_blocks.2.0.weight", "backbone.fpn.layer_blocks.2.0.bias", "backbone.fpn.layer_blocks.3.0.weight", "backbone.fpn.layer_blocks.3.0.bias", "rpn.head.conv.0.0.weight", "rpn.head.conv.0.0.bias", "rpn.head.cls_logits.weight", "rpn.head.cls_logits.bias", "rpn.head.bbox_pred.weight", "rpn.head.bbox_pred.bias", "roi_heads.box_head.fc6.weight", "roi_heads.box_head.fc6.bias", "roi_heads.box_head.fc7.weight", "roi_heads.box_head.fc7.bias", "roi_heads.box_predictor.cls_score.weight", "roi_heads.box_predictor.cls_score.bias", "roi_heads.box_predictor.bbox_pred.weight", "roi_heads.box_predictor.bbox_pred.bias"]}
+{"event": "optimizer_progress", "seconds": 46.47422790527344, "steps": 80, "last_losses": {"loss_classifier": 0.00017469948215875775, "loss_box_reg": 0.0, "loss_objectness": 0.002960636280477047, "loss_rpn_box_reg": 0.0}}
+{"event": "optimizer_progress", "seconds": 78.39354228973389, "steps": 160, "last_losses": {"loss_classifier": 7.433198334183544e-05, "loss_box_reg": 0.0, "loss_objectness": 0.00029534846544265747, "loss_rpn_box_reg": 0.0}}
+{"event": "optimizer_progress", "seconds": 110.07385182380676, "steps": 240, "last_losses": {"loss_classifier": 0.0016415989957749844, "loss_box_reg": 0.0, "loss_objectness": 0.004534737206995487, "loss_rpn_box_reg": 0.0}}
+{"event": "optimizer_progress", "seconds": 140.76506853103638, "steps": 320, "last_losses": {"loss_classifier": 0.005930005572736263, "loss_box_reg": 0.00039543688762933016, "loss_objectness": 0.00998953077942133, "loss_rpn_box_reg": 0.0018135441932827234}}
+{"event": "optimizer_progress", "seconds": 172.12168216705322, "steps": 400, "last_losses": {"loss_classifier": 0.0034918945748358965, "loss_box_reg": 0.0, "loss_objectness": 0.002867607632651925, "loss_rpn_box_reg": 0.0}}
+{"event": "optimizer_progress", "seconds": 203.72670078277588, "steps": 480, "last_losses": {"loss_classifier": 0.009989341720938683, "loss_box_reg": 0.018766649067401886, "loss_objectness": 0.0075752949342131615, "loss_rpn_box_reg": 0.0016168340807780623}}
+{"event": "optimizer_progress", "seconds": 235.3341987133026, "steps": 560, "last_losses": {"loss_classifier": 0.0033985439222306013, "loss_box_reg": 0.008922112174332142, "loss_objectness": 0.0022678892128169537, "loss_rpn_box_reg": 0.00012004471500404179}}
+{"event": "optimizer_progress", "seconds": 265.4315161705017, "steps": 640, "last_losses": {"loss_classifier": 0.0010243470314890146, "loss_box_reg": 0.0025277307722717524, "loss_objectness": 0.0004487945116125047, "loss_rpn_box_reg": 0.00018439305131323636}}
+{"event": "optimizer_progress", "seconds": 295.15715646743774, "steps": 720, "last_losses": {"loss_classifier": 0.0020517553202807903, "loss_box_reg": 0.004123241640627384, "loss_objectness": 0.00042785360710695386, "loss_rpn_box_reg": 0.001046317513100803}}
+{"event": "optimizer_progress", "seconds": 325.52498865127563, "steps": 800, "last_losses": {"loss_classifier": 0.012647503986954689, "loss_box_reg": 0.011198138818144798, "loss_objectness": 0.005226908717304468, "loss_rpn_box_reg": 0.0017279117600992322}}
+{"event": "optimizer_progress", "seconds": 356.47419118881226, "steps": 880, "last_losses": {"loss_classifier": 0.0002998125273734331, "loss_box_reg": 0.0, "loss_objectness": 0.0001660110428929329, "loss_rpn_box_reg": 0.0}}
+{"event": "optimizer_progress", "seconds": 387.3976888656616, "steps": 960, "last_losses": {"loss_classifier": 0.006417593918740749, "loss_box_reg": 0.012105748988687992, "loss_objectness": 0.005763010587543249, "loss_rpn_box_reg": 0.0014445094857364893}}
+{"event": "optimizer_progress", "seconds": 418.91835713386536, "steps": 1040, "last_losses": {"loss_classifier": 0.0019385548075661063, "loss_box_reg": 0.0049890996888279915, "loss_objectness": 0.00029316172003746033, "loss_rpn_box_reg": 0.0007773091783747077}}
+{"event": "optimizer_progress", "seconds": 450.7732915878296, "steps": 1120, "last_losses": {"loss_classifier": 0.013764506205916405, "loss_box_reg": 0.02211964875459671, "loss_objectness": 0.0026312987320125103, "loss_rpn_box_reg": 0.0006643211236223578}}
+{"event": "optimizer_progress", "seconds": 481.56344389915466, "steps": 1200, "last_losses": {"loss_classifier": 6.457462973230577e-07, "loss_box_reg": 0.0, "loss_objectness": 1.1246651411056519e-05, "loss_rpn_box_reg": 0.0}}
+{"event": "optimizer_progress", "seconds": 512.8897778987885, "steps": 1280, "last_losses": {"loss_classifier": 0.0002978375123348087, "loss_box_reg": 0.0, "loss_objectness": 7.980968803167343e-05, "loss_rpn_box_reg": 0.0}}
+{"event": "optimizer_progress", "seconds": 544.9910373687744, "steps": 1360, "last_losses": {"loss_classifier": 0.032050590962171555, "loss_box_reg": 0.019504928961396217, "loss_objectness": 0.002995031885802746, "loss_rpn_box_reg": 0.001247467938810587}}
+{"event": "optimizer_progress", "seconds": 575.9504170417786, "steps": 1440, "last_losses": {"loss_classifier": 0.00028269688482396305, "loss_box_reg": 0.0, "loss_objectness": 9.012129157781601e-05, "loss_rpn_box_reg": 0.0}}
+{"event": "optimizer_progress", "seconds": 607.0932576656342, "steps": 1520, "last_losses": {"loss_classifier": 2.415150447632186e-06, "loss_box_reg": 0.0, "loss_objectness": 3.836490213871002e-05, "loss_rpn_box_reg": 0.0}}
+{"event": "optimizer_progress", "seconds": 638.1243615150452, "steps": 1600, "last_losses": {"loss_classifier": 0.00010703696170821786, "loss_box_reg": 0.0, "loss_objectness": 5.04152849316597e-05, "loss_rpn_box_reg": 0.0}}
+{"event": "optimizer_progress", "seconds": 668.9996106624603, "steps": 1680, "last_losses": {"loss_classifier": 0.0009591841953806579, "loss_box_reg": 0.006449796259403229, "loss_objectness": 0.0003248836728744209, "loss_rpn_box_reg": 3.293019108241424e-05}}
+{"event": "optimizer_progress", "seconds": 699.7826979160309, "steps": 1760, "last_losses": {"loss_classifier": 0.00568089634180069, "loss_box_reg": 0.01571628823876381, "loss_objectness": 0.0002510219346731901, "loss_rpn_box_reg": 0.00016223324928432703}}
+{"event": "optimizer_progress", "seconds": 730.1608777046204, "steps": 1840, "last_losses": {"loss_classifier": 0.0024853881914168596, "loss_box_reg": 0.004822597838938236, "loss_objectness": 0.006297766231000423, "loss_rpn_box_reg": 4.8891990445554256e-05}}
+{"event": "review_score", "seconds": 819.369148015976, "path": "Ring/Good/003/A000_I01.png", "split": "val", "score": 0.006649456529690736}
+{"event": "review_score", "seconds": 819.5962188243866, "path": "Ring/Good/003/A000_I02.png", "split": "val", "score": 0.006339730940643456}
+{"event": "review_score", "seconds": 819.8419201374054, "path": "Ring/Good/003/A000_I03.png", "split": "val", "score": 0.9605092757389637}
+{"event": "review_score", "seconds": 820.0558240413666, "path": "Ring/Good/003/A000_I04.png", "split": "val", "score": 0.3859809350615179}
+{"event": "review_score", "seconds": 820.2692816257477, "path": "Ring/Good/003/A000_I05.png", "split": "val", "score": 0.5985800828760413}
+{"event": "review_score", "seconds": 820.469560623169, "path": "Ring/Good/003/A000_I06.png", "split": "val", "score": 0.6273816157099794}
+{"event": "review_score", "seconds": 820.6832489967346, "path": "Ring/Good/003/A000_I07.png", "split": "val", "score": 0.7764887792443889}
+{"event": "review_score", "seconds": 820.8938767910004, "path": "Ring/Good/003/A000_I08.png", "split": "val", "score": 0.7354975692668604}
+{"event": "review_score", "seconds": 821.1094720363617, "path": "Ring/Good/003/A000_I09.png", "split": "val", "score": 0.06887786536293813}
+{"event": "review_score", "seconds": 821.3125259876251, "path": "Ring/Good/003/A000_I10.png", "split": "val", "score": 0.20669435691424637}
+{"event": "review_score", "seconds": 821.5287764072418, "path": "Ring/Good/011/A000_I01.png", "split": "val", "score": 0.7055882933986157}
+{"event": "review_score", "seconds": 821.7377188205719, "path": "Ring/Good/011/A000_I02.png", "split": "val", "score": 0.9152159794802618}
+{"event": "review_score", "seconds": 821.9465408325195, "path": "Ring/Good/011/A000_I03.png", "split": "val", "score": 0.5723173552271188}
+{"event": "review_score", "seconds": 822.1577308177948, "path": "Ring/Good/011/A000_I04.png", "split": "val", "score": 0.9560046728012863}
+{"event": "review_score", "seconds": 822.3572120666504, "path": "Ring/Good/011/A000_I05.png", "split": "val", "score": 0.9211167286742465}
+{"event": "review_score", "seconds": 822.5799601078033, "path": "Ring/Good/011/A000_I06.png", "split": "val", "score": 0.6583745665739575}
+{"event": "review_score", "seconds": 822.8008670806885, "path": "Ring/Good/011/A000_I07.png", "split": "val", "score": 0.7444385138867708}
+{"event": "review_score", "seconds": 823.0197715759277, "path": "Ring/Good/011/A000_I08.png", "split": "val", "score": 0.9917676747015262}
+{"event": "review_score", "seconds": 823.2371871471405, "path": "Ring/Good/011/A000_I09.png", "split": "val", "score": 0.944704337876549}
+{"event": "review_score", "seconds": 823.4543137550354, "path": "Ring/Good/011/A000_I10.png", "split": "val", "score": 0.9525735292120414}
+{"event": "review_score", "seconds": 823.6786158084869, "path": "Ring/Good/020/A000_I01.png", "split": "val", "score": 0.09256569883526473}
+{"event": "review_score", "seconds": 823.9010770320892, "path": "Ring/Good/020/A000_I02.png", "split": "val", "score": 0.9377727074393118}
+{"event": "review_score", "seconds": 824.1125884056091, "path": "Ring/Good/020/A000_I03.png", "split": "val", "score": 0.4299170559374712}
+{"event": "review_score", "seconds": 824.3264009952545, "path": "Ring/Good/020/A000_I04.png", "split": "val", "score": 0.11594627167945758}
+{"event": "review_score", "seconds": 824.5489881038666, "path": "Ring/Good/020/A000_I05.png", "split": "val", "score": 0.0681543555205185}
+{"event": "review_score", "seconds": 824.7807860374451, "path": "Ring/Good/020/A000_I06.png", "split": "val", "score": 0.6757051246795025}
+{"event": "review_score", "seconds": 824.9984314441681, "path": "Ring/Good/020/A000_I07.png", "split": "val", "score": 0.7817394771407777}
+{"event": "review_score", "seconds": 825.2330520153046, "path": "Ring/Good/020/A000_I08.png", "split": "val", "score": 0.7811550590724999}
+{"event": "review_score", "seconds": 825.4413480758667, "path": "Ring/Good/020/A000_I09.png", "split": "val", "score": 0.022423331142343038}
+{"event": "review_score", "seconds": 825.6548614501953, "path": "Ring/Good/020/A000_I10.png", "split": "val", "score": 0.019515857757390394}
+{"event": "review_score", "seconds": 825.8906474113464, "path": "Ring/Good/031/A000_I01.png", "split": "val", "score": 0.7635223791831847}
+{"event": "review_score", "seconds": 826.1075422763824, "path": "Ring/Good/031/A000_I02.png", "split": "val", "score": 0.0688328090201555}
+{"event": "review_score", "seconds": 826.3149220943451, "path": "Ring/Good/031/A000_I03.png", "split": "val", "score": 0.10017016453990384}
+{"event": "review_score", "seconds": 826.5346567630768, "path": "Ring/Good/031/A000_I04.png", "split": "val", "score": 0.4706986615507555}
+{"event": "review_score", "seconds": 826.7529864311218, "path": "Ring/Good/031/A000_I05.png", "split": "val", "score": 0.5072299189566345}
+{"event": "review_score", "seconds": 826.9826505184174, "path": "Ring/Good/031/A000_I06.png", "split": "val", "score": 0.6108334107008535}
+{"event": "review_score", "seconds": 827.1985447406769, "path": "Ring/Good/031/A000_I07.png", "split": "val", "score": 0.5399681727009012}
+{"event": "review_score", "seconds": 827.4133887290955, "path": "Ring/Good/031/A000_I08.png", "split": "val", "score": 0.24767244074398215}
+{"event": "review_score", "seconds": 827.6240863800049, "path": "Ring/Good/031/A000_I09.png", "split": "val", "score": 0.921937913955619}
+{"event": "review_score", "seconds": 827.8455135822296, "path": "Ring/Good/031/A000_I10.png", "split": "val", "score": 0.6377355673064665}
+{"event": "threshold_frozen_before_held", "seconds": 828.1165218353271, "threshold": 0.9917676747015262, "detector_sha256": "1f72864297ba4bec87d164b3ca2cad4b01dee7e59ea13acb0af27ea050f9b3c6", "head_sha256": "d0797ff20326bdbefcc84e95c10450a25257dad17ae1850fdd0a8281d1bbf564"}
+{"event": "review_score", "seconds": 828.3404312133789, "path": "Ring/Good/000/A000_I08.png", "split": "held", "score": 0.7035771293883172}
+{"event": "review_score", "seconds": 828.5578074455261, "path": "Ring/Good/018/A000_I01.png", "split": "held", "score": 0.09546746490491942}
+{"event": "review_score", "seconds": 828.7845811843872, "path": "Ring/Good/018/A000_I02.png", "split": "held", "score": 0.8331872456263306}
+{"event": "review_score", "seconds": 829.0011298656464, "path": "Ring/Good/018/A000_I03.png", "split": "held", "score": 0.5810816478947839}
+{"event": "review_score", "seconds": 829.2421267032623, "path": "Ring/Good/018/A000_I04.png", "split": "held", "score": 0.7761078297578485}
+{"event": "review_score", "seconds": 829.4647207260132, "path": "Ring/Good/018/A000_I05.png", "split": "held", "score": 0.5264531480560497}
+{"event": "review_score", "seconds": 829.7190573215485, "path": "Ring/Good/018/A000_I06.png", "split": "held", "score": 0.6533574303842015}
+{"event": "review_score", "seconds": 829.9409756660461, "path": "Ring/Good/018/A000_I07.png", "split": "held", "score": 0.7489985875391586}
+{"event": "review_score", "seconds": 830.1611111164093, "path": "Ring/Good/018/A000_I08.png", "split": "held", "score": 0.7615581323211403}
+{"event": "review_score", "seconds": 830.3823599815369, "path": "Ring/Good/018/A000_I09.png", "split": "held", "score": 0.9277821226874011}
+{"event": "review_score", "seconds": 830.5956764221191, "path": "Ring/Good/018/A000_I10.png", "split": "held", "score": 0.9148023757936375}
+{"event": "review_score", "seconds": 830.8148996829987, "path": "Ring/Good/024/A000_I01.png", "split": "held", "score": 0.028935225183378516}
+{"event": "review_score", "seconds": 831.036299943924, "path": "Ring/Good/024/A000_I02.png", "split": "held", "score": 0.005481946505886302}
+{"event": "review_score", "seconds": 831.2511641979218, "path": "Ring/Good/024/A000_I03.png", "split": "held", "score": 0.8892668521179034}
+{"event": "review_score", "seconds": 831.460067987442, "path": "Ring/Good/024/A000_I04.png", "split": "held", "score": 0.9100415472698711}
+{"event": "review_score", "seconds": 831.679664850235, "path": "Ring/Good/024/A000_I05.png", "split": "held", "score": 0.6524069574075889}
+{"event": "review_score", "seconds": 831.8901071548462, "path": "Ring/Good/024/A000_I06.png", "split": "held", "score": 0.34017645989228634}
+{"event": "review_score", "seconds": 832.0947935581207, "path": "Ring/Good/024/A000_I07.png", "split": "held", "score": 0.997525191352043}
+{"event": "review_score", "seconds": 832.3051257133484, "path": "Ring/Good/024/A000_I08.png", "split": "held", "score": 0.20346797551618273}
+{"event": "review_score", "seconds": 832.5116860866547, "path": "Ring/Good/024/A000_I09.png", "split": "held", "score": 0.0030262430005798028}
+{"event": "review_score", "seconds": 832.7173342704773, "path": "Ring/Good/024/A000_I10.png", "split": "held", "score": 0.0003628513787770882}
+{"event": "review_score", "seconds": 832.9176065921783, "path": "Ring/Good/043/A000_I02.png", "split": "held", "score": 0.7617360347399695}
+{"event": "review_score", "seconds": 833.1191673278809, "path": "Ring/Good/043/A000_I03.png", "split": "held", "score": 0.12866399201357548}
+{"event": "review_score", "seconds": 833.3260900974274, "path": "Ring/Good/043/A000_I04.png", "split": "held", "score": 0.7562950410182767}
+{"event": "review_score", "seconds": 833.5497624874115, "path": "Ring/Good/043/A000_I05.png", "split": "held", "score": 0.635057972380808}
+{"event": "review_score", "seconds": 833.77161860466, "path": "Ring/Good/043/A000_I06.png", "split": "held", "score": 0.582394591029747}
+{"event": "review_score", "seconds": 833.9850876331329, "path": "Ring/Good/043/A000_I07.png", "split": "held", "score": 0.09052186741275}
+{"event": "review_score", "seconds": 834.2078909873962, "path": "Ring/Good/043/A000_I08.png", "split": "held", "score": 0.5124481357447653}
+{"event": "review_score", "seconds": 834.4233231544495, "path": "Ring/Good/043/A000_I09.png", "split": "held", "score": 0.5587663800753487}
+{"event": "review_score", "seconds": 834.6333005428314, "path": "Ring/Good/043/A000_I10.png", "split": "held", "score": 0.6400777005615932}
+{"event": "review_score", "seconds": 834.8366820812225, "path": "Ring/Good/045/A000_I01.png", "split": "held", "score": 0.46484542357797054}
+{"event": "review_score", "seconds": 835.0294506549835, "path": "Ring/Good/045/A000_I03.png", "split": "held", "score": 0.8234885347001148}
+{"event": "review_score", "seconds": 835.2258894443512, "path": "Ring/Good/045/A000_I04.png", "split": "held", "score": 0.5883763508566074}
+{"event": "review_score", "seconds": 835.434237241745, "path": "Ring/Good/045/A000_I05.png", "split": "held", "score": 0.5961888949173558}
+{"event": "review_score", "seconds": 835.6444358825684, "path": "Ring/Good/045/A000_I06.png", "split": "held", "score": 0.5714676004738127}
+{"event": "review_score", "seconds": 835.8626708984375, "path": "Ring/Good/045/A000_I07.png", "split": "held", "score": 0.13722681033738293}
+{"event": "review_score", "seconds": 836.0937213897705, "path": "Ring/Good/045/A000_I08.png", "split": "held", "score": 0.5110233658295741}
+{"event": "review_score", "seconds": 836.3218333721161, "path": "Ring/Good/045/A000_I09.png", "split": "held", "score": 0.6324178437521505}
+{"event": "review_score", "seconds": 836.5323405265808, "path": "Ring/NG/scratch_1_026/A000_I06.png", "split": "held", "score": 0.9658620006318048}
+{"event": "review_score", "seconds": 836.7541947364807, "path": "Ring/NG/scratch_1_026/A000_I07.png", "split": "held", "score": 0.9911515426155079}
+{"event": "finish", "seconds": 837.1222598552704, "status": "complete", "steps": 1908, "changed_inputs": []}

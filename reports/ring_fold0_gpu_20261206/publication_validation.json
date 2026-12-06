@@ -1,0 +1,41 @@
+{
+  "unittest": {
+    "passed": 13,
+    "failed": 0,
+    "command": "python -m unittest discover -s tests -v"
+  },
+  "manifest_example": {
+    "errors": 0,
+    "warnings": 0,
+    "image_contents_checked": false
+  },
+  "source_compilation_files": [
+    "experiments\\ring_fold0_gpu_20261206\\benchmark_worker.py",
+    "experiments\\ring_fold0_gpu_20261206\\detector_run.py",
+    "experiments\\ring_fold0_gpu_20261206\\experiment.py",
+    "experiments\\ring_fold0_gpu_20261206\\models.py",
+    "experiments\\ring_fold0_gpu_20261206\\prepare_ring_fold0.py",
+    "experiments\\ring_fold0_gpu_20261206\\reproduce_ring.py",
+    "experiments\\ring_fold0_gpu_20261206\\ring_initial.py",
+    "experiments\\ring_fold0_gpu_20261206\\ring_local.py",
+    "experiments\\ring_fold0_gpu_20261206\\runtime_models.py",
+    "experiments\\ring_fold0_gpu_20261206\\run_crops.py",
+    "experiments\\ring_fold0_gpu_20261206\\run_gpu.py",
+    "experiments\\ring_fold0_gpu_20261206\\time_ring.py",
+    "experiments\\ring_fold0_gpu_20261206\\execution_audit\\analyze_ring_results.py",
+    "experiments\\ring_fold0_gpu_20261206\\execution_audit\\download_ring_handoff.py",
+    "experiments\\ring_fold0_gpu_20261206\\execution_audit\\finish_ring_pipeline.py",
+    "experiments\\ring_fold0_gpu_20261206\\execution_audit\\github_publication.py",
+    "experiments\\ring_fold0_gpu_20261206\\execution_audit\\guarded_ring_worker.py",
+    "experiments\\ring_fold0_gpu_20261206\\execution_audit\\package_ring_results.py",
+    "experiments\\ring_fold0_gpu_20261206\\execution_audit\\ring_initial_audit.py",
+    "experiments\\ring_fold0_gpu_20261206\\execution_audit\\ring_preflight.py",
+    "experiments\\ring_fold0_gpu_20261206\\execution_audit\\run_ring_audited.py",
+    "experiments\\ring_fold0_gpu_20261206\\execution_audit\\run_ring_timing_guarded.py",
+    "experiments\\ring_fold0_gpu_20261206\\execution_audit\\verify_ring_models.py",
+    "tests\\test_manifest.py",
+    "tests\\test_ring_fold0_evidence.py"
+  ],
+  "git_diff_check": "passed",
+  "publication_policy": "All model binary bytes and numeric predictions unchanged; machine path redaction and explicit publication/read-package notes only."
+}

@@ -1,0 +1,7 @@
+{
+  "all_6_read_guards_passed": true,
+  "all_6_expected_png_and_detector_counts_passed": true,
+  "alarms_never_cancelled": true,
+  "source_summary_recomputed": true,
+  "input_files_unchanged": true
+}

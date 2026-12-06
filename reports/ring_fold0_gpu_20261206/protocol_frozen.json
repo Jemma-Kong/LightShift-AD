@@ -1,0 +1,18 @@
+{
+  "date_local": "2026-12-06",
+  "input_source_commit": "1936e7487f9961461aef0b956cc640134f41d01c",
+  "input_lfs_commit": "341b7c82ef63432b9a37b4bc6c9f5214cc66d0ea",
+  "input_zip_sha256": "2ad1680cd20d2097b05ec1500e6078d2c3cc08807e2414ac960761483fe0ac52",
+  "run_type": "One fixed Ring fold-0 development experiment, followed by same-device pixel A/B timing",
+  "split": "Specimen-disjoint 32 fit / 8 val / 20 held objects; ten illuminations per object; image_anomaly is the target",
+  "initial_model": "Reuse supplied CPU-trained layer4+FC head and frozen ImageNet prefix. Do not retrain or alter threshold.",
+  "local_training": "Exactly supplied ring_local.py: seed42, FasterRCNN ResNet18-FPN448, frozen BN, AdamW lr0.0002, batch2, 12 epochs. Fit masks only, excluding detectable=false.",
+  "crop_head": "Frozen ImageNet ResNet18; logistic regression C1/max_iter2000; fit GT boxes and same-light fit normal samples, both96px low/original crops. Inference uses low crop from first predicted box only.",
+  "calibration": "Max score among 40 validation image_anomaly=0 images, strict > threshold. No held-based model/seed/threshold selection.",
+  "routing": "40/200 images among initially released only, 0.75 score rank + 0.25 central darkness rank. Offline uses supplied frozen CPU routing. Timed runtime recomputes routing from actual GPU pixels and reports any drift.",
+  "merge": "Initial alarm OR selected local alarm; initial alarms cannot be cancelled.",
+  "timing": "Supplied time_ring.py and benchmark_worker.py; 3 fresh processes per arm, AB/BA/AB; batch1, one full200-image warmup per worker, OS cache not flushed. Report model loading/warmup separately; measured walltime includes PNG decode, actual CUDA inference, ranking/review, final alarm. Observational read guards remain enabled and their overhead is included.",
+  "reporting": "Report offline FP/FN, recovered and newly false alarms by image and specimen; actual runtime FP/FN/routing differences, coverage ceiling, latency/throughput/allocated and reserved VRAM. Three timing repeats are the same200 images, not600 independent samples.",
+  "leakage_limits": "Fit/val/held object isolation and byte/pixel duplicate checks; guarded fit-only gradient/crop/mask access, normal-val-only calibration before held; runtime workers cannot read labels/masks/reference scores. Supplied CPU initial provenance is audited from code/logs, not independently retrained. Official ImageNet initialization is declared; absolute exclusion of all pretraining overlap cannot be proven. Previous held results were already observed and this is development evaluation, not a new blind external test.",
+  "publication": "Produce local handoff first; do not upload Ring results in this turn without a new explicit upload request."
+}

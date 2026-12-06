@@ -1,0 +1,7 @@
+{
+  "uploaded_after_explicit_authorization": true,
+  "release": "https://github.com/Jemma-Kong/LightShift-AD/releases/tag/ring-fold0-results-20261206",
+  "base_commit": "d2f9ff87bb9c06c5d9fe55a780bd34643cacf6bc",
+  "result": "FP49/FN10 -> FP50/FN10; no recovered defects; one new FP",
+  "validation": "Original input, checkpoints and measurements unchanged; public path redaction and wording only."
+}
