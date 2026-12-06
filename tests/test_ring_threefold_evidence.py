@@ -20,7 +20,10 @@ def folders(fold):
 class RingThreefoldEvidenceTests(unittest.TestCase):
     def test_source_bytes_and_specimen_isolation(self):
         pre=load(REPORT/'audit/preflight.json');held=[]
-        for name,digest in pre['source_hashes'].items():self.assertEqual(hashlib.sha256((CODE/name).read_bytes()).hexdigest(),digest)
+        for name,digest in pre['source_hashes'].items():
+            # Audit keys retain their original Windows spelling; resolve the
+            # relative key portably without rewriting frozen audit evidence.
+            self.assertEqual(hashlib.sha256((CODE/name.replace('\\','/')).read_bytes()).hexdigest(),digest)
         for fold in range(3):
             p=REPORT/'historical_fold0/Ring_fold0.csv' if fold==0 else CODE/f'fold{fold}/Ring_fold{fold}.csv'
             rr=read(p);self.assertEqual(len(rr),600)
