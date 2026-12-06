@@ -1,0 +1,12 @@
+﻿id,scene_id,light,label,raw_score,C0
+vial/test_public/good/000_regular.png,vial/test_public/good/000,regular,0,2.0622963905334473,False
+vial/test_public/good/000_underexposed.png,vial/test_public/good/000,underexposed,0,2.5639309883117676,True
+vial/test_public/good/004_regular.png,vial/test_public/good/004,regular,0,2.1376125812530518,False
+vial/test_public/good/004_underexposed.png,vial/test_public/good/004,underexposed,0,2.5796425342559814,True
+vial/test_public/bad/011_overexposed.png,vial/test_public/bad/011,overexposed,1,2.202199935913086,False
+vial/test_public/bad/011_regular.png,vial/test_public/bad/011,regular,1,2.1504955291748047,False
+vial/test_public/bad/011_shift_1.png,vial/test_public/bad/011,shift_1,1,2.150179624557495,False
+vial/test_public/bad/011_shift_2.png,vial/test_public/bad/011,shift_2,1,2.1208908557891846,False
+vial/test_public/bad/011_shift_3.png,vial/test_public/bad/011,shift_3,1,2.1354024410247803,False
+vial/test_public/bad/011_shift_4.png,vial/test_public/bad/011,shift_4,1,2.2034711837768555,False
+vial/test_public/bad/011_underexposed.png,vial/test_public/bad/011,underexposed,1,2.714467763900757,True

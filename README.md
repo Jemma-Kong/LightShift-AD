@@ -15,6 +15,8 @@ Motor 的结果来自内部开发实验。同一实物有多张光照图，600 �
 
 ## 成员提交入口
 
+[成员四实验总报告与 PPT 资料入口](reports/member4_report_kit/README.md)
+
 - [成员三的基线与缓存交付](https://github.com/Jemma-Kong/LightShift-AD/tree/f3dac9fbfbaec8382ce8a15ecdba3c3ba720263e/)
 - [成员四的实验报告](https://github.com/Jemma-Kong/LightShift-AD/tree/8a2881e5e1f66c12e92cb6f9de5c3d7e55dc8420/reports/member_4)
 - [Motor 输入分辨率对照](https://github.com/Jemma-Kong/LightShift-AD/tree/8b1b0ac515b0c02d85295ded48a1250ca9bbcc00/reports/motor_resolution_20261205)

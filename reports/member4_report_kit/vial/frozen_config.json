@@ -1,0 +1,18 @@
+{
+  "target_recall": 0.9,
+  "development_minimum_tp": 70,
+  "initial_threshold": 2.2415344715118404,
+  "initial_threshold_hex": "0x1.1eea99fffffffp+1",
+  "boundary_score": 2.241534471511841,
+  "image_comparison": "raw_score > cutoff, float64",
+  "patch_threshold": 2.640497281296152,
+  "patch_threshold_rule": "normal calibration patch mean + 3 population SD",
+  "area_min": 0.0,
+  "coherence_min": 0.0,
+  "spatial_comparison": "retain if feature >= cutoff",
+  "threshold_only": 2.2415344715118404,
+  "development_retained_tp_target_for_all": 70,
+  "fit": "development only; maximize removed FPs while preserving all initial TPs, then choose smallest cutoff; C2 reuses C1 area",
+  "input_zip_sha256": "f19f6853b9a8d3ea515bf2ea50c864a011701062d2c074e0aaf0808daf2f0e25",
+  "verified_distance_shards": 30
+}

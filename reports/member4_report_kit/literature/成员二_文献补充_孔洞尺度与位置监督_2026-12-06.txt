@@ -1,0 +1,28 @@
+成员二文献补充｜Motor 孔洞、输入尺度与位置监督
+2026-12-06　供实验讨论和答辩使用
+
+前序材料：成员二 12 月 3 日的第二轮记录以采集条件变化、误报校准和特征适配为主，已标注摘要级阅读。原对比表含 PatchCore 与 MVTec AD 2。本次补充下面四篇，围绕正在运行的 448 局部定位实验。通用检测论文用于说明方法选择，工业论文用于说明位置标注的适用场景。以下均为转述。
+
+1. 为什么把整图放大，孔洞仍可能漏检？
+Singh 与 Davis，An Analysis of Scale Invariance in Object Detection — SNIP，CVPR 2018。作者研究目标在图像金字塔中呈现的尺度，按目标大小和输入尺度选择参与梯度更新的实例。他们的实验提示，输入尺寸和目标在网络里呈现的尺度要一起考虑。Motor 224→448 只增大整图；整图二分类仍可依赖孔洞以外的特征。后一条是我们的待验解释。SNIP 的通用目标检测实验并未验证 Motor，也没有证明高分辨率导致漏检。
+原文 https://openaccess.thecvf.com/content_cvpr_2018/html/Singh_An_Analysis_of_CVPR_2018_paper.html
+
+2. 为什么用 FPN？
+Lin 等，Feature Pyramid Networks for Object Detection，CVPR 2017。深层特征有较强的语义信息，浅层特征保留较密的空间采样。FPN 通过自顶向下路径与横向连接，把语义信息传到较高空间分辨率的层，在多层特征上检测不同尺度的目标。原文在 COCO 检测上验证。对 Motor，已有掩膜可生成缺陷框，使我们能够同时检查“整图报警”和“报警框是否覆盖孔洞”。低对比度、训练亚型不足仍会限制结果。现有检测包同时改变了头部、损失、增广和位置监督，净变化只能归于整套方案。
+原文 https://openaccess.thecvf.com/content_cvpr_2017/html/Lin_Feature_Pyramid_Networks_CVPR_2017_paper.html
+
+3. 工业缺陷为什么值得用位置标注？
+Tabernik 等，Segmentation-Based Deep-Learning Approach for Surface-Defect Detection，Journal of Intelligent Manufacturing，2020。作者先用像素标注学习缺陷区域，再结合分割结果与中间特征判断整件是否有缺陷。KolektorSDD 的工业表面裂纹实验说明，小样本条件下可以尝试这种局部监督。裂纹形态、采集条件和标注粒度都不同于 Motor。我们借用“检查模型找到了哪里”的实验逻辑；框命中只验证粗定位，不能当成像素级分割成绩。
+作者论文 https://data.vicos.si/publications/tabernik2020segmentation-based.pdf
+作者实验页 https://vicos.si/research/surface-defect-detection/industrial-surfaces/
+
+4. 如果想知道增益是不是来自位置监督，怎样设计消融？
+Božič、Tabernik、Skočaj，Mixed supervision for surface-defect detection: From weakly to fully supervised learning，Computers in Industry，2021。作者比较图级标签、部分像素标注与完整像素标注，在多个工业数据集上实验。在其研究条件下，部分精细标注也能接近全监督效果。我们的后续对照可以固定同一骨干和双头网络，始终训练整图分类头，只开关训练掩膜对应的辅助定位损失；保持训练实物、种子、增强和训练轮数一致。若比较标注预算，应按独立实物选取带掩膜样本，同件十张照明一并分配。
+原文 https://arxiv.org/abs/2104.06064
+
+怎样读本组结果
+既有三折开发评测中，448 找回 6 张缺陷，同时新增漏检 11 张，其中 10 张孔洞图来自 3 个实物。另一个工作点（各折验证零误报）下，224 和 448 的孔洞漏检为 3/40、10/40，折外整图误报分别为 9/300、2/300。实际误报不同，因此不能单用这两个孔洞漏检数断定模型优劣。hole_1_003 是原训练集唯一的 hole_1，轮到它做折外评测时，两种模型都缺同亚型训练样本。
+收到定位输出后，按相同折、相同图片，列四个孔洞实物各自的检出数、可辨识照片数及 IoU≥0.5 的命中数；同时给出整图实际误报、每图误报框和漏检数。额外列出有报警但没框中孔洞的案例。所有调参在开发资料内完成。以上论文提供机制和对照设计，Motor 是否获益由本组折外及独立验证决定。
+
+可用于答辩的一段话
+我们观察到，放大整张电机图后，孔洞漏检仍集中在少数实物。已有研究表明，目标尺度、特征图的空间分辨率和训练时提供的位置信息是三个可以分别研究的因素。因此我们先固定分类方法比较输入尺寸，再在相同的 448 输入下训练带位置监督的检测器，并同时考察整图误报和孔洞定位。项目的贡献是用真实多照明、按实物隔离的对照检验这些因素，报告收益和失效条件。

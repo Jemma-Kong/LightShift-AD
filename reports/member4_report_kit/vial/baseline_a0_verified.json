@@ -1,0 +1,282 @@
+{
+  "threshold": 2.6982546399248517,
+  "normal_calibration_n": 41,
+  "reports": {
+    "development": {
+      "image": {
+        "normal": 21,
+        "anomalous": 77,
+        "fp": 0,
+        "fn": 61,
+        "tp": 16,
+        "tn": 21,
+        "fpr": 0.0,
+        "recall": 0.2077922077922078,
+        "auroc": 0.7538651824366109
+      },
+      "by_light": {
+        "overexposed": {
+          "normal": 3,
+          "anomalous": 11,
+          "fp": 0,
+          "fn": 9,
+          "tp": 2,
+          "tn": 3,
+          "fpr": 0.0,
+          "recall": 0.18181818181818182,
+          "auroc": 0.7878787878787878
+        },
+        "regular": {
+          "normal": 3,
+          "anomalous": 11,
+          "fp": 0,
+          "fn": 9,
+          "tp": 2,
+          "tn": 3,
+          "fpr": 0.0,
+          "recall": 0.18181818181818182,
+          "auroc": 0.7878787878787878
+        },
+        "shift_1": {
+          "normal": 3,
+          "anomalous": 11,
+          "fp": 0,
+          "fn": 9,
+          "tp": 2,
+          "tn": 3,
+          "fpr": 0.0,
+          "recall": 0.18181818181818182,
+          "auroc": 0.7878787878787878
+        },
+        "shift_2": {
+          "normal": 3,
+          "anomalous": 11,
+          "fp": 0,
+          "fn": 9,
+          "tp": 2,
+          "tn": 3,
+          "fpr": 0.0,
+          "recall": 0.18181818181818182,
+          "auroc": 0.7878787878787878
+        },
+        "shift_3": {
+          "normal": 3,
+          "anomalous": 11,
+          "fp": 0,
+          "fn": 9,
+          "tp": 2,
+          "tn": 3,
+          "fpr": 0.0,
+          "recall": 0.18181818181818182,
+          "auroc": 0.7575757575757576
+        },
+        "shift_4": {
+          "normal": 3,
+          "anomalous": 11,
+          "fp": 0,
+          "fn": 7,
+          "tp": 4,
+          "tn": 3,
+          "fpr": 0.0,
+          "recall": 0.36363636363636365,
+          "auroc": 0.8181818181818181
+        },
+        "underexposed": {
+          "normal": 3,
+          "anomalous": 11,
+          "fp": 0,
+          "fn": 9,
+          "tp": 2,
+          "tn": 3,
+          "fpr": 0.0,
+          "recall": 0.18181818181818182,
+          "auroc": 0.48484848484848486
+        }
+      }
+    },
+    "check": {
+      "image": {
+        "normal": 14,
+        "anomalous": 28,
+        "fp": 0,
+        "fn": 13,
+        "tp": 15,
+        "tn": 14,
+        "fpr": 0.0,
+        "recall": 0.5357142857142857,
+        "auroc": 0.8801020408163266
+      },
+      "by_light": {
+        "overexposed": {
+          "normal": 2,
+          "anomalous": 4,
+          "fp": 0,
+          "fn": 2,
+          "tp": 2,
+          "tn": 2,
+          "fpr": 0.0,
+          "recall": 0.5,
+          "auroc": 1.0
+        },
+        "regular": {
+          "normal": 2,
+          "anomalous": 4,
+          "fp": 0,
+          "fn": 2,
+          "tp": 2,
+          "tn": 2,
+          "fpr": 0.0,
+          "recall": 0.5,
+          "auroc": 1.0
+        },
+        "shift_1": {
+          "normal": 2,
+          "anomalous": 4,
+          "fp": 0,
+          "fn": 2,
+          "tp": 2,
+          "tn": 2,
+          "fpr": 0.0,
+          "recall": 0.5,
+          "auroc": 1.0
+        },
+        "shift_2": {
+          "normal": 2,
+          "anomalous": 4,
+          "fp": 0,
+          "fn": 2,
+          "tp": 2,
+          "tn": 2,
+          "fpr": 0.0,
+          "recall": 0.5,
+          "auroc": 0.875
+        },
+        "shift_3": {
+          "normal": 2,
+          "anomalous": 4,
+          "fp": 0,
+          "fn": 2,
+          "tp": 2,
+          "tn": 2,
+          "fpr": 0.0,
+          "recall": 0.5,
+          "auroc": 0.875
+        },
+        "shift_4": {
+          "normal": 2,
+          "anomalous": 4,
+          "fp": 0,
+          "fn": 2,
+          "tp": 2,
+          "tn": 2,
+          "fpr": 0.0,
+          "recall": 0.5,
+          "auroc": 0.875
+        },
+        "underexposed": {
+          "normal": 2,
+          "anomalous": 4,
+          "fp": 0,
+          "fn": 1,
+          "tp": 3,
+          "tn": 2,
+          "fpr": 0.0,
+          "recall": 0.75,
+          "auroc": 0.75
+        }
+      }
+    },
+    "all_public_exploratory": {
+      "image": {
+        "normal": 35,
+        "anomalous": 105,
+        "fp": 0,
+        "fn": 74,
+        "tp": 31,
+        "tn": 35,
+        "fpr": 0.0,
+        "recall": 0.29523809523809524,
+        "auroc": 0.8092517006802722
+      },
+      "by_light": {
+        "overexposed": {
+          "normal": 5,
+          "anomalous": 15,
+          "fp": 0,
+          "fn": 11,
+          "tp": 4,
+          "tn": 5,
+          "fpr": 0.0,
+          "recall": 0.26666666666666666,
+          "auroc": 0.8666666666666666
+        },
+        "regular": {
+          "normal": 5,
+          "anomalous": 15,
+          "fp": 0,
+          "fn": 11,
+          "tp": 4,
+          "tn": 5,
+          "fpr": 0.0,
+          "recall": 0.26666666666666666,
+          "auroc": 0.8666666666666667
+        },
+        "shift_1": {
+          "normal": 5,
+          "anomalous": 15,
+          "fp": 0,
+          "fn": 11,
+          "tp": 4,
+          "tn": 5,
+          "fpr": 0.0,
+          "recall": 0.26666666666666666,
+          "auroc": 0.88
+        },
+        "shift_2": {
+          "normal": 5,
+          "anomalous": 15,
+          "fp": 0,
+          "fn": 11,
+          "tp": 4,
+          "tn": 5,
+          "fpr": 0.0,
+          "recall": 0.26666666666666666,
+          "auroc": 0.8533333333333333
+        },
+        "shift_3": {
+          "normal": 5,
+          "anomalous": 15,
+          "fp": 0,
+          "fn": 11,
+          "tp": 4,
+          "tn": 5,
+          "fpr": 0.0,
+          "recall": 0.26666666666666666,
+          "auroc": 0.8133333333333334
+        },
+        "shift_4": {
+          "normal": 5,
+          "anomalous": 15,
+          "fp": 0,
+          "fn": 9,
+          "tp": 6,
+          "tn": 5,
+          "fpr": 0.0,
+          "recall": 0.4,
+          "auroc": 0.8533333333333334
+        },
+        "underexposed": {
+          "normal": 5,
+          "anomalous": 15,
+          "fp": 0,
+          "fn": 10,
+          "tp": 5,
+          "tn": 5,
+          "fpr": 0.0,
+          "recall": 0.3333333333333333,
+          "auroc": 0.6
+        }
+      }
+    }
+  }
+}
