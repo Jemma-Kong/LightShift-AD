@@ -1,0 +1,21 @@
+﻿文献或原笔记题名,原文入口（历史条目沿用原记录）,对应研究问题,已有阅读状态
+The MVTec AD 2 Dataset: Advanced Scenarios for Unsupervised Anomaly Detection,https://arxiv.org/abs/2503.21622,项目主数据集与评测协议来源;表VII给出可引用的官方基线锚点;表I给出可核对的数据规模,成员三整理 / 成员二已用原文核对表I、表VII、附录B-B
+Towards Total Recall in Industrial Anomaly Detection (PatchCore),https://arxiv.org/abs/2106.08265,本项目基线。要点:无梯度训练，只有建库+查询;预处理、层选择、库容量、汇总方式都是超参,成员三整理;成员二已核对 arXiv 元数据、仓库状态码
+Anomaly Detection via Reverse Distillation From One-Class Embedding (RD4AD),https://openaccess.thecvf.com/content/CVPR2022/html/Deng_Anomaly_Detection_via_Reverse_Distillation_From_One-Class_Embedding_CVPR_2022_paper.html,后续对照:重建正常表示 vs 查正常特征库，对光照反应可能不同,成员三整理·成员二未读原文
+EfficientAD: Accurate Visual Anomaly Detection at Millisecond-Level Latencies,https://openaccess.thecvf.com/content/WACV2024/html/Batzner_EfficientAD_Accurate_Visual_Anomaly_Detection_at_Millisecond-Level_Latencies_WACV_2024_paper.html,效率对照与轻量方案参考;常规光好、混合光照掉得多(30.8->19.2)值得注意,成员三整理·成员二未读原文
+Robust Distribution Alignment for Industrial Anomaly Detection under Distribution Shift (RoDA),https://arxiv.org/abs/2503.14910,特征适配方向最贴近且与 PatchCore 同构;§3.2 明确写了'偏移导致分数整体升高且patch间不均匀'，可作为我们假设的文献出处,成员二精读·表1数字已核对(98.81-80.23=18.58 与正文一致)
+Visual Anomaly Detection under Complex View-Illumination Interplay: A Large-Scale Benchmark (M2AD),https://arxiv.org/abs/2505.10996,证明光照/视角耦合是公开未解难题;提供独立的分辨率证据(256不够);其分光照+配对报告方式可照搬,成员二精读·表4与§4.2分辨率数字已核对
+Attention Fusion Reverse Distillation for Multi-Lighting Image Anomaly Detection (AFRD),https://arxiv.org/abs/2406.04573,说明'多光源重拍'路线已有人做;但不能解决我们单图设定，故不算'我们的问题已被解决',成员二仅读摘要
+Noise Fusion-based Distillation Learning for Anomaly Detection in Complex Industrial Environments (HetNet),https://arxiv.org/abs/2506.16050,'噪声生成'与'把光照变化纳入正常分布'的增强思路同源，是下一篇精读候选,成员二仅读摘要(全文可得，未读)
+Distribution-free false-alarm calibration and chance-corrected spatial evaluation for industrial anomaly detection,https://arxiv.org/abs/2608.15090,"直接决定我们能否声称低误报:can 46 张/sheet_metal 19 张校准图,当前'0/24 误报'不具统计意义;提供报告规范",成员二仅读摘要(高优先级必读)
+ShiftBench: A Robustness Benchmark for Industrial Visual Anomaly Detection under Distribution Shift,https://arxiv.org/abs/2612.00491,"①为'用合成偏移评测'提供合法性;②报告模板(偏移x严重度)可照搬;③证明光照鲁棒性已被基准化,我们不能再声称'没人系统做过'",成员二仅读摘要(高优先级必读)
+SPARC: Subspace Position-Aware Robust Few-Shot Calibration for Distribution-Shifted Industrial Anomaly Detection,https://arxiv.org/abs/2608.18585,与 RoDA 互补的轻量路线(校准而非优化);比 RoDA 更贴'换批次'场景,成员二仅读摘要(优先级2)
+Robust Logical Anomaly Detection under Capture Shifts via Synthetic Anomalies,https://arxiv.org/abs/2610.18295,提供'干净基准高分掩盖采集条件敏感性'的强证据;其'合成异常+判别'路线是我们框架外的备选,成员二仅读摘要(优先级2)
+EviRef: Evidence-Specific Memories for Logical Anomaly Detection across Capture Conditions,https://arxiv.org/abs/2611.19172,若做'分光照建库'必须先排除的相近工作('按条件建多个记忆'同源),成员二仅读摘要(优先级3)
+MS-AD: A Metal Stamping Dataset for Visual Anomaly Detection Under Real-World Conditions,未获取(建议按标题检索 IEEE Xplore),"若需'真实产线'补充验证,是与 sheet_metal 最接近的备选数据源","成员二仅登记,未读"
+Singh 与 Davis，An Analysis of Scale Invariance in Object Detection — SNIP，CVPR 2018,https://openaccess.thecvf.com/content_cvpr_2018/html/Singh_An_Analysis_of_CVPR_2018_paper.html,Motor 尺度与位置监督；详见原笔记,已有成员二补充笔记
+Lin 等，Feature Pyramid Networks for Object Detection，CVPR 2017,https://openaccess.thecvf.com/content_cvpr_2017/html/Lin_Feature_Pyramid_Networks_CVPR_2017_paper.html,Motor 尺度与位置监督；详见原笔记,已有成员二补充笔记
+Božič、Tabernik、Skočaj，Mixed supervision for surface-defect detection: From weakly to fully supervised learning，Computers in Industry，2021,https://arxiv.org/abs/2104.06064,Motor 尺度与位置监督；详见原笔记,已有成员二补充笔记
+Zero-DCE,https://openaccess.thecvf.com/content_CVPR_2020/html/Guo_Zero-Reference_Deep_Curve_Estimation_for_Low-Light_Image_Enhancement_CVPR_2020_paper.html,暗图四组对照中的预训练增强器,本次补充入口，成员二待精读
+FeatEnHancer,https://openaccess.thecvf.com/content/ICCV2023/papers/Hashmi_FeatEnHancer_Enhancing_Hierarchical_Features_for_Object_Detection_and_Beyond_Under_ICCV_2023_paper.pdf,任务驱动的特征增强，供第二轮微调讨论,本次补充入口，成员二待精读
+Retinexformer,https://openaccess.thecvf.com/content/ICCV2023/html/Cai_Retinexformer_One-stage_Retinex-based_Transformer_for_Low-light_Image_Enhancement_ICCV_2023_paper.html,关注提亮过程中的图像退化及低照度检测实验,本次补充入口，成员二待精读

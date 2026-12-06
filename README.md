@@ -15,6 +15,8 @@ Motor 的结果来自内部开发实验。同一实物有多张光照图，600 �
 
 ## 成员提交入口
 
+[成员二文献总表与优先阅读任务](docs/member2_literature/README.md)
+
 [成员四实验总报告与 PPT 资料入口](reports/member4_report_kit/README.md)
 
 - [成员三的基线与缓存交付](https://github.com/Jemma-Kong/LightShift-AD/tree/f3dac9fbfbaec8382ce8a15ecdba3c3ba720263e/)
