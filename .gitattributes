@@ -3,3 +3,4 @@
 *.md text eol=lf
 *.yml text eol=lf
 *.json text eol=lf
+handoff/member1_gpu/ring_fold0_gpu_handoff.zip filter=lfs diff=lfs merge=lfs -text

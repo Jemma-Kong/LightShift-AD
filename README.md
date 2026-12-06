@@ -1,5 +1,7 @@
 # LightShift-AD
 
+[成员一 GPU：Ring 完整交接包（数据、权重、后两折代码）](handoff/member1_gpu/README.md)
+
 同一个零件换一种光照，缺陷还看得出来吗？LightShift-AD 研究工业质检中的误报和漏检，并记录减少漏检需要付出的计算成本。
 
 ## 当前进展 · 2026-12-06
