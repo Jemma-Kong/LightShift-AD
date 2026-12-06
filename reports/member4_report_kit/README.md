@@ -21,7 +21,7 @@
 
 **Ring：同一处划伤为什么连续漏检？** 同一个划伤实物在 10 种光照下均被初检放行，40 张复查图只选中其中 2 张。两张的实际裁块都包含全部 366 个划伤标注像素；复核分数为 0.965862 和 0.991152，均低于冻结阈值 0.991768。新增误报的正常件得分 0.997525。图中青色为真实划伤、橙色为首选框、紫色为实际裁块。[三张案例图](ring_fold0_cases/three_cases.png) · [像素覆盖表](ring_fold0_cases/mask_overlap.csv)
 
-**vial：增强让哪些区域更显眼？** 三个瓶子各有七种光照。正常瓶 good/004 新增五张误报，其中四张增强后热图峰值靠近瓶身标记。缺陷瓶 bad/011 找回六张，热区与真实缺陷是否重合仍待掩膜核验。[配对案例页](vial_dark/paired_review/vial_pair_case_page.png) · [21 张逐图分数](vial_dark/paired_review/vial_paired_scores.csv)
+**vial：增强让哪些区域更显眼？** 三个瓶子各有七种光照。正常瓶 good/004 新增五张误报，其中四张增强后热图峰值靠近瓶身标记。缺陷瓶 bad/011 的六张非欠曝图在增强后从漏报转为报警。与真实掩膜对齐后，六张图的热图峰值命中缺陷均为零，缺陷内外的平均响应均升高。第七张欠曝对照增强前后均报警，两次峰值都在缺陷外。七张图对应同一实物。[真实轮廓叠图](vial_dark/bad011_location/seven_lights.png) · [逐光照核验表](vial_dark/bad011_location/seven_lights.csv)。[配对案例页](vial_dark/paired_review/vial_pair_case_page.png) · [21 张逐图分数](vial_dark/paired_review/vial_paired_scores.csv)
 
 [11 张案例清单](vial/case_selection.csv) 列出 bad/011 的 7 种光照，以及两个正常场景各自的常规光、欠曝图。用 id 在本地数据集的 vial/test_public 下定位。按场景排图，标明真值、分数和是否报警。原图由成员三提供或从项目使用的 MVTec AD 2 数据获取。
 

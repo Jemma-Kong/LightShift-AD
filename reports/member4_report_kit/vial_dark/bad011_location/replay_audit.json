@@ -1,0 +1,60 @@
+{
+  "source": "Kaggle zaidenthiha/mvtec-ad-2-dataset, vial/test_public/bad/011",
+  "threshold_strictly_greater_than": 2.2415344715118404,
+  "execution": "Local CPU, original fixed memory bank and Zero-DCE weights; A and D replayed together per image.",
+  "memory_bank_sha256": "57c921a90b39813e950cb54c7f5b4dd48bd5c2586f82fc240d364f496e0b0abf",
+  "max_abs_score_error_vs_prior_kaggle": 1.6689300537109375e-06,
+  "per_image_score_audit": [
+    {
+      "sample": "vial/test_public/bad/011_shift_3.png",
+      "A_abs_error": 9.5367431640625e-07,
+      "D_abs_error": 7.152557373046875e-07,
+      "alarms_match": true
+    },
+    {
+      "sample": "vial/test_public/bad/011_shift_4.png",
+      "A_abs_error": 7.152557373046875e-07,
+      "D_abs_error": 1.1920928955078125e-06,
+      "alarms_match": true
+    },
+    {
+      "sample": "vial/test_public/bad/011_underexposed.png",
+      "A_abs_error": 2.384185791015625e-07,
+      "D_abs_error": 1.6689300537109375e-06,
+      "alarms_match": true
+    },
+    {
+      "sample": "vial/test_public/bad/011_overexposed.png",
+      "A_abs_error": 0.0,
+      "D_abs_error": 4.76837158203125e-07,
+      "alarms_match": true
+    },
+    {
+      "sample": "vial/test_public/bad/011_regular.png",
+      "A_abs_error": 4.76837158203125e-07,
+      "D_abs_error": 7.152557373046875e-07,
+      "alarms_match": true
+    },
+    {
+      "sample": "vial/test_public/bad/011_shift_1.png",
+      "A_abs_error": 2.384185791015625e-07,
+      "D_abs_error": 7.152557373046875e-07,
+      "alarms_match": true
+    },
+    {
+      "sample": "vial/test_public/bad/011_shift_2.png",
+      "A_abs_error": 1.1920928955078125e-06,
+      "D_abs_error": 0.0,
+      "alarms_match": true
+    }
+  ],
+  "mask_sha256": {
+    "011_regular": "35a77c20b5097de5ee9081b54be40defc1215d4f4dcb0198eec6732b8642ca13",
+    "011_overexposed": "35a77c20b5097de5ee9081b54be40defc1215d4f4dcb0198eec6732b8642ca13",
+    "011_shift_1": "35a77c20b5097de5ee9081b54be40defc1215d4f4dcb0198eec6732b8642ca13",
+    "011_shift_2": "35a77c20b5097de5ee9081b54be40defc1215d4f4dcb0198eec6732b8642ca13",
+    "011_shift_3": "35a77c20b5097de5ee9081b54be40defc1215d4f4dcb0198eec6732b8642ca13",
+    "011_shift_4": "35a77c20b5097de5ee9081b54be40defc1215d4f4dcb0198eec6732b8642ca13",
+    "011_underexposed": "35a77c20b5097de5ee9081b54be40defc1215d4f4dcb0198eec6732b8642ca13"
+  }
+}
