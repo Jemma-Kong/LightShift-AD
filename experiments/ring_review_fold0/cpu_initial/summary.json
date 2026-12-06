@@ -1,0 +1,8 @@
+{
+  "device": "cpu",
+  "threshold": 0.4166110157966614,
+  "review_count": 40,
+  "held": 200,
+  "FP": 49,
+  "FN": 10
+}
