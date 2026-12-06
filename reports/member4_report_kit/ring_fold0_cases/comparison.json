@@ -1,0 +1,50 @@
+[
+  {
+    "path": "A",
+    "repeat": 1,
+    "ms": 95.96349950006697,
+    "decision_differences": 0,
+    "FP": 49,
+    "FN": 10
+  },
+  {
+    "path": "B",
+    "repeat": 1,
+    "ms": 143.93615250010043,
+    "decision_differences": 0,
+    "FP": 50,
+    "FN": 10
+  },
+  {
+    "path": "B",
+    "repeat": 2,
+    "ms": 144.12776850003866,
+    "decision_differences": 0,
+    "FP": 50,
+    "FN": 10
+  },
+  {
+    "path": "A",
+    "repeat": 2,
+    "ms": 95.3236559999641,
+    "decision_differences": 0,
+    "FP": 49,
+    "FN": 10
+  },
+  {
+    "path": "A",
+    "repeat": 3,
+    "ms": 94.7758905000228,
+    "decision_differences": 0,
+    "FP": 49,
+    "FN": 10
+  },
+  {
+    "path": "B",
+    "repeat": 3,
+    "ms": 140.3626444999827,
+    "decision_differences": 0,
+    "FP": 50,
+    "FN": 10
+  }
+]
