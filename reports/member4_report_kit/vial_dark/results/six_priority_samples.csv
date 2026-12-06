@@ -1,0 +1,7 @@
+﻿sample_id,scene_id,split,light,label,A_score,A_alarm,D_score,D_alarm,D_change,B_score,B_alarm,B_change,C_score,C_alarm,C_change
+vial/test_public/good/000_underexposed.png,vial/test_public/good/000,check,underexposed,0,2.5639309883117676,1,2.6347885131835938,1,,2.500781536102295,1,,2.6347885131835938,1,
+vial/test_public/good/004_underexposed.png,vial/test_public/good/004,check,underexposed,0,2.5796425342559814,1,2.606914758682251,1,,2.489861249923706,1,,2.606914758682251,1,
+vial/test_public/bad/002_underexposed.png,vial/test_public/bad/002,check,underexposed,1,2.877224922180176,1,2.892256259918213,1,,2.8566436767578125,1,,2.892256259918213,1,
+vial/test_public/bad/005_underexposed.png,vial/test_public/bad/005,check,underexposed,1,2.7842860221862793,1,2.9138453006744385,1,,2.720165252685547,1,,2.9138453006744385,1,
+vial/test_public/bad/009_underexposed.png,vial/test_public/bad/009,check,underexposed,1,2.507270574569702,1,2.4994382858276367,1,,2.440113067626953,1,,2.4994382858276367,1,
+vial/test_public/bad/011_underexposed.png,vial/test_public/bad/011,check,underexposed,1,2.714467763900757,1,2.672135829925537,1,,2.6020314693450928,1,,2.672135829925537,1,

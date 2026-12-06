@@ -1,0 +1,5 @@
+split,arm,threshold,FP,FN
+development,A,2.2415344715118404,9,7
+development,D,2.4010417461395264,9,23
+check,A,2.2415344715118404,3,6
+check,D,2.4010417461395264,2,5

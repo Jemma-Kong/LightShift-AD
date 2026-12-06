@@ -1,0 +1,14 @@
+{
+  "asset_mode": "Kaggle expanded files, all archived members verified before repacking",
+  "original_zip_sha256": {
+    "v4_light_scores.zip": "f19f6853b9a8d3ea515bf2ea50c864a011701062d2c074e0aaf0808daf2f0e25",
+    "prior_vial_results.zip": "729f1fd230b9ed5e84e08ad92abe42e9574851f008d63ffe280f851eacf3770a"
+  },
+  "repacked_zip_sha256": {
+    "v4_light_scores.zip": "87611601ef882815425378f8dca4ddcc704a52a236caac409d5465b5903a631d",
+    "prior_vial_results.zip": "da89cacf76b45d4bfc68da931d1b72bb853176a423151105eead2653465c69ab"
+  },
+  "original_frozen_config_sha256": "445218a952b3549f9b4b0c01ccf94e6fc7e4027eabc6dd3e0fff4714b86d3675",
+  "verified_member_count": 85,
+  "frozen_config_change": "input_zip_sha256 updated to reflect repackaging only"
+}
