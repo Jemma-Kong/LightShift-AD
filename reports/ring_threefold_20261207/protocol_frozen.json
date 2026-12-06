@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-07",
+  "scope": "Complete Ring folds1/2 using source bb3eb14; retain historical fold0 exactly. Publish results and handoff after execution; prepare a message for Jemma.",
+  "selection": "No new seeds/model/threshold/routing/budget changes. Original full images; no dark-image enhancement.",
+  "training": "Per fold independent pretrained ResNet18 initial head, 35epoch max/lr0.0002/patience7/seed42; locator448 12epochs/AdamW0.0002/batch2/seed42, BN eval; crop head fixedImageNet96px/LogisticRegression C1 on fit two-scale crops.",
+  "calibration": "Initial head weight selection/threshold on its val only. Crop threshold max val-normal score, strict>. Held never influences model/threshold choices.",
+  "routing": "40 of200 batch inputs selected only among initial releases, 0.75 score rank +0.25 central darkness rank; first detector box and low crop; OR initial alarms.",
+  "timing": "Unchanged time_ring.py, A/B each3 fresh workers AB/BA/AB, batch1, warm200 then measured200, PNG decode actual, no reference/GT driving worker. GPU scores/routing drift retained separately from offline tables.",
+  "audit": "Initial feature extraction is fixed eval/no-grad on all images; head feature access guarded to fit or val only. Original code executed via observational wrappers; local fit/mask/calibration/held guards. Strict no data writes for hardlinked original data/weights.",
+  "interpretation": "Answer selection coverage, conditional recovery by image/specimen and new FP, computation cost, and actual GPU drift per fold. Historical fold0 initial was CPU; new initial trained GPU. All600 images have previous project exposure; cross-validation development not a fresh external blind test. Only three fold-held results pooled once (600 total, normal310/defect290); timing repetitions not independent samples.",
+  "original_source_bytes": "Kept including CRCRLF line endings; no normalization of executed source.",
+  "publication": "Explicit user authorization to publish these results to GitHub; private earlier studies excluded."
+}

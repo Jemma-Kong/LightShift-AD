@@ -1,0 +1,13 @@
+{
+  "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:26:47) [MSC v.1942 64 bit (AMD64)]",
+  "torch": "2.11.0+cu130",
+  "cuda_runtime": "13.0",
+  "cudnn": 91900,
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "float32_matmul_precision": "highest",
+  "matmul_allow_tf32": false,
+  "cudnn_allow_tf32": true,
+  "deterministic_algorithms": false,
+  "source_initial_threads": 4,
+  "observer_default_other_stage_threads": 6
+}

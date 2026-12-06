@@ -1,0 +1,694 @@
+{
+  "fold": 2,
+  "initial_execution_origin": "new GPU checkpoint trained in this run",
+  "offline": {
+    "A": {
+      "images": 200,
+      "normal": 110,
+      "defect": 90,
+      "TP": 62,
+      "FP": 41,
+      "FN": 28,
+      "TN": 69,
+      "FPR": 0.37272727272727274,
+      "FNR": 0.3111111111111111,
+      "recall": 0.6888888888888889,
+      "precision": 0.6019417475728155,
+      "accuracy": 0.655,
+      "balanced_accuracy": 0.658080808080808
+    },
+    "B": {
+      "images": 200,
+      "normal": 110,
+      "defect": 90,
+      "TP": 65,
+      "FP": 42,
+      "FN": 25,
+      "TN": 68,
+      "FPR": 0.38181818181818183,
+      "FNR": 0.2777777777777778,
+      "recall": 0.7222222222222222,
+      "precision": 0.6074766355140186,
+      "accuracy": 0.665,
+      "balanced_accuracy": 0.6702020202020202
+    },
+    "changes": {
+      "review_count": 40,
+      "initial_misses": 28,
+      "selected_initial_misses": 14,
+      "miss_selection_recall": 0.5,
+      "unselected_initial_misses": 14,
+      "best_possible_final_FN": 14,
+      "recovered_images": [
+        "Ring/NG/hole_1_030/A000_I03.png",
+        "Ring/NG/hole_1_030/A000_I04.png",
+        "Ring/NG/hole_1_030/A000_I07.png"
+      ],
+      "recovered_objects": [
+        "hole_1_030"
+      ],
+      "new_FP_images": [
+        "Ring/Good/042/A000_I05.png"
+      ],
+      "new_FP_objects": [
+        "042"
+      ]
+    },
+    "initial_threshold": 0.37598660588264465,
+    "crop_threshold": 0.9873861897107671
+  },
+  "runtime": [
+    {
+      "fold": 2,
+      "arm": "A",
+      "repeat": 1,
+      "metrics": {
+        "images": 200,
+        "normal": 110,
+        "defect": 90,
+        "TP": 62,
+        "FP": 41,
+        "FN": 28,
+        "TN": 69,
+        "FPR": 0.37272727272727274,
+        "FNR": 0.3111111111111111,
+        "recall": 0.6888888888888889,
+        "precision": 0.6019417475728155,
+        "accuracy": 0.655,
+        "balanced_accuracy": 0.658080808080808
+      },
+      "offline_initial_alarm_differences": 0,
+      "offline_final_alarm_differences": 0,
+      "initial_score_max_abs_delta": 0.0028232932090759277,
+      "timing": {
+        "batch_seconds": 6.617545499990229,
+        "milliseconds_per_input": 33.08772749995114,
+        "throughput_images_per_second": 30.22268603975527,
+        "initial_phase_ms": 6617.513300006976,
+        "initial_png_read_decode_ms": 4495.918499917025,
+        "initial_preprocess_transfer_infer_score_ms": 2069.7306997317355,
+        "brightness_ms": 0.0,
+        "batch_sort_ms": 0.0,
+        "selection_ready_ms": 6617.513300006976,
+        "review_png_reread_decode_ms": 0.0,
+        "review_detector_ms": 0.0,
+        "review_crop_low_ms": 0.0,
+        "review_count": 0,
+        "detector_calls": 0,
+        "crop_encoder_calls": 0,
+        "png_read_count": 200,
+        "initial_compute_p95_ms": 14.18605998478597,
+        "per_image_total_compute_p95_ms": 14.18605998478597,
+        "batch_release_final_ready_p95_ms": 6257.623819985019,
+        "fold": 2,
+        "path": "A",
+        "repeat": 1,
+        "cuda_context_init_seconds": 0.1256137000164017,
+        "model_loading": {
+          "classifier_load_seconds": 0.20343659998616204
+        },
+        "warmup_seconds": 6.583121599978767,
+        "warmup_full_batches": 1,
+        "peak_allocated_bytes": 69453312,
+        "peak_reserved_bytes": 88080384,
+        "current_allocated_bytes": 53282304,
+        "measured_png_opens": 200,
+        "batch_size": 1,
+        "cache_policy": "OS cache not flushed; decode every PNG on each initial pass; B reopens40 selected PNGs; only scalar scores/brightness retained, no decoded image cache",
+        "timed_scope": "Wall-clock from first PNG open through final alarm objects, including IO/decode, preprocessing, real CUDA models, scalar transfer, brightness, batch ranking and review. Model loading, warmup, head rebuild and report serialization excluded.",
+        "reference_files_read_during_worker": 0,
+        "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+        "torch": "2.11.0+cu130",
+        "crop_threshold": null,
+        "initial_threshold": 0.37598660588264465
+      }
+    },
+    {
+      "fold": 2,
+      "arm": "B",
+      "repeat": 1,
+      "metrics": {
+        "images": 200,
+        "normal": 110,
+        "defect": 90,
+        "TP": 65,
+        "FP": 42,
+        "FN": 25,
+        "TN": 68,
+        "FPR": 0.38181818181818183,
+        "FNR": 0.2777777777777778,
+        "recall": 0.7222222222222222,
+        "precision": 0.6074766355140186,
+        "accuracy": 0.665,
+        "balanced_accuracy": 0.6702020202020202
+      },
+      "offline_initial_alarm_differences": 0,
+      "offline_final_alarm_differences": 0,
+      "initial_score_max_abs_delta": 0.0028232932090759277,
+      "timing": {
+        "batch_seconds": 9.466148800012888,
+        "milliseconds_per_input": 47.33074400006444,
+        "throughput_images_per_second": 21.12791634964873,
+        "initial_phase_ms": 7363.199200015515,
+        "initial_png_read_decode_ms": 4893.899699789472,
+        "initial_preprocess_transfer_infer_score_ms": 2182.1232003567275,
+        "brightness_ms": 209.3062000349164,
+        "batch_sort_ms": 0.8058999956119806,
+        "selection_ready_ms": 7364.009200013243,
+        "review_png_reread_decode_ms": 838.6769000790082,
+        "review_detector_ms": 904.2004000511952,
+        "review_crop_low_ms": 343.54519986663945,
+        "review_count": 40,
+        "detector_calls": 40,
+        "crop_encoder_calls": 40,
+        "png_read_count": 240,
+        "initial_compute_p95_ms": 14.633235005021561,
+        "per_image_total_compute_p95_ms": 42.874314996879534,
+        "batch_release_final_ready_p95_ms": 8964.202614991518,
+        "fold": 2,
+        "path": "B",
+        "repeat": 1,
+        "cuda_context_init_seconds": 0.12264879999565892,
+        "model_loading": {
+          "classifier_load_seconds": 0.17487339998479,
+          "detector_load_seconds": 0.2944623999937903,
+          "crop_net_and_head_load_seconds": 0.14971260001766495
+        },
+        "warmup_seconds": 9.068501900008414,
+        "warmup_full_batches": 1,
+        "peak_allocated_bytes": 253686784,
+        "peak_reserved_bytes": 327155712,
+        "current_allocated_bytes": 179732480,
+        "measured_png_opens": 240,
+        "batch_size": 1,
+        "cache_policy": "OS cache not flushed; decode every PNG on each initial pass; B reopens40 selected PNGs; only scalar scores/brightness retained, no decoded image cache",
+        "timed_scope": "Wall-clock from first PNG open through final alarm objects, including IO/decode, preprocessing, real CUDA models, scalar transfer, brightness, batch ranking and review. Model loading, warmup, head rebuild and report serialization excluded.",
+        "reference_files_read_during_worker": 0,
+        "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+        "torch": "2.11.0+cu130",
+        "crop_threshold": 0.9873861897107671,
+        "initial_threshold": 0.37598660588264465
+      },
+      "changes": {
+        "review_count": 40,
+        "initial_misses": 28,
+        "selected_initial_misses": 14,
+        "miss_selection_recall": 0.5,
+        "unselected_initial_misses": 14,
+        "best_possible_final_FN": 14,
+        "recovered_images": [
+          "Ring/NG/hole_1_030/A000_I03.png",
+          "Ring/NG/hole_1_030/A000_I04.png",
+          "Ring/NG/hole_1_030/A000_I07.png"
+        ],
+        "recovered_objects": [
+          "hole_1_030"
+        ],
+        "new_FP_images": [
+          "Ring/Good/042/A000_I05.png"
+        ],
+        "new_FP_objects": [
+          "042"
+        ]
+      },
+      "routing_symmetric_difference": 0
+    },
+    {
+      "fold": 2,
+      "arm": "A",
+      "repeat": 2,
+      "metrics": {
+        "images": 200,
+        "normal": 110,
+        "defect": 90,
+        "TP": 62,
+        "FP": 41,
+        "FN": 28,
+        "TN": 69,
+        "FPR": 0.37272727272727274,
+        "FNR": 0.3111111111111111,
+        "recall": 0.6888888888888889,
+        "precision": 0.6019417475728155,
+        "accuracy": 0.655,
+        "balanced_accuracy": 0.658080808080808
+      },
+      "offline_initial_alarm_differences": 0,
+      "offline_final_alarm_differences": 0,
+      "initial_score_max_abs_delta": 0.0028232932090759277,
+      "timing": {
+        "batch_seconds": 6.917789399973117,
+        "milliseconds_per_input": 34.588946999865584,
+        "throughput_images_per_second": 28.91096973850884,
+        "initial_phase_ms": 6917.763499979628,
+        "initial_png_read_decode_ms": 4659.779899986461,
+        "initial_preprocess_transfer_infer_score_ms": 2205.5593999975827,
+        "brightness_ms": 0.0,
+        "batch_sort_ms": 0.0,
+        "selection_ready_ms": 6917.763499979628,
+        "review_png_reread_decode_ms": 0.0,
+        "review_detector_ms": 0.0,
+        "review_crop_low_ms": 0.0,
+        "review_count": 0,
+        "detector_calls": 0,
+        "crop_encoder_calls": 0,
+        "png_read_count": 200,
+        "initial_compute_p95_ms": 15.647300002456175,
+        "per_image_total_compute_p95_ms": 15.647300002456175,
+        "batch_release_final_ready_p95_ms": 6595.802189996174,
+        "fold": 2,
+        "path": "A",
+        "repeat": 2,
+        "cuda_context_init_seconds": 0.10857020001276396,
+        "model_loading": {
+          "classifier_load_seconds": 0.1732202999992296
+        },
+        "warmup_seconds": 6.947481000010157,
+        "warmup_full_batches": 1,
+        "peak_allocated_bytes": 69453312,
+        "peak_reserved_bytes": 88080384,
+        "current_allocated_bytes": 53282304,
+        "measured_png_opens": 200,
+        "batch_size": 1,
+        "cache_policy": "OS cache not flushed; decode every PNG on each initial pass; B reopens40 selected PNGs; only scalar scores/brightness retained, no decoded image cache",
+        "timed_scope": "Wall-clock from first PNG open through final alarm objects, including IO/decode, preprocessing, real CUDA models, scalar transfer, brightness, batch ranking and review. Model loading, warmup, head rebuild and report serialization excluded.",
+        "reference_files_read_during_worker": 0,
+        "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+        "torch": "2.11.0+cu130",
+        "crop_threshold": null,
+        "initial_threshold": 0.37598660588264465
+      }
+    },
+    {
+      "fold": 2,
+      "arm": "B",
+      "repeat": 2,
+      "metrics": {
+        "images": 200,
+        "normal": 110,
+        "defect": 90,
+        "TP": 65,
+        "FP": 42,
+        "FN": 25,
+        "TN": 68,
+        "FPR": 0.38181818181818183,
+        "FNR": 0.2777777777777778,
+        "recall": 0.7222222222222222,
+        "precision": 0.6074766355140186,
+        "accuracy": 0.665,
+        "balanced_accuracy": 0.6702020202020202
+      },
+      "offline_initial_alarm_differences": 0,
+      "offline_final_alarm_differences": 0,
+      "initial_score_max_abs_delta": 0.0028232932090759277,
+      "timing": {
+        "batch_seconds": 8.623825300019234,
+        "milliseconds_per_input": 43.11912650009617,
+        "throughput_images_per_second": 23.19156442090193,
+        "initial_phase_ms": 6540.504200005671,
+        "initial_png_read_decode_ms": 4330.019300163258,
+        "initial_preprocess_transfer_infer_score_ms": 1973.411299957661,
+        "brightness_ms": 188.05180009803735,
+        "batch_sort_ms": 0.5154000245966017,
+        "selection_ready_ms": 6541.0223999933805,
+        "review_png_reread_decode_ms": 819.3086999526713,
+        "review_detector_ms": 897.3678999172989,
+        "review_crop_low_ms": 356.42070005997084,
+        "review_count": 40,
+        "detector_calls": 40,
+        "crop_encoder_calls": 40,
+        "png_read_count": 240,
+        "initial_compute_p95_ms": 14.078364989836698,
+        "per_image_total_compute_p95_ms": 42.56213498010766,
+        "batch_release_final_ready_p95_ms": 8105.73220499209,
+        "fold": 2,
+        "path": "B",
+        "repeat": 2,
+        "cuda_context_init_seconds": 0.11073120002401993,
+        "model_loading": {
+          "classifier_load_seconds": 0.1773821999959182,
+          "detector_load_seconds": 0.2798352000245359,
+          "crop_net_and_head_load_seconds": 0.2201643000007607
+        },
+        "warmup_seconds": 9.194705200003227,
+        "warmup_full_batches": 1,
+        "peak_allocated_bytes": 253686784,
+        "peak_reserved_bytes": 327155712,
+        "current_allocated_bytes": 179732480,
+        "measured_png_opens": 240,
+        "batch_size": 1,
+        "cache_policy": "OS cache not flushed; decode every PNG on each initial pass; B reopens40 selected PNGs; only scalar scores/brightness retained, no decoded image cache",
+        "timed_scope": "Wall-clock from first PNG open through final alarm objects, including IO/decode, preprocessing, real CUDA models, scalar transfer, brightness, batch ranking and review. Model loading, warmup, head rebuild and report serialization excluded.",
+        "reference_files_read_during_worker": 0,
+        "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+        "torch": "2.11.0+cu130",
+        "crop_threshold": 0.9873861897107671,
+        "initial_threshold": 0.37598660588264465
+      },
+      "changes": {
+        "review_count": 40,
+        "initial_misses": 28,
+        "selected_initial_misses": 14,
+        "miss_selection_recall": 0.5,
+        "unselected_initial_misses": 14,
+        "best_possible_final_FN": 14,
+        "recovered_images": [
+          "Ring/NG/hole_1_030/A000_I03.png",
+          "Ring/NG/hole_1_030/A000_I04.png",
+          "Ring/NG/hole_1_030/A000_I07.png"
+        ],
+        "recovered_objects": [
+          "hole_1_030"
+        ],
+        "new_FP_images": [
+          "Ring/Good/042/A000_I05.png"
+        ],
+        "new_FP_objects": [
+          "042"
+        ]
+      },
+      "routing_symmetric_difference": 0
+    },
+    {
+      "fold": 2,
+      "arm": "A",
+      "repeat": 3,
+      "metrics": {
+        "images": 200,
+        "normal": 110,
+        "defect": 90,
+        "TP": 62,
+        "FP": 41,
+        "FN": 28,
+        "TN": 69,
+        "FPR": 0.37272727272727274,
+        "FNR": 0.3111111111111111,
+        "recall": 0.6888888888888889,
+        "precision": 0.6019417475728155,
+        "accuracy": 0.655,
+        "balanced_accuracy": 0.658080808080808
+      },
+      "offline_initial_alarm_differences": 0,
+      "offline_final_alarm_differences": 0,
+      "initial_score_max_abs_delta": 0.0028232932090759277,
+      "timing": {
+        "batch_seconds": 6.487739700009115,
+        "milliseconds_per_input": 32.438698500045575,
+        "throughput_images_per_second": 30.82737736837978,
+        "initial_phase_ms": 6487.7204000076745,
+        "initial_png_read_decode_ms": 4413.400900084525,
+        "initial_preprocess_transfer_infer_score_ms": 2023.4873000299558,
+        "brightness_ms": 0.0,
+        "batch_sort_ms": 0.0,
+        "selection_ready_ms": 6487.7204000076745,
+        "review_png_reread_decode_ms": 0.0,
+        "review_detector_ms": 0.0,
+        "review_crop_low_ms": 0.0,
+        "review_count": 0,
+        "detector_calls": 0,
+        "crop_encoder_calls": 0,
+        "png_read_count": 200,
+        "initial_compute_p95_ms": 14.684364999993702,
+        "per_image_total_compute_p95_ms": 14.684364999993702,
+        "batch_release_final_ready_p95_ms": 6095.475825012544,
+        "fold": 2,
+        "path": "A",
+        "repeat": 3,
+        "cuda_context_init_seconds": 0.10702269998728298,
+        "model_loading": {
+          "classifier_load_seconds": 0.16141000000061467
+        },
+        "warmup_seconds": 6.3286063999985345,
+        "warmup_full_batches": 1,
+        "peak_allocated_bytes": 69453312,
+        "peak_reserved_bytes": 88080384,
+        "current_allocated_bytes": 53282304,
+        "measured_png_opens": 200,
+        "batch_size": 1,
+        "cache_policy": "OS cache not flushed; decode every PNG on each initial pass; B reopens40 selected PNGs; only scalar scores/brightness retained, no decoded image cache",
+        "timed_scope": "Wall-clock from first PNG open through final alarm objects, including IO/decode, preprocessing, real CUDA models, scalar transfer, brightness, batch ranking and review. Model loading, warmup, head rebuild and report serialization excluded.",
+        "reference_files_read_during_worker": 0,
+        "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+        "torch": "2.11.0+cu130",
+        "crop_threshold": null,
+        "initial_threshold": 0.37598660588264465
+      }
+    },
+    {
+      "fold": 2,
+      "arm": "B",
+      "repeat": 3,
+      "metrics": {
+        "images": 200,
+        "normal": 110,
+        "defect": 90,
+        "TP": 65,
+        "FP": 42,
+        "FN": 25,
+        "TN": 68,
+        "FPR": 0.38181818181818183,
+        "FNR": 0.2777777777777778,
+        "recall": 0.7222222222222222,
+        "precision": 0.6074766355140186,
+        "accuracy": 0.665,
+        "balanced_accuracy": 0.6702020202020202
+      },
+      "offline_initial_alarm_differences": 0,
+      "offline_final_alarm_differences": 0,
+      "initial_score_max_abs_delta": 0.0028232932090759277,
+      "timing": {
+        "batch_seconds": 8.771245299984002,
+        "milliseconds_per_input": 43.85622649992001,
+        "throughput_images_per_second": 22.801779355134986,
+        "initial_phase_ms": 6614.543699979549,
+        "initial_png_read_decode_ms": 4357.371400168631,
+        "initial_preprocess_transfer_infer_score_ms": 2026.3642002246343,
+        "brightness_ms": 181.07930009136908,
+        "batch_sort_ms": 0.877000013133511,
+        "selection_ready_ms": 6615.428899996914,
+        "review_png_reread_decode_ms": 847.2398000594694,
+        "review_detector_ms": 941.0497001663316,
+        "review_crop_low_ms": 357.7621999720577,
+        "review_count": 40,
+        "detector_calls": 40,
+        "crop_encoder_calls": 40,
+        "png_read_count": 240,
+        "initial_compute_p95_ms": 14.607084987801498,
+        "per_image_total_compute_p95_ms": 45.02198499103541,
+        "batch_release_final_ready_p95_ms": 8262.042969987668,
+        "fold": 2,
+        "path": "B",
+        "repeat": 3,
+        "cuda_context_init_seconds": 0.11776809999719262,
+        "model_loading": {
+          "classifier_load_seconds": 0.16845090000424534,
+          "detector_load_seconds": 0.2619293000025209,
+          "crop_net_and_head_load_seconds": 0.20641889999387786
+        },
+        "warmup_seconds": 9.709519700001692,
+        "warmup_full_batches": 1,
+        "peak_allocated_bytes": 253686784,
+        "peak_reserved_bytes": 327155712,
+        "current_allocated_bytes": 179732480,
+        "measured_png_opens": 240,
+        "batch_size": 1,
+        "cache_policy": "OS cache not flushed; decode every PNG on each initial pass; B reopens40 selected PNGs; only scalar scores/brightness retained, no decoded image cache",
+        "timed_scope": "Wall-clock from first PNG open through final alarm objects, including IO/decode, preprocessing, real CUDA models, scalar transfer, brightness, batch ranking and review. Model loading, warmup, head rebuild and report serialization excluded.",
+        "reference_files_read_during_worker": 0,
+        "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+        "torch": "2.11.0+cu130",
+        "crop_threshold": 0.9873861897107671,
+        "initial_threshold": 0.37598660588264465
+      },
+      "changes": {
+        "review_count": 40,
+        "initial_misses": 28,
+        "selected_initial_misses": 14,
+        "miss_selection_recall": 0.5,
+        "unselected_initial_misses": 14,
+        "best_possible_final_FN": 14,
+        "recovered_images": [
+          "Ring/NG/hole_1_030/A000_I03.png",
+          "Ring/NG/hole_1_030/A000_I04.png",
+          "Ring/NG/hole_1_030/A000_I07.png"
+        ],
+        "recovered_objects": [
+          "hole_1_030"
+        ],
+        "new_FP_images": [
+          "Ring/Good/042/A000_I05.png"
+        ],
+        "new_FP_objects": [
+          "042"
+        ]
+      },
+      "routing_symmetric_difference": 0
+    }
+  ],
+  "performance": {
+    "A": {
+      "milliseconds_per_input": {
+        "mean": 33.3717909999541,
+        "sd": 1.102910334873147,
+        "min": 32.438698500045575,
+        "max": 34.588946999865584
+      },
+      "batch_seconds": {
+        "mean": 6.67435819999082,
+        "sd": 0.22058206697462943,
+        "min": 6.487739700009115,
+        "max": 6.917789399973117
+      },
+      "throughput_images_per_second": {
+        "mean": 29.987011048881296,
+        "sd": 0.979699738159337,
+        "min": 28.91096973850884,
+        "max": 30.82737736837978
+      },
+      "peak_allocated_bytes": {
+        "mean": 69453312,
+        "sd": 0.0,
+        "min": 69453312,
+        "max": 69453312
+      },
+      "peak_reserved_bytes": {
+        "mean": 88080384,
+        "sd": 0.0,
+        "min": 88080384,
+        "max": 88080384
+      },
+      "initial_png_read_decode_ms": {
+        "mean": 4523.033099996003,
+        "sd": 125.4075518110919,
+        "min": 4413.400900084525,
+        "max": 4659.779899986461
+      },
+      "initial_preprocess_transfer_infer_score_ms": {
+        "mean": 2099.5924665864245,
+        "sd": 94.63802743304741,
+        "min": 2023.4873000299558,
+        "max": 2205.5593999975827
+      },
+      "review_png_reread_decode_ms": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "review_detector_ms": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "review_crop_low_ms": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "initial_compute_p95_ms": {
+        "mean": 14.839241662411949,
+        "sd": 0.7428295112147651,
+        "min": 14.18605998478597,
+        "max": 15.647300002456175
+      },
+      "per_image_total_compute_p95_ms": {
+        "mean": 14.839241662411949,
+        "sd": 0.7428295112147651,
+        "min": 14.18605998478597,
+        "max": 15.647300002456175
+      },
+      "batch_release_final_ready_p95_ms": {
+        "mean": 6316.300611664579,
+        "sd": 255.272094608455,
+        "min": 6095.475825012544,
+        "max": 6595.802189996174
+      },
+      "repeated_decisions_identical": true,
+      "repeated_routes_identical": true
+    },
+    "B": {
+      "milliseconds_per_input": {
+        "mean": 44.76869900002688,
+        "sd": 2.2491965318971565,
+        "min": 43.11912650009617,
+        "max": 47.33074400006444
+      },
+      "batch_seconds": {
+        "mean": 8.953739800005375,
+        "sd": 0.4498393063794313,
+        "min": 8.623825300019234,
+        "max": 9.466148800012888
+      },
+      "throughput_images_per_second": {
+        "mean": 22.37375337522855,
+        "sd": 1.0963874862943823,
+        "min": 21.12791634964873,
+        "max": 23.19156442090193
+      },
+      "peak_allocated_bytes": {
+        "mean": 253686784,
+        "sd": 0.0,
+        "min": 253686784,
+        "max": 253686784
+      },
+      "peak_reserved_bytes": {
+        "mean": 327155712,
+        "sd": 0.0,
+        "min": 327155712,
+        "max": 327155712
+      },
+      "initial_png_read_decode_ms": {
+        "mean": 4527.096800040454,
+        "sd": 317.95488640983683,
+        "min": 4330.019300163258,
+        "max": 4893.899699789472
+      },
+      "initial_preprocess_transfer_infer_score_ms": {
+        "mean": 2060.6329001796744,
+        "sd": 108.49388088507057,
+        "min": 1973.411299957661,
+        "max": 2182.1232003567275
+      },
+      "review_png_reread_decode_ms": {
+        "mean": 835.0751333637163,
+        "sd": 14.309651669329089,
+        "min": 819.3086999526713,
+        "max": 847.2398000594694
+      },
+      "review_detector_ms": {
+        "mean": 914.2060000449419,
+        "sd": 23.4969985673755,
+        "min": 897.3678999172989,
+        "max": 941.0497001663316
+      },
+      "review_crop_low_ms": {
+        "mean": 352.576033299556,
+        "sd": 7.849641385015292,
+        "min": 343.54519986663945,
+        "max": 357.7621999720577
+      },
+      "initial_compute_p95_ms": {
+        "mean": 14.439561660886586,
+        "sd": 0.3130786358621309,
+        "min": 14.078364989836698,
+        "max": 14.633235005021561
+      },
+      "per_image_total_compute_p95_ms": {
+        "mean": 43.486144989340865,
+        "sd": 1.339204044879548,
+        "min": 42.56213498010766,
+        "max": 45.02198499103541
+      },
+      "batch_release_final_ready_p95_ms": {
+        "mean": 8443.992596657092,
+        "sd": 457.24403899340626,
+        "min": 8105.73220499209,
+        "max": 8964.202614991518
+      },
+      "repeated_decisions_identical": true,
+      "repeated_routes_identical": true
+    },
+    "B_over_A_walltime": 1.34151322594848
+  }
+}

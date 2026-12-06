@@ -1,0 +1,18 @@
+{
+  "threshold": 0.9819371679292351,
+  "reviewed": 40,
+  "initial_alarm": {
+    "FP": 38,
+    "FN": 32
+  },
+  "final_alarm": {
+    "FP": 39,
+    "FN": 28
+  },
+  "recovered_objects": [
+    "hole_1_scratch_1_020",
+    "hole_2_042",
+    "hole_3_016",
+    "scratch_3_039"
+  ]
+}

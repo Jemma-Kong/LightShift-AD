@@ -1,0 +1,116 @@
+[
+  {
+    "fold": 0,
+    "category": "selected_miss_not_recovered",
+    "img_path": "Ring/NG/scratch_1_026/A000_I06.png",
+    "file": "fold0__Ring__NG__scratch_1_026__A000_I06.png"
+  },
+  {
+    "fold": 0,
+    "category": "selected_miss_not_recovered",
+    "img_path": "Ring/NG/scratch_1_026/A000_I07.png",
+    "file": "fold0__Ring__NG__scratch_1_026__A000_I07.png"
+  },
+  {
+    "fold": 0,
+    "category": "new_FP",
+    "img_path": "Ring/Good/024/A000_I07.png",
+    "file": "fold0__Ring__Good__024__A000_I07.png"
+  },
+  {
+    "fold": 0,
+    "category": "unselected_miss",
+    "img_path": "Ring/NG/scratch_1_026/A000_I01.png",
+    "file": "fold0__Ring__NG__scratch_1_026__A000_I01.png"
+  },
+  {
+    "fold": 0,
+    "category": "unselected_miss",
+    "img_path": "Ring/NG/scratch_1_026/A000_I02.png",
+    "file": "fold0__Ring__NG__scratch_1_026__A000_I02.png"
+  },
+  {
+    "fold": 1,
+    "category": "selected_miss_not_recovered",
+    "img_path": "Ring/NG/hole_3_016/A000_I03.png",
+    "file": "fold1__Ring__NG__hole_3_016__A000_I03.png"
+  },
+  {
+    "fold": 1,
+    "category": "selected_miss_not_recovered",
+    "img_path": "Ring/NG/scratch_2_037/A000_I03.png",
+    "file": "fold1__Ring__NG__scratch_2_037__A000_I03.png"
+  },
+  {
+    "fold": 1,
+    "category": "recovered",
+    "img_path": "Ring/NG/hole_3_016/A000_I07.png",
+    "file": "fold1__Ring__NG__hole_3_016__A000_I07.png"
+  },
+  {
+    "fold": 1,
+    "category": "recovered",
+    "img_path": "Ring/NG/hole_1_scratch_1_020/A000_I03.png",
+    "file": "fold1__Ring__NG__hole_1_scratch_1_020__A000_I03.png"
+  },
+  {
+    "fold": 1,
+    "category": "new_FP",
+    "img_path": "Ring/Good/019/A000_I10.png",
+    "file": "fold1__Ring__Good__019__A000_I10.png"
+  },
+  {
+    "fold": 1,
+    "category": "unselected_miss",
+    "img_path": "Ring/NG/hole_3_016/A000_I01.png",
+    "file": "fold1__Ring__NG__hole_3_016__A000_I01.png"
+  },
+  {
+    "fold": 1,
+    "category": "unselected_miss",
+    "img_path": "Ring/NG/hole_3_016/A000_I02.png",
+    "file": "fold1__Ring__NG__hole_3_016__A000_I02.png"
+  },
+  {
+    "fold": 2,
+    "category": "selected_miss_not_recovered",
+    "img_path": "Ring/NG/scratch_1_003/A000_I01.png",
+    "file": "fold2__Ring__NG__scratch_1_003__A000_I01.png"
+  },
+  {
+    "fold": 2,
+    "category": "selected_miss_not_recovered",
+    "img_path": "Ring/NG/scratch_1_003/A000_I02.png",
+    "file": "fold2__Ring__NG__scratch_1_003__A000_I02.png"
+  },
+  {
+    "fold": 2,
+    "category": "recovered",
+    "img_path": "Ring/NG/hole_1_030/A000_I03.png",
+    "file": "fold2__Ring__NG__hole_1_030__A000_I03.png"
+  },
+  {
+    "fold": 2,
+    "category": "recovered",
+    "img_path": "Ring/NG/hole_1_030/A000_I04.png",
+    "file": "fold2__Ring__NG__hole_1_030__A000_I04.png"
+  },
+  {
+    "fold": 2,
+    "category": "new_FP",
+    "img_path": "Ring/Good/042/A000_I05.png",
+    "file": "fold2__Ring__Good__042__A000_I05.png"
+  },
+  {
+    "fold": 2,
+    "category": "unselected_miss",
+    "img_path": "Ring/NG/hole_1_009/A000_I01.png",
+    "file": "fold2__Ring__NG__hole_1_009__A000_I01.png"
+  },
+  {
+    "fold": 2,
+    "category": "unselected_miss",
+    "img_path": "Ring/NG/hole_1_009/A000_I02.png",
+    "file": "fold2__Ring__NG__hole_1_009__A000_I02.png"
+  }
+]

@@ -4,3 +4,8 @@
 *.yml text eol=lf
 *.json text eol=lf
 handoff/member1_gpu/ring_fold0_gpu_handoff.zip filter=lfs diff=lfs merge=lfs -text
+
+# Retain received CRCRLF source and fixed evidence bytes.
+experiments/ring_remaining_gpu_20261207/** -text
+reports/ring_threefold_20261207/** -text
+docs/handoffs/ring_threefold_20261207/publication_provenance.json -text

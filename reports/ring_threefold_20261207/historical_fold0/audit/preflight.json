@@ -1,0 +1,106 @@
+{
+  "root": "<STUDY_WORKSPACE>\\ring_fold0_20261206\\input",
+  "objects_disjoint": true,
+  "cross_split_byte_or_pixel_duplicates": [],
+  "counts": {
+    "fit": {
+      "images": 320,
+      "objects": 32,
+      "labels": {
+        "0": 170,
+        "1": 150
+      }
+    },
+    "val": {
+      "images": 80,
+      "objects": 8,
+      "labels": {
+        "0": 40,
+        "1": 40
+      }
+    },
+    "held": {
+      "images": 200,
+      "objects": 20,
+      "labels": {
+        "0": 100,
+        "1": 100
+      }
+    }
+  },
+  "masks": 29,
+  "frozen_initial": {
+    "device": "cpu",
+    "threshold": 0.4166110157966614,
+    "review_count": 40,
+    "held": 200,
+    "FP": 49,
+    "FN": 10
+  },
+  "selected_missed_defects": [
+    "Ring/NG/scratch_1_026/A000_I06.png",
+    "Ring/NG/scratch_1_026/A000_I07.png"
+  ],
+  "unselected_misses": 8,
+  "source_matches": {
+    "benchmark_worker.py": {
+      "sha256": "70a718ff58169659aaae194b6fd09cf57884b4bf4e6f5a1fae4c8d8b366b54e2",
+      "git_sha256": "70a718ff58169659aaae194b6fd09cf57884b4bf4e6f5a1fae4c8d8b366b54e2",
+      "normalized_equal": true
+    },
+    "detector_run.py": {
+      "sha256": "efdc4a1e93f05a8d4e744cadd7dbb9704b8fd078836ca11edb310de022e6f466",
+      "git_sha256": "efdc4a1e93f05a8d4e744cadd7dbb9704b8fd078836ca11edb310de022e6f466",
+      "normalized_equal": true
+    },
+    "experiment.py": {
+      "sha256": "ea6e2674cbd4c4c84d26799590bc38a88ec6f72528ad745cd7f703b0f681dd23",
+      "git_sha256": "ea6e2674cbd4c4c84d26799590bc38a88ec6f72528ad745cd7f703b0f681dd23",
+      "normalized_equal": true
+    },
+    "models.py": {
+      "sha256": "29831a9529114bac7fbf2bcee2b563a7eb379075435c67e03a8d2ea46cd72255",
+      "git_sha256": "29831a9529114bac7fbf2bcee2b563a7eb379075435c67e03a8d2ea46cd72255",
+      "normalized_equal": true
+    },
+    "prepare_ring_fold0.py": {
+      "sha256": "91bcee87c5dc9e4d9385885223cdedb93aeef9b3a084facd81c16a840374d182",
+      "git_sha256": "879df9d0f33a2b5121ee16e9fc2159f36794109127a6c20be73eac5d47250bd4",
+      "normalized_equal": true
+    },
+    "ring_initial.py": {
+      "sha256": "00d36674c64c69bdd7e288f0082d0af8eb419ca2e1e89335077540fe7395b45c",
+      "git_sha256": "8523cbbbf5f24f1399ccf154beda910423f955ace43027b193074618206cb2b7",
+      "normalized_equal": true
+    },
+    "ring_local.py": {
+      "sha256": "523c8cb9b42e7b0206ae7ddf5463195512f19930c13fdc03ec6ea96605904435",
+      "git_sha256": "52b68c017187d7e8abcfb901d285169cac2b38dde6677f9b506479a5299f7cb8",
+      "normalized_equal": true
+    },
+    "runtime_models.py": {
+      "sha256": "24c0243fff47a8727eefb1fc383eea3cf7f17949a99b998265ddc1d44269e627",
+      "git_sha256": "24c0243fff47a8727eefb1fc383eea3cf7f17949a99b998265ddc1d44269e627",
+      "normalized_equal": true
+    },
+    "run_crops.py": {
+      "sha256": "e6eab42818d62615c1619fa2e4320cf2471590a8c2d237ffeb5c38e58d32672d",
+      "git_sha256": "e6eab42818d62615c1619fa2e4320cf2471590a8c2d237ffeb5c38e58d32672d",
+      "normalized_equal": true
+    },
+    "run_gpu.py": {
+      "sha256": "6578773e28705342a08a2217cce9035cd1a40623895cde7231059fdcdba43803",
+      "git_sha256": "5d73643fd48dc55981964b8ca8e36b98ac310a08339df02d6b8ff36de60293ef",
+      "normalized_equal": true
+    },
+    "time_ring.py": {
+      "sha256": "8251644c85a1328007901e7b8aaaff7e9fbdac50c37773b4cc2d3b073f189df3",
+      "git_sha256": "a493578efc57917094396334c503403c01dc18db99979243ed762f9ae43752c5",
+      "normalized_equal": true
+    }
+  },
+  "cuda": true,
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "torch": "2.11.0+cu130",
+  "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:26:47) [MSC v.1942 64 bit (AMD64)]"
+}

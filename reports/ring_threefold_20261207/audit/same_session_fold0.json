@@ -1,0 +1,94 @@
+{
+  "reason": "New fold timings differ materially from historical prior-day fold0 timing. Added a separate same-session frozen-weight benchmark to distinguish session cost from model/fold changes; never substitute or overwrite history.",
+  "weights_and_initial_threshold_identical": true,
+  "historical_outputs_unchanged": true,
+  "no_training_performed": true,
+  "root": "<STUDY_WORKSPACE>\\ring_remaining_20261207\\same_session\\fold0",
+  "old_output_hashes": {
+    "fold0_initial/initial.csv": "c4a44be7bfee0c024c345fec699b077c32978d272bc6982f7d55000113a9be6e",
+    "fold0_initial/summary.json": "ef3c0643b3bf1231d23cd3fbc6bb1081df31bc1364f969a2a297f671c31a1dbb",
+    "fold0_initial/training/head.pt": "46cf25357ea552b7e59787bfc9c98fb5e5952491d7c1c1184bea7efd3d14cd3a",
+    "fold0_initial/training/training.csv": "ef419108d3698d5e02f1508e33dd43f41c2c54a6aa1ba7af13007bdf461ebd43",
+    "fold0_local/crop_head.npz": "d0797ff20326bdbefcc84e95c10450a25257dad17ae1850fdd0a8281d1bbf564",
+    "fold0_local/detector.pt": "1f72864297ba4bec87d164b3ca2cad4b01dee7e59ea13acb0af27ea050f9b3c6",
+    "fold0_local/paired_200.csv": "c93bbf2bdbfcab0a454e407d07126d78506cb5b5ec091da0448c586ab9a51875",
+    "fold0_local/summary.json": "d7a984c070e819a52b6ac1db329c29763cd3aabe79496724db59712bd95c2510",
+    "fold0_timing/classifier.pt": "a93e38267ac1b553c4f25a098a47a56113764670a77438232131430dea240dd2",
+    "fold0_timing/comparison.json": "b9406484a75b299afad36e57e85ff5e4637a9758760764c52ec5bb0b1e3786c3",
+    "fold0_timing/config.json": "ed28ae5313ba24efba3afc04c0d82cede4cc2de3b387d08a6aa6b21c937a6b90",
+    "fold0_timing/A1/per_image.csv": "59b750b3ddda7d89045cb5ca2faaa64b64b8582ad00a4d100eb4356cbf930445",
+    "fold0_timing/A1/predictions.json": "c8fb97df90fb3d1141ab3d762a922d1c573fdd69762ca7ff058c6bdb21141e15",
+    "fold0_timing/A1/read_guard.json": "380209d69965ea5af21661944f3ce6b963f536aad562fa7d70cc1d7fed8e3ab2",
+    "fold0_timing/A1/timing.json": "95a76f0c68df333fae9a8f86eb16c138f6daa0f1b3775d812dd3d523764a1245",
+    "fold0_timing/A2/per_image.csv": "451874633dd811e45eff41c754443f17451ab7ec5ca2b7fe05252a8186fb379f",
+    "fold0_timing/A2/predictions.json": "9308c48d3dfdf9aebca2c106eb4c18d68bb8b99b556a27a6d061cb1f02598663",
+    "fold0_timing/A2/read_guard.json": "380209d69965ea5af21661944f3ce6b963f536aad562fa7d70cc1d7fed8e3ab2",
+    "fold0_timing/A2/timing.json": "90148ae1b85e68b4eca1d9a896e73e11cb72648d3fa8b7d6e274b028a15e8240",
+    "fold0_timing/A3/per_image.csv": "1801ecc936265325e6b8d3ad43027035d599e06fc9410ea1b00301263ac3867c",
+    "fold0_timing/A3/predictions.json": "dda36d6861c6cf1373125a3cbd11c7fe1f3b0db10e3cfb91315935cc0857ac41",
+    "fold0_timing/A3/read_guard.json": "380209d69965ea5af21661944f3ce6b963f536aad562fa7d70cc1d7fed8e3ab2",
+    "fold0_timing/A3/timing.json": "76389f88f5bd73d492f194e7e23e22e50feede2faa110e248237ac9f87acb746",
+    "fold0_timing/B1/per_image.csv": "3191300df8323b187d3feaa37f74003c66c872eed8af323a6a883066654968f2",
+    "fold0_timing/B1/predictions.json": "b4f6185ce4c016c99f6f8bf094b442c5dc4d167cd11c91e26c7cceb123640e02",
+    "fold0_timing/B1/read_guard.json": "27fe17586867c57b63a13139e448d6b3b942565db33ea3237f101fc933faf991",
+    "fold0_timing/B1/timing.json": "37785b744ff16eddb27a0e2de99ffe5c8c1d7f00900a7e4da935649608887f0f",
+    "fold0_timing/B2/per_image.csv": "37836f3fcbe63de604726cf9ab3889c0f1f3ac1bde6c4ecd5b922f1b46d27156",
+    "fold0_timing/B2/predictions.json": "5fac386aaf5b8e9b46527b051f7b698f02eb215c7aa236afc166e7d2ac045d2d",
+    "fold0_timing/B2/read_guard.json": "27fe17586867c57b63a13139e448d6b3b942565db33ea3237f101fc933faf991",
+    "fold0_timing/B2/timing.json": "298a73fd8e093c83b2c30779db254fb68cd1ffa468387055f38337fd9a198f75",
+    "fold0_timing/B3/per_image.csv": "ae2b633dda9626932865f4baf5304be54c793fd4f4e1fe7fa7446a4e99371277",
+    "fold0_timing/B3/predictions.json": "8e7db3c22db7a5dea8886adcad60a2007fcf8c1e7528ec300aa219b6c2124aea",
+    "fold0_timing/B3/read_guard.json": "27fe17586867c57b63a13139e448d6b3b942565db33ea3237f101fc933faf991",
+    "fold0_timing/B3/timing.json": "6eeef09945469a5367bbd634fa395ccfb0ef58e6f4baa55efb9de343852b61d5"
+  },
+  "new_comparison": [
+    {
+      "path": "A",
+      "repeat": 1,
+      "ms": 34.218556999985594,
+      "decision_differences": 0,
+      "FP": 49,
+      "FN": 10
+    },
+    {
+      "path": "B",
+      "repeat": 1,
+      "ms": 47.204111000028206,
+      "decision_differences": 0,
+      "FP": 50,
+      "FN": 10
+    },
+    {
+      "path": "B",
+      "repeat": 2,
+      "ms": 41.9093779999821,
+      "decision_differences": 0,
+      "FP": 50,
+      "FN": 10
+    },
+    {
+      "path": "A",
+      "repeat": 2,
+      "ms": 36.32288950000657,
+      "decision_differences": 0,
+      "FP": 49,
+      "FN": 10
+    },
+    {
+      "path": "A",
+      "repeat": 3,
+      "ms": 31.172347999963677,
+      "decision_differences": 0,
+      "FP": 49,
+      "FN": 10
+    },
+    {
+      "path": "B",
+      "repeat": 3,
+      "ms": 49.80324449992622,
+      "decision_differences": 0,
+      "FP": 50,
+      "FN": 10
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-07",
+  "trigger": "Fold1 timings materially differ from historical prior-day fold0 despite the same architecture/recipe. Add a separate frozen-model reference to distinguish session cost from model/fold changes.",
+  "action": "After both new folds finish, run original fold0 time_ring.py in fresh same_session/fold0 with frozen old weights/thresholds. A/B each3 fresh processes. Preserve all historical outputs. No training, threshold/routing changes or selection of best repeats.",
+  "reporting": "Keep18 main-table measurements (6 historical fold0 +12 new folds1/2) plus6 supplemental same-session fold0 measurements separately. Supplemental inference is not a new independent accuracy validation.",
+  "implementation_note": "The idle finalization watcher was restarted before any child stage so it can add the frozen-model timing. Original training runner was not interrupted. An immediate rename of the empty old stdout log raced a closing PowerShell handle; no data/model/output changed."
+}
