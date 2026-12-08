@@ -1,0 +1,5 @@
+成员一 GPU｜Motor 等样本量随机专家
+目标：在原先的 60/20/20 实物划分上，比较按成像状态分组与任意分组。两者均从原统一模型微调 layer4 和 fc。每个实物按 8:2 分配照片；三个随机划分预先固定。随机路由是机制对照，仅用于本批多光照数据。
+在上轮 Motor 的 CUDA 环境运行。--study 指向解压后的原实验目录，须有 manifest_1000.csv、weights/resnet18-f37072fd.pth、results/classifiers/global/head.pt 和 cache/trunk_original_flip.npy。若仅有阅读包，需从原运行环境取回这些资产，勿使用 Ring 权重替换。
+python run_control.py --study /path/to/motor_unsup_20261205 --out motor_random_1207
+交回整个新输出目录，含三次训练日志、阈值、逐图预测与汇总。对照原 test_metrics.csv，报告三个种子的全部结果及范围，按实物汇总新增误报和漏检。原测试图已查看，结果只作开发对照。不同路由允许同一早停规则产生不同训练步数。

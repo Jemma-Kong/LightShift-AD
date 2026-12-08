@@ -1,0 +1,21 @@
+{
+  "unittest_passed": 13,
+  "unittest_failed": 0,
+  "example_manifest_errors": 0,
+  "example_manifest_warnings": 0,
+  "example_image_contents_checked": false,
+  "compiled_python": [
+    "experiments/motor_random_experts_20261208/reproduce_motor_random.py",
+    "experiments/motor_random_experts_20261208/execution_audit/analyze_motor_random.py",
+    "experiments/motor_random_experts_20261208/execution_audit/package_motor_random.py",
+    "experiments/motor_random_experts_20261208/execution_audit/prepare_motor_random.py",
+    "experiments/motor_random_experts_20261208/execution_audit/run_motor_random_observed.py",
+    "experiments/motor_random_experts_20261208/packet/experiment.py",
+    "experiments/motor_random_experts_20261208/packet/models.py",
+    "experiments/motor_random_experts_20261208/packet/run_control.py",
+    "tests/test_manifest.py",
+    "tests/test_motor_random_evidence.py"
+  ],
+  "source_endings": "Received CRCRLF and original evidence bytes retained; whitespace check accounts for received convention.",
+  "scope": "3 fixed routing controls,6 new heads; same200 test images, not600 independent test samples. No new pixel inference benchmark."
+}

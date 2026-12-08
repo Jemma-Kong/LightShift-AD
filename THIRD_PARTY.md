@@ -6,3 +6,7 @@
 - MVTec AD 2：https://www.mvtec.com/research-teaching/datasets/mvtec-ad-2 。不分发数据、案例图或掩码；Kaggle镜像尚未核实逐文件一致性。
 - reports/exploratory为组员提交的轻量配置和预测快照，文件哈希见provenance.json。
 项目代码许可证尚未确定；本记录不替代各组件、数据或权重的许可。
+
+## Motor随机专家机制对照（2026-12-08）
+- GPU输入包来自f3011c5，原Motor固定特征/统一head/CAE历史沿用已公开研究环境，未使用Ring权重。
+- M2AD Motor原图/掩膜不入Git，Release提供同源固定特征缓存及所需ImageNet/global/专家权重，各自原条件适用。此为已观察200图的开发对照，随机路径表不等于部署路由器。
