@@ -1,0 +1,6 @@
+﻿sample_id,cached_A,rerun_A,absolute_error,alarm
+sheet_metal/test_public/good/000_underexposed.png,1.7626557350158691,1.7626557350158691,0.0,0
+sheet_metal/test_public/bad/000_underexposed.png,1.7528715133666992,1.7528712749481201,2.384185791015625e-07,0
+sheet_metal/test_public/bad/002_underexposed.png,1.7645840644836426,1.7645831108093262,9.5367431640625e-07,0
+sheet_metal/test_public/bad/007_underexposed.png,1.7009466886520386,1.7009469270706177,2.384185791015625e-07,0
+sheet_metal/test_public/bad/012_underexposed.png,1.755950689315796,1.755951166152954,4.76837158203125e-07,0

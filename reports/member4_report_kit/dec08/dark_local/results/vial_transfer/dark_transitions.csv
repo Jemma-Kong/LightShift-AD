@@ -1,0 +1,2 @@
+﻿scene_id,sample_id,label,method,score,threshold,alarm,A_alarm,box,mask_pixels,candidate_mask_coverage,peaks_at_max,peaks_inside,inside_mean,outside_mean,change
+vial/test_public/bad/011,vial/test_public/bad/011_underexposed.png,1,brightness_full,2.602031946182251,2.6982546399248517,0,1,104 176 168 240,136,1.0,1,0,2.1571736335754395,1.8468585014343262,new_FN

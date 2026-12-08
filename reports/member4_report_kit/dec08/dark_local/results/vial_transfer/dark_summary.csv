@@ -1,0 +1,6 @@
+﻿method,images,objects,TP,FP,TN,FN
+A,6,6,3,0,2,1
+brightness_full,6,6,2,0,2,2
+brightness_local,6,6,3,0,2,1
+sharpness_full,6,6,3,0,2,1
+sharpness_local,6,6,3,0,2,1

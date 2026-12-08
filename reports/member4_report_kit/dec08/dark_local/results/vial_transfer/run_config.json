@@ -1,0 +1,25 @@
+{
+  "bank_sha256": "57c921a90b39813e950cb54c7f5b4dd48bd5c2586f82fc240d364f496e0b0abf",
+  "engine": "Anomalib 2.2 PatchCore methods, local CPU",
+  "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+  "torch": "2.12.0+cpu",
+  "anomalib_source_sha256": "4cfd13784354a9fb3321270c1d98a32b0a3fb1f8373ff19984fc71856fa376cb",
+  "cpu_runner_sha256": "db7e71f24eb0fd37fcefbf8c4bfe23a874563a9afde1fd1a7df869b4edced270",
+  "category": "vial",
+  "split": "check",
+  "threshold": 2.6982546399248517,
+  "comparison": "strict >",
+  "roi": [
+    88,
+    48,
+    169,
+    241
+  ],
+  "tile": 64,
+  "stride": 16,
+  "gamma": 0.7,
+  "sharp_sigma": 1.2,
+  "sharp_amount": 0.6,
+  "device": "cpu",
+  "script_sha256": "3dfefa8381f1913fa86aeb561f03366939ae216c5499537639655acf0e50b64f"
+}
