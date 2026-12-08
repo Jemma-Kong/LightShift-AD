@@ -1,0 +1,259 @@
+{
+  "test_images": 200,
+  "test_objects": 20,
+  "normal": 100,
+  "defect": 100,
+  "historical_models_and_random_metrics": [
+    {
+      "model": "global",
+      "routing_seed": "historical",
+      "threshold": 0.728207916021347,
+      "n": 200,
+      "normal": 100,
+      "defects": 100,
+      "fp": 5,
+      "fn": 5,
+      "tp": 95,
+      "tn": 95,
+      "recall": 0.95,
+      "fpr": 0.05,
+      "fnr": 0.05,
+      "precision": 0.95,
+      "balanced_accuracy": 0.95,
+      "f1": 0.95,
+      "auroc": 0.991,
+      "ap": 0.9913907824913957
+    },
+    {
+      "model": "CAE_KMeans_k2",
+      "routing_seed": "historical",
+      "threshold": 0.2465323507785797,
+      "n": 200,
+      "normal": 100,
+      "defects": 100,
+      "fp": 6,
+      "fn": 7,
+      "tp": 93,
+      "tn": 94,
+      "recall": 0.93,
+      "fpr": 0.06,
+      "fnr": 0.07,
+      "precision": 0.9393939393939394,
+      "balanced_accuracy": 0.935,
+      "f1": 0.9346733668341709,
+      "auroc": 0.9909000000000001,
+      "ap": 0.9913986056975997
+    },
+    {
+      "model": "random_17",
+      "routing_seed": 17,
+      "threshold": 0.5,
+      "n": 200,
+      "normal": 100,
+      "defects": 100,
+      "fp": 3,
+      "fn": 9,
+      "tp": 91,
+      "tn": 97,
+      "recall": 0.91,
+      "fpr": 0.03,
+      "fnr": 0.09,
+      "precision": 0.9680851063829787,
+      "balanced_accuracy": 0.94,
+      "f1": 0.9381443298969072,
+      "auroc": 0.9936,
+      "ap": 0.9935639485040957
+    },
+    {
+      "model": "random_29",
+      "routing_seed": 29,
+      "threshold": 0.25730933994054794,
+      "n": 200,
+      "normal": 100,
+      "defects": 100,
+      "fp": 7,
+      "fn": 4,
+      "tp": 96,
+      "tn": 93,
+      "recall": 0.96,
+      "fpr": 0.07,
+      "fnr": 0.04,
+      "precision": 0.9320388349514563,
+      "balanced_accuracy": 0.9450000000000001,
+      "f1": 0.9458128078817734,
+      "auroc": 0.9913000000000001,
+      "ap": 0.9917451934034494
+    },
+    {
+      "model": "random_43",
+      "routing_seed": 43,
+      "threshold": 0.052443746477365494,
+      "n": 200,
+      "normal": 100,
+      "defects": 100,
+      "fp": 8,
+      "fn": 9,
+      "tp": 91,
+      "tn": 92,
+      "recall": 0.91,
+      "fpr": 0.08,
+      "fnr": 0.09,
+      "precision": 0.9191919191919192,
+      "balanced_accuracy": 0.915,
+      "f1": 0.914572864321608,
+      "auroc": 0.9792,
+      "ap": 0.9813963286516583
+    }
+  ],
+  "random_ranges": {
+    "fp": {
+      "mean": 6,
+      "sample_sd": 2.6457513110645907,
+      "min": 3,
+      "max": 8
+    },
+    "fn": {
+      "mean": 7.333333333333333,
+      "sample_sd": 2.8867513459481287,
+      "min": 4,
+      "max": 9
+    },
+    "recall": {
+      "mean": 0.9266666666666666,
+      "sample_sd": 0.02886751345948125,
+      "min": 0.91,
+      "max": 0.96
+    },
+    "fpr": {
+      "mean": 0.060000000000000005,
+      "sample_sd": 0.026457513110645908,
+      "min": 0.03,
+      "max": 0.08
+    },
+    "balanced_accuracy": {
+      "mean": 0.9333333333333333,
+      "sample_sd": 0.016072751268321583,
+      "min": 0.915,
+      "max": 0.9450000000000001
+    },
+    "f1": {
+      "mean": 0.9328433340334296,
+      "sample_sd": 0.016280630708576212,
+      "min": 0.914572864321608,
+      "max": 0.9458128078817734
+    },
+    "auroc": {
+      "mean": 0.9880333333333333,
+      "sample_sd": 0.00773584729252938,
+      "min": 0.9792,
+      "max": 0.9936
+    },
+    "ap": {
+      "mean": 0.9889018235197344,
+      "sample_sd": 0.0065632543330325106,
+      "min": 0.9813963286516583,
+      "max": 0.9935639485040957
+    }
+  },
+  "comparisons": [
+    {
+      "seed": 17,
+      "random_auroc_minus_CAE": 0.0026999999999999247,
+      "random_BAC_minus_CAE": 0.004999999999999893,
+      "random_FP_minus_CAE": -3,
+      "random_FN_minus_CAE": 2
+    },
+    {
+      "seed": 29,
+      "random_auroc_minus_CAE": 0.00039999999999995595,
+      "random_BAC_minus_CAE": 0.010000000000000009,
+      "random_FP_minus_CAE": 1,
+      "random_FN_minus_CAE": -3
+    },
+    {
+      "seed": 43,
+      "random_auroc_minus_CAE": -0.011700000000000155,
+      "random_BAC_minus_CAE": -0.020000000000000018,
+      "random_FP_minus_CAE": 2,
+      "random_FN_minus_CAE": 2
+    }
+  ],
+  "CAE_per_specimen_counts": "All100 specimens8:2, same as all3 fixed random plans",
+  "conclusion": "No stable advantage of illumination grouping over the supplied equal-capacity random routes in this development comparison. CAE lies within the random range; two random routes have higher AUROC/BAC. Global retains fewer total thresholded errors. Neither3 routes nor20 previously observed test specimens establish general causal or statistical superiority.",
+  "training": [
+    {
+      "routing_seed": 17,
+      "expert_group": 0,
+      "training_seed": 42,
+      "train_images": 480,
+      "validation_images": 160,
+      "epochs": 7,
+      "optimizer_steps": 210,
+      "layer4_weight_delta_l2": 0.5737206339836121,
+      "best_validation_auroc": 1.0,
+      "initial_tensor_sha256": "97918a08cad4df922f7efdf6681c7e47b308ef97d834016508a80706a6e899f3"
+    },
+    {
+      "routing_seed": 17,
+      "expert_group": 1,
+      "training_seed": 42,
+      "train_images": 120,
+      "validation_images": 40,
+      "epochs": 7,
+      "optimizer_steps": 56,
+      "layer4_weight_delta_l2": 0.35223081707954407,
+      "best_validation_auroc": 1.0,
+      "initial_tensor_sha256": "97918a08cad4df922f7efdf6681c7e47b308ef97d834016508a80706a6e899f3"
+    },
+    {
+      "routing_seed": 29,
+      "expert_group": 0,
+      "training_seed": 42,
+      "train_images": 480,
+      "validation_images": 160,
+      "epochs": 7,
+      "optimizer_steps": 210,
+      "layer4_weight_delta_l2": 0.5959349870681763,
+      "best_validation_auroc": 1.0,
+      "initial_tensor_sha256": "97918a08cad4df922f7efdf6681c7e47b308ef97d834016508a80706a6e899f3"
+    },
+    {
+      "routing_seed": 29,
+      "expert_group": 1,
+      "training_seed": 42,
+      "train_images": 120,
+      "validation_images": 40,
+      "epochs": 12,
+      "optimizer_steps": 96,
+      "layer4_weight_delta_l2": 0.5018506050109863,
+      "best_validation_auroc": 1.0,
+      "initial_tensor_sha256": "97918a08cad4df922f7efdf6681c7e47b308ef97d834016508a80706a6e899f3"
+    },
+    {
+      "routing_seed": 43,
+      "expert_group": 0,
+      "training_seed": 42,
+      "train_images": 480,
+      "validation_images": 160,
+      "epochs": 7,
+      "optimizer_steps": 210,
+      "layer4_weight_delta_l2": 0.5406075119972229,
+      "best_validation_auroc": 1.0,
+      "initial_tensor_sha256": "97918a08cad4df922f7efdf6681c7e47b308ef97d834016508a80706a6e899f3"
+    },
+    {
+      "routing_seed": 43,
+      "expert_group": 1,
+      "training_seed": 42,
+      "train_images": 120,
+      "validation_images": 40,
+      "epochs": 10,
+      "optimizer_steps": 80,
+      "layer4_weight_delta_l2": 0.4738202691078186,
+      "best_validation_auroc": 1.0,
+      "initial_tensor_sha256": "97918a08cad4df922f7efdf6681c7e47b308ef97d834016508a80706a6e899f3"
+    }
+  ],
+  "bootstrap_scope": "Stratified paired specimen bootstrap10000, seed20261208, descriptive conditional on frozen models only, not independent training replicates or an external generalization confidence guarantee.",
+  "source_and_original_files_unchanged": true
+}

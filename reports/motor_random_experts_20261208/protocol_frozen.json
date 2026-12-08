@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-08",
+  "question": "Does learned illumination grouping outperform arbitrary grouping with matched capacity on the fixed Motor development split?",
+  "source": "f3011c5, source ZIP2efd877d...a0715; incoming run_control.py retained unchanged.",
+  "split": "Original60/20/20 specimens,600/200/200 images. Same specimen remains within one role, but its10 illumination photos split8:2 across experts as the supplied mechanism control.",
+  "assets": "Reuse exact original fixed ImageNet feature cache and global supervised head. Do not substitute Ring models or recompute/retune historical baseline.",
+  "routes": "Use supplied seed17,29,43 routes.csv exactly, fixed before this run. These are routing identifiers; each fit_head uses original training RNG42. Three routing plans are not3 independent test datasets.",
+  "matching": "Per role/group image and target counts exactly equal existing CAE_KMeans_k2; verify per-specimen8:2. Random routes are filename/object-batch mechanism controls, not a learned single-image deployment router. Route-generation source was not provided; report them as supplied fixed plans.",
+  "training": "From original global layer4+FC for every expert. fit_head15epoch max/lr0.0001/patience5, seed42, AdamW weight_decay0.0001, batch16, original flip augmentation. Same early-stop rule permits different actual epoch/step counts.",
+  "selection": "Per-expert early stopping uses its validation group only. One threshold per routing seed from combined200 validation scores, strict>. Freeze both trained models/threshold before test inference for that seed. Report all3 seeds and ranges, not only the best.",
+  "audit": "Guard feature access for train/validation/test roles and groups; prohibit test-feature/label use in fitting or threshold selection. Original fixed cache includes held images in eval/no-grad feature extraction; no adaptation on them. All study files read-only, new outputs separate.",
+  "interpretation": "Compare with fixed global andCAE historical200-image test outputs; specimen-paired FP/FN changes and grouping effects. Test photos/history already viewed, so development evidence, not new blind validation or universal illumination causality. Official ImageNet initialization declared, absolute pretraining overlap not proven.",
+  "handoff": "Follow existing handoff workflow for only this new random-expert experiment. Preserve all original/historical outputs; earlier private external/ablation studies excluded from publication."
+}

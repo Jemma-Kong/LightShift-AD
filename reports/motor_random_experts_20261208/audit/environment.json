@@ -1,0 +1,15 @@
+{
+  "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:26:47) [MSC v.1942 64 bit (AMD64)]",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "cpu_threads": 6,
+  "training_seed": 42,
+  "routing_ids": [
+    17,
+    29,
+    43
+  ],
+  "cudnn_benchmark": false,
+  "cached_features_only": "No end-to-end pixel inference speed measurement was performed in this experiment."
+}
