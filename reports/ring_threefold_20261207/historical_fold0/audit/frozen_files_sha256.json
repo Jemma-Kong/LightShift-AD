@@ -1,0 +1,23 @@
+{
+  "benchmark_worker.py": "70a718ff58169659aaae194b6fd09cf57884b4bf4e6f5a1fae4c8d8b366b54e2",
+  "checksums.json": "69d9c160e6557196a96e87fbd128eeaf833da703e1a3453254e5bb28b93d6639",
+  "detector_run.py": "efdc4a1e93f05a8d4e744cadd7dbb9704b8fd078836ca11edb310de022e6f466",
+  "execution_log.md": "fa9986d7aa9798be1253375a02b3232ebf96ae6cc229af7388d22110b7e2b40b",
+  "experiment.py": "ea6e2674cbd4c4c84d26799590bc38a88ec6f72528ad745cd7f703b0f681dd23",
+  "models.py": "29831a9529114bac7fbf2bcee2b563a7eb379075435c67e03a8d2ea46cd72255",
+  "prepare_ring_fold0.py": "91bcee87c5dc9e4d9385885223cdedb93aeef9b3a084facd81c16a840374d182",
+  "Ring_development_folds.csv": "94fa93febd1d604e97ec65868deb0fcd97b2bb8a78d8b3b6422f3444d00217ff",
+  "Ring_fold0.csv": "5b4a6ca5ceba363d314c7a4037584d76e6c4778668988c4b9a5e94c85cf547d2",
+  "ring_initial.py": "00d36674c64c69bdd7e288f0082d0af8eb419ca2e1e89335077540fe7395b45c",
+  "ring_local.py": "523c8cb9b42e7b0206ae7ddf5463195512f19930c13fdc03ec6ea96605904435",
+  "runtime_models.py": "24c0243fff47a8727eefb1fc383eea3cf7f17949a99b998265ddc1d44269e627",
+  "run_crops.py": "e6eab42818d62615c1619fa2e4320cf2471590a8c2d237ffeb5c38e58d32672d",
+  "run_gpu.py": "6578773e28705342a08a2217cce9035cd1a40623895cde7231059fdcdba43803",
+  "time_ring.py": "8251644c85a1328007901e7b8aaaff7e9fbdac50c37773b4cc2d3b073f189df3",
+  "\u6210\u5458\u4e00GPU_\u5148\u8bfb.txt": "5423f4e686edc1ba3eadd264fbbef670411f579d7753dbc2fc6f09afe58add4b",
+  "fold0_initial\\initial.csv": "c4a44be7bfee0c024c345fec699b077c32978d272bc6982f7d55000113a9be6e",
+  "fold0_initial\\summary.json": "ef3c0643b3bf1231d23cd3fbc6bb1081df31bc1364f969a2a297f671c31a1dbb",
+  "weights\\resnet18-f37072fd.pth": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "fold0_initial\\training\\head.pt": "46cf25357ea552b7e59787bfc9c98fb5e5952491d7c1c1184bea7efd3d14cd3a",
+  "fold0_initial\\training\\training.csv": "ef419108d3698d5e02f1508e33dd43f41c2c54a6aa1ba7af13007bdf461ebd43"
+}

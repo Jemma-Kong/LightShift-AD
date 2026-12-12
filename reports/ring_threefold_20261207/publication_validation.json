@@ -1,0 +1,47 @@
+{
+  "unittest": {
+    "passed": 13,
+    "failed": 0
+  },
+  "manifest_example": {
+    "errors": 0,
+    "warnings": 0,
+    "image_contents_checked": false
+  },
+  "compiled_python_sources": [
+    "experiments/ring_remaining_gpu_20261207/reproduce_ring_remaining.py",
+    "experiments/ring_remaining_gpu_20261207/run_remaining.py",
+    "experiments/ring_remaining_gpu_20261207/execution_audit/analyze_ring_threefold.py",
+    "experiments/ring_remaining_gpu_20261207/execution_audit/finish_ring_remaining.py",
+    "experiments/ring_remaining_gpu_20261207/execution_audit/guarded_ring_worker.py",
+    "experiments/ring_remaining_gpu_20261207/execution_audit/package_ring_threefold.py",
+    "experiments/ring_remaining_gpu_20261207/execution_audit/prepare_ring_remaining.py",
+    "experiments/ring_remaining_gpu_20261207/execution_audit/report_ring_threefold.py",
+    "experiments/ring_remaining_gpu_20261207/execution_audit/retime_frozen_ring_fold0.py",
+    "experiments/ring_remaining_gpu_20261207/execution_audit/ring_remaining_stage.py",
+    "experiments/ring_remaining_gpu_20261207/execution_audit/run_ring_remaining_observed.py",
+    "experiments/ring_remaining_gpu_20261207/execution_audit/verify_ring_remaining.py",
+    "experiments/ring_remaining_gpu_20261207/fold1/benchmark_worker.py",
+    "experiments/ring_remaining_gpu_20261207/fold1/detector_run.py",
+    "experiments/ring_remaining_gpu_20261207/fold1/experiment.py",
+    "experiments/ring_remaining_gpu_20261207/fold1/models.py",
+    "experiments/ring_remaining_gpu_20261207/fold1/ring_initial.py",
+    "experiments/ring_remaining_gpu_20261207/fold1/ring_local.py",
+    "experiments/ring_remaining_gpu_20261207/fold1/runtime_models.py",
+    "experiments/ring_remaining_gpu_20261207/fold1/run_crops.py",
+    "experiments/ring_remaining_gpu_20261207/fold1/time_ring.py",
+    "experiments/ring_remaining_gpu_20261207/fold2/benchmark_worker.py",
+    "experiments/ring_remaining_gpu_20261207/fold2/detector_run.py",
+    "experiments/ring_remaining_gpu_20261207/fold2/experiment.py",
+    "experiments/ring_remaining_gpu_20261207/fold2/models.py",
+    "experiments/ring_remaining_gpu_20261207/fold2/ring_initial.py",
+    "experiments/ring_remaining_gpu_20261207/fold2/ring_local.py",
+    "experiments/ring_remaining_gpu_20261207/fold2/runtime_models.py",
+    "experiments/ring_remaining_gpu_20261207/fold2/run_crops.py",
+    "experiments/ring_remaining_gpu_20261207/fold2/time_ring.py",
+    "tests/test_manifest.py",
+    "tests/test_ring_threefold_evidence.py"
+  ],
+  "line_endings": "Original CRCRLF/CRLF source/evidence bytes intentionally retained via -text. Formatting check accounts for received carriage-return/blank-line convention.",
+  "actual_measurements": "18 main-table jobs (6 historical fold0 +12 newfolds) and6 supplemental frozen-fold0 same-session jobs. No timing repeat is a new accuracy sample."
+}

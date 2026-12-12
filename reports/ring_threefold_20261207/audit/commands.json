@@ -1,0 +1,140 @@
+[
+  {
+    "fold": 1,
+    "stage": "ring_initial.py",
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\ring_remaining_stage.py",
+      "--root",
+      "<STUDY_WORKSPACE>\\ring_remaining_20261207\\run\\fold1",
+      "--stage",
+      "ring_initial.py"
+    ],
+    "original_command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "ring_initial.py"
+    ],
+    "cwd": "<STUDY_WORKSPACE>\\ring_remaining_20261207\\run\\fold1",
+    "log": "<STUDY_WORKSPACE>\\ring_remaining_20261207\\logs\\fold1_ring_initial.log",
+    "started": 1796582125.143101,
+    "returncode": 0,
+    "finished": 1796582230.436266
+  },
+  {
+    "fold": 1,
+    "stage": "ring_local.py",
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\ring_remaining_stage.py",
+      "--root",
+      "<STUDY_WORKSPACE>\\ring_remaining_20261207\\run\\fold1",
+      "--stage",
+      "ring_local.py"
+    ],
+    "original_command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "ring_local.py"
+    ],
+    "cwd": "<STUDY_WORKSPACE>\\ring_remaining_20261207\\run\\fold1",
+    "log": "<STUDY_WORKSPACE>\\ring_remaining_20261207\\logs\\fold1_ring_local.log",
+    "started": 1796582230.4412653,
+    "returncode": 0,
+    "finished": 1796582758.7032528
+  },
+  {
+    "fold": 1,
+    "stage": "time_ring.py",
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\ring_remaining_stage.py",
+      "--root",
+      "<STUDY_WORKSPACE>\\ring_remaining_20261207\\run\\fold1",
+      "--stage",
+      "time_ring.py"
+    ],
+    "original_command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "time_ring.py"
+    ],
+    "cwd": "<STUDY_WORKSPACE>\\ring_remaining_20261207\\run\\fold1",
+    "log": "<STUDY_WORKSPACE>\\ring_remaining_20261207\\logs\\fold1_time_ring.log",
+    "started": 1796582758.7042592,
+    "returncode": 0,
+    "finished": 1796582894.247242
+  },
+  {
+    "fold": 2,
+    "stage": "ring_initial.py",
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\ring_remaining_stage.py",
+      "--root",
+      "<STUDY_WORKSPACE>\\ring_remaining_20261207\\run\\fold2",
+      "--stage",
+      "ring_initial.py"
+    ],
+    "original_command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "ring_initial.py"
+    ],
+    "cwd": "<STUDY_WORKSPACE>\\ring_remaining_20261207\\run\\fold2",
+    "log": "<STUDY_WORKSPACE>\\ring_remaining_20261207\\logs\\fold2_ring_initial.log",
+    "started": 1796582894.6385427,
+    "returncode": 0,
+    "finished": 1796582923.3418252
+  },
+  {
+    "fold": 2,
+    "stage": "ring_local.py",
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\ring_remaining_stage.py",
+      "--root",
+      "<STUDY_WORKSPACE>\\ring_remaining_20261207\\run\\fold2",
+      "--stage",
+      "ring_local.py"
+    ],
+    "original_command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "ring_local.py"
+    ],
+    "cwd": "<STUDY_WORKSPACE>\\ring_remaining_20261207\\run\\fold2",
+    "log": "<STUDY_WORKSPACE>\\ring_remaining_20261207\\logs\\fold2_ring_local.log",
+    "started": 1796582923.343331,
+    "returncode": 0,
+    "finished": 1796583152.0630672
+  },
+  {
+    "fold": 2,
+    "stage": "time_ring.py",
+    "command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "<STUDY_WORKSPACE>\\ring_remaining_stage.py",
+      "--root",
+      "<STUDY_WORKSPACE>\\ring_remaining_20261207\\run\\fold2",
+      "--stage",
+      "time_ring.py"
+    ],
+    "original_command": [
+      "<STUDY_WORKSPACE>\\.venv_gpu\\Scripts\\python.exe",
+      "-u",
+      "time_ring.py"
+    ],
+    "cwd": "<STUDY_WORKSPACE>\\ring_remaining_20261207\\run\\fold2",
+    "log": "<STUDY_WORKSPACE>\\ring_remaining_20261207\\logs\\fold2_time_ring.log",
+    "started": 1796583152.0640745,
+    "returncode": 0,
+    "finished": 1796583301.5202878
+  }
+]

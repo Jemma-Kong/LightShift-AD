@@ -1,0 +1,8 @@
+{
+  "device": "cuda",
+  "threshold": 0.37598660588264465,
+  "review_count": 40,
+  "held": 200,
+  "FP": 41,
+  "FN": 28
+}

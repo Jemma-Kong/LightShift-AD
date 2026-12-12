@@ -6,3 +6,7 @@
 - MVTec AD 2：https://www.mvtec.com/research-teaching/datasets/mvtec-ad-2 。不分发数据、案例图或掩码；Kaggle镜像尚未核实逐文件一致性。
 - reports/exploratory为组员提交的轻量配置和预测快照，文件哈希见provenance.json。
 项目代码许可证尚未确定；本记录不替代各组件、数据或权重的许可。
+
+## Ring后两折与三折汇总（2026-12-07）
+- 收到的代码/划分来源bb3eb14 handoff/member1_gpu，原始52KB脚本ZIP SHA及CRC见输入审计；原始908MB输入复用同SHA。M2AD Ring不是MVTec AD2。
+- 新折各自ImageNet初始化、torchvision ResNet18/FasterRCNN；原数据/掩膜不进入Git，Release描述性案例按M2AD原条件使用。历史第一折引用原成果且不改变模型。项目及各组件条件分别适用。
