@@ -1,0 +1,17 @@
+scope,metric,denominator,A,B,difference,rate_difference,ci_low,ci_high,improved,worsened,p,test,interpretation
+0,object_FNR,10,1,1,0,0.0,0.0,0.0,0,0,1.0,exact_McNemar,exploratory; conditional on fixed folds/models
+0,object_FPR,10,5,5,0,0.0,0.0,0.0,0,0,1.0,exact_McNemar,exploratory; conditional on fixed folds/models
+0,image_FNR,100,10,10,0,0.0,0.0,0.0,,,1.0,cluster_permutation_MC_100000,exploratory; conditional on fixed folds/models
+0,image_FPR,100,50,50,0,0.0,0.0,0.0,,,1.0,cluster_permutation_MC_100000,exploratory; conditional on fixed folds/models
+1,object_FNR,10,0,1,1,0.1,0.0,0.3,0,1,1.0,exact_McNemar,exploratory; conditional on fixed folds/models
+1,object_FPR,10,7,6,-1,-0.1,-0.3,0.0,1,0,1.0,exact_McNemar,exploratory; conditional on fixed folds/models
+1,image_FNR,100,23,24,1,0.01,-0.02,0.04,,,1.0,cluster_permutation_MC_100000,exploratory; conditional on fixed folds/models
+1,image_FPR,100,45,42,-3,-0.03,-0.06,0.0,,,0.25006749932500677,cluster_permutation_MC_100000,exploratory; conditional on fixed folds/models
+2,object_FNR,9,1,1,0,0.0,0.0,0.0,0,0,1.0,exact_McNemar,exploratory; conditional on fixed folds/models
+2,object_FPR,11,5,5,0,0.0,0.0,0.0,0,0,1.0,exact_McNemar,exploratory; conditional on fixed folds/models
+2,image_FNR,90,25,23,-2,-0.022222222222222223,-0.06666666666666667,0.0,,,1.0,cluster_permutation_MC_100000,exploratory; conditional on fixed folds/models
+2,image_FPR,110,41,41,0,0.0,0.0,0.0,,,1.0,cluster_permutation_MC_100000,exploratory; conditional on fixed folds/models
+pooled,object_FNR,29,2,3,1,0.034482758620689655,0.0,0.10344827586206896,0,1,1.0,exact_McNemar,exploratory; conditional on fixed folds/models
+pooled,object_FPR,31,17,16,-1,-0.03225806451612903,-0.0967741935483871,0.0,1,0,1.0,exact_McNemar,exploratory; conditional on fixed folds/models
+pooled,image_FNR,290,58,57,-1,-0.0034482758620689655,-0.020689655172413793,0.013793103448275862,,,1.0,cluster_permutation_MC_100000,exploratory; conditional on fixed folds/models
+pooled,image_FPR,310,136,133,-3,-0.00967741935483871,-0.01935483870967742,0.0,,,0.24931750682493176,cluster_permutation_MC_100000,exploratory; conditional on fixed folds/models

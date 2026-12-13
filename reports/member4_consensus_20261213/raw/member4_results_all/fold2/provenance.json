@@ -1,0 +1,15 @@
+{
+  "checkpoint": "<PROJECT_ROOT>/member4_cache/local_786f5036114af0de/run/fold2/fold2_timing/classifier.pt",
+  "checkpoint_sha256": "7869907a36f11f8ecca127ade4600093e203a8f94895155ffacb8e064ae962ab",
+  "manifest": "<PROJECT_ROOT>/downloads/ring-threefold-results-20261207/reading/run/fold2/Ring_fold2.csv",
+  "manifest_sha256": "42f0e3556d129c022a3f9215afad1a4f2c6cc1e332fe18d4703a8c9d4a7e44c6",
+  "device": "cpu",
+  "reference_score_check": {
+    "n": 600,
+    "max_probability_difference": 0.0052984215444611404
+  },
+  "aggregation_ms": 11.24820000040927,
+  "feature_dimension": 512,
+  "training": false,
+  "timing": "decode + preprocess + inference"
+}

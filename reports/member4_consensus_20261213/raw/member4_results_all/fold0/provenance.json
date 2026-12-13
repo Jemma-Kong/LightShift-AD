@@ -1,0 +1,15 @@
+{
+  "checkpoint": "<PROJECT_ROOT>/member4_cache/local_2024ac1e746d4df1/study/fold0_timing/classifier.pt",
+  "checkpoint_sha256": "a93e38267ac1b553c4f25a098a47a56113764670a77438232131430dea240dd2",
+  "manifest": "<PROJECT_ROOT>/historical_fold0/Ring_fold0.csv",
+  "manifest_sha256": "5b4a6ca5ceba363d314c7a4037584d76e6c4778668988c4b9a5e94c85cf547d2",
+  "device": "cpu",
+  "reference_score_check": {
+    "n": 600,
+    "max_probability_difference": 1.0454302573625895e-05
+  },
+  "aggregation_ms": 9.596400001100847,
+  "feature_dimension": 512,
+  "training": false,
+  "timing": "decode + preprocess + inference"
+}

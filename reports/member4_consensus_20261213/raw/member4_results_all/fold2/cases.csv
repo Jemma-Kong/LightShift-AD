@@ -1,0 +1,11 @@
+﻿object_id,tags,file
+004,normal_false_alarm,case_9c1850fcaa63.png
+hole_1_009,all_positive_labels,case_f2184ac56cdd.png
+hole_1_030,all_positive_labels,case_648726ee5d19.png
+hole_1_scratch_1_046,all_positive_labels|new_miss,case_093b7018dd78.png
+hole_1_scratch_1_047,all_positive_labels|new_miss,case_57d00a110bc5.png
+hole_1_scratch_2_022,all_positive_labels|new_miss,case_4062f8e7efb9.png
+hole_2_044,all_positive_labels|new_miss,case_0f17f2e71c07.png
+scratch_1_003,all_positive_labels,case_8045f169ec30.png
+scratch_2_035,all_positive_labels|new_miss,case_bb6fd47661d6.png
+scratch_3_013,all_positive_labels|new_miss,case_23f357b06c84.png

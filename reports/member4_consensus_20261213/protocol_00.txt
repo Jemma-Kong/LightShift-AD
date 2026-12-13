@@ -1,0 +1,16 @@
+12 月 9 日阶段补验｜共同协议与交接
+研究问题：有限计算优先看哪些照明？同一零件在不同照明下的不一致能否提供额外异常证据？这两项是探索性新方法。已发表在组内材料的历史结果仍按原协议引用。
+
+为什么值得做
+A 与光照专家不同：专家实验换的是判图模型，A 固定一个模型选择输入。按光照训练的专家在 Motor 的 200 张内评上没有稳定胜过三套随机组，这恰好需要便宜、同预算的对照，不能预设选灯有效。
+B 接上 Ring 的真实反例：单框和三框检出 27/29 和 26/29 个坏件，表明按实物决定报警会改变方法选择。共识偏差是否比已有分类分数多提供信息，必须单独验证。
+预算实验优先检验同样多算的情况下谁能选得更好。统计实验优先回答改善集中在几件实物。旧数据已被查看，今天登记的是后续分析规则；外部泛化仍需新实物。原提案中的近邻论文只作线索，报告里不宣称首次提出方法。
+
+数据入口
+本地课程目录下 跨零件验证_Ring_Tube/：Ring_development_folds.csv、各折清单、data、runtime_models.py。成员一_CAM选块核验/ 内 final_predictions.csv、threefold_candidates.csv、matched_per_image.csv、final_cpu_timing.csv。注意选框表只覆盖已复检的 120 张。
+GitHub 仓库 Jemma-Kong/LightShift-AD。Ring 三折完整权重与记录见 https://github.com/Jemma-Kong/LightShift-AD/releases/tag/ring-threefold-results-20261207 。Motor 600 图测速与预测见 https://github.com/Jemma-Kong/LightShift-AD/pull/6 。Motor 200 图专家对照见 https://github.com/Jemma-Kong/LightShift-AD/pull/10 。按各实验实际提交与清单复跑。两种类别单独训练、校准和报告。
+
+12月9日晚共同锁定协议。成员四建 schema，成员三对齐输入；由成员一确认版本。先核对每折 fit/val/held 实物互斥、视图/照明数、重复路径、图像标签与物体标签冲突。Ring 有物体名似缺陷、图像标签全正常的例子；复现 29 个缺陷件时沿用已有评价口径“该实物至少一张图像标签为缺陷”，同时留存原物体标签及冲突清单。拍摄视角固定；缺灯时记录原因，各方法用同一可用灯集，不足 k 单列。
+输入/输出最低字段：category, fold, split, object_id, view_id, light_id, path, image_label, object_eval_label, method, k, seed, selected, score, threshold, alarm, runtime_ms。实物得分另表单列；未选图的模型分数留空。权重注明训练折、提交号及文件哈希。held 的输出只能用本折 fit 产生的权重。不把跨折的 embedding 混成一个训练集。
+公平比较：新 A/B 主指标是验证正常实物同一误报预算下的实物 FN，另列实际 FP、灵敏度和每件耗时。默认以各方法本折正常验证实物最高分定阈值，严格大于报警，报告正常验证件数和阈值；零预算是验证规则，留出集可出现误报。样本少，最高分不稳定。旧复检仍用照片级校准并保留初检报警，与新任务分表。多灯聚合成一个分数，不能据此声称每张照片都有一个独立预测。
+日期按课程截止压缩：10日晚交可跑最小版本及输入审计；11日18点交主结果，20点冻结 PPT 口径；12日独立复算，13日最终交付。超时优先保留已完成主对照及明确缺项。暂不把新方法写成已验证成果。
