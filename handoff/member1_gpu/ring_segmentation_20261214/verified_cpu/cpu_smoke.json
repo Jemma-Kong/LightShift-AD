@@ -1,0 +1,74 @@
+[
+  {
+    "arm": "ours10",
+    "parameters": 12193,
+    "steps": 1,
+    "batch": 2,
+    "history": [
+      {
+        "step": 1,
+        "loss": 2.4463233947753906,
+        "positive": 2.1286842823028564,
+        "hard": 0.1275264173746109,
+        "lr": 0.002,
+        "grad_norm": 0.6283583045005798,
+        "elapsed_s": 0.9854186999727972
+      }
+    ],
+    "train_peak_mib": null
+  },
+  {
+    "arm": "unet1",
+    "parameters": 7767937,
+    "steps": 1,
+    "batch": 2,
+    "history": [
+      {
+        "step": 1,
+        "loss": 2.680095911026001,
+        "positive": 2.419982671737671,
+        "hard": 0.13464006781578064,
+        "lr": 0.002,
+        "grad_norm": 5.552188396453857,
+        "elapsed_s": 5.490789900009986
+      }
+    ],
+    "train_peak_mib": null
+  },
+  {
+    "arm": "unet10",
+    "parameters": 7767937,
+    "steps": 1,
+    "batch": 2,
+    "history": [
+      {
+        "step": 1,
+        "loss": 2.862227201461792,
+        "positive": 2.6119332313537598,
+        "hard": 0.14086242020130157,
+        "lr": 0.002,
+        "grad_norm": 17.569766998291016,
+        "elapsed_s": 4.517923400038853
+      }
+    ],
+    "train_peak_mib": null
+  },
+  {
+    "arm": "deeplab10",
+    "parameters": 40400353,
+    "steps": 1,
+    "batch": 2,
+    "history": [
+      {
+        "step": 1,
+        "loss": 2.894618272781372,
+        "positive": 2.616560935974121,
+        "hard": 0.15929070115089417,
+        "lr": 0.002,
+        "grad_norm": 2061.39599609375,
+        "elapsed_s": 7.508276099979412
+      }
+    ],
+    "train_peak_mib": null
+  }
+]

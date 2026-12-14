@@ -1,0 +1,2 @@
+4db43f073273bee359bc309627387effa63ccc89a7e38014b5b7e66c97b0b7e8  ring_seg_gpu_full.zip
+d0402888a692313e28cb42d6abb6601b19305e67f138312ef6547f2939ccf9cd  Ring_Segmentation_GPU.ipynb

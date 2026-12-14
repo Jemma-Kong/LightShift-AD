@@ -1,0 +1,60 @@
+{
+  "measured": [
+    {
+      "arm": "ours10",
+      "split": "dev",
+      "n": 60,
+      "positive": 29,
+      "positive_macro_AP": 0.7549717563898188,
+      "alarmed_localized": 21,
+      "matched": 36,
+      "gt": 51,
+      "matched_when_alarmed": 36,
+      "ap50_top3": 0.6266457297623449,
+      "fp": 8,
+      "fn": 2,
+      "mean_fold_auc": 0.9731986531986532,
+      "raw_fp": 8,
+      "raw_fn": 3
+    },
+    {
+      "arm": "ours10",
+      "split": "validation",
+      "n": 20,
+      "positive": 9,
+      "positive_macro_AP": 0.7335794113789131,
+      "alarmed_localized": 8,
+      "matched": 9,
+      "gt": 16,
+      "matched_when_alarmed": 9,
+      "ap50_top3": 0.4862058080808081,
+      "fp": 0,
+      "fn": 1,
+      "mean_fold_auc": 0.9158249158249159,
+      "raw_fp": 0,
+      "raw_fn": 2
+    }
+  ],
+  "differences": {
+    "dev": {
+      "fp": 0,
+      "fn": 0,
+      "mean_fold_auc": 1.1102230246251565e-16,
+      "positive_macro_AP": 0.0,
+      "ap50_top3": 0.0,
+      "alarmed_localized": 0,
+      "matched": 0,
+      "gt": 0
+    },
+    "validation": {
+      "fp": 0,
+      "fn": 0,
+      "mean_fold_auc": 1.1102230246251565e-16,
+      "positive_macro_AP": 0.0,
+      "ap50_top3": 0.0,
+      "alarmed_localized": 0,
+      "matched": 0,
+      "gt": 0
+    }
+  }
+}

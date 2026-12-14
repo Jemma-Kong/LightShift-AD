@@ -1,0 +1,22 @@
+{
+  "dev": {
+    "fp": 8,
+    "fn": 2,
+    "mean_fold_auc": 0.9731986531986531,
+    "positive_macro_AP": 0.7549717563898188,
+    "ap50_top3": 0.6266457297623449,
+    "alarmed_localized": 21,
+    "matched": 36,
+    "gt": 51
+  },
+  "validation": {
+    "fp": 0,
+    "fn": 1,
+    "mean_fold_auc": 0.9158249158249158,
+    "positive_macro_AP": 0.7335794113789131,
+    "ap50_top3": 0.4862058080808081,
+    "alarmed_localized": 8,
+    "matched": 9,
+    "gt": 16
+  }
+}

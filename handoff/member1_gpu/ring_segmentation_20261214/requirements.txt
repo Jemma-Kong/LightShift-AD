@@ -1,0 +1,6 @@
+# Recommended Python 3.10 to 3.12. Use a matched CUDA torch/torchvision installation.
+# A working Kaggle environment does not need reinstallation.
+torch>=2.2
+torchvision>=0.17
+numpy>=1.24
+opencv-python-headless>=4.8
