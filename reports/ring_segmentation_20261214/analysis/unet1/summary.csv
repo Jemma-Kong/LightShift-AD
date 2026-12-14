@@ -1,0 +1,3 @@
+﻿arm,split,n,positive,positive_macro_AP,alarmed_localized,matched,gt,matched_when_alarmed,ap50_top3,fp,fn,mean_fold_auc,raw_fp,raw_fn
+unet1,dev,60,29,0.5002948241565539,19,28,51,26,0.4629444352612567,8,7,0.8996296296296296,8,8
+unet1,validation,20,9,0.6111577574405878,6,10,16,10,0.537975912975913,3,1,0.9158249158249159,3,2
