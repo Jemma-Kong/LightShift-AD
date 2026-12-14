@@ -1,0 +1,8 @@
+{
+  "source": "prior Ring fold 0 local PNG subset, exact hashes and decoded cache values checked where available",
+  "counts": {
+    "dev_matched_images": 600,
+    "dev_matched_masks": 29,
+    "validation_unavailable_png_or_gt": 209
+  }
+}

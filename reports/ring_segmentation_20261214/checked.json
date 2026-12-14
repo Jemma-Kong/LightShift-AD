@@ -1,0 +1,8 @@
+{
+  "development": 60,
+  "validation": 20,
+  "test": 0,
+  "unique_images": 800,
+  "held_once": true,
+  "manifest_sha256": "d1b7a10c4d04b0545c712d67d868951b878b24fa35173e1903e8869ad3360957"
+}

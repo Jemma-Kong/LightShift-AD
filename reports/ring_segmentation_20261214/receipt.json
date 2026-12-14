@@ -1,0 +1,21 @@
+{
+  "commit": "70c74679886740cfb379acd6971820856e99409c",
+  "source_url": "https://github.com/Jemma-Kong/LightShift-AD/releases/download/ring-seg-gpu-20261214/ring_seg_gpu_full.zip",
+  "sha256": "4db43f073273bee359bc309627387effa63ccc89a7e38014b5b7e66c97b0b7e8",
+  "crc": true,
+  "identical_git_files": [
+    "engine.py",
+    "metrics.py",
+    "models.py",
+    "ringdata.py",
+    "run.py",
+    "meta/folds.json",
+    "meta/historical.json",
+    "meta/historical_settings.json",
+    "meta/items.json",
+    "meta/plans.json",
+    "meta/png_sha256.json",
+    "INPUT_SHA256.txt",
+    "PROTOCOL.md"
+  ]
+}

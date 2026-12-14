@@ -1,0 +1,4 @@
+*.csv -text
+*.json -text
+SHA256SUMS.txt -text
+DATA_LICENSE.txt -text
