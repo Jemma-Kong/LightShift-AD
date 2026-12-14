@@ -1,0 +1,128 @@
+{
+  "focused_checks_passed": true,
+  "checks": {
+    "checkpoint_train_rows_exactly_train600": true,
+    "checkpoint_validation_rows_exactly_validation200": true,
+    "no_test_rows_in_train_or_validation": true,
+    "no_specimen_crosses_split": true,
+    "initial_checkpoint_is_exact_official_ImageNet_weight": true,
+    "global_layer4_really_changed": true,
+    "best_epoch_selected_from_validation_only": true,
+    "test_forward_changes_no_pretrained_weights_or_BN_buffers": true,
+    "test_forward_accumulates_no_gradients": true,
+    "flipping_every_test_label_changes_no_one_epoch_parameter": true,
+    "flipping_test_labels_changes_no_train_or_validation_loss": true,
+    "guard_observed_zero_test_feature_reads": true,
+    "published_model_selection_and_test_outputs_unchanged": true
+  },
+  "initial_weight_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "baseline_checkpoint_sha256": "e2ab0fbfd38112e391f7557d5f7e0b9c208a7a604794d2ebab5106748e7bb896",
+  "best_epoch": 11,
+  "epochs_run": 18,
+  "best_validation_log_loss": 0.013286061457514447,
+  "layer4_weight_delta_l2": 4.192337989807129,
+  "diagnostic_training": {
+    "purpose": "one-epoch deterministic isolation probe, not a new research baseline; original frozen weights unchanged",
+    "called_function": "experiment.fit_head",
+    "test_label_change": "flip all200 test labels while holding train/validation labels fixed",
+    "guard_reads": [
+      {
+        "probe": "original_test_labels",
+        "feature_read_count": 800,
+        "unique_train_features_read": 600,
+        "unique_validation_features_read": 200,
+        "test_features_read": 0
+      },
+      {
+        "probe": "flipped_test_labels",
+        "feature_read_count": 800,
+        "unique_train_features_read": 600,
+        "unique_validation_features_read": 200,
+        "test_features_read": 0
+      }
+    ],
+    "maximum_parameter_change_between_probes": 0.0,
+    "state_hashes": [
+      "a1777654d79bf68352e078a416d850dc96d4a40c68d7c83b0ee9f5b90db293e0",
+      "a1777654d79bf68352e078a416d850dc96d4a40c68d7c83b0ee9f5b90db293e0"
+    ]
+  },
+  "published_artifact_hashes": {
+    "results\\classifiers\\global\\head.pt": "e2ab0fbfd38112e391f7557d5f7e0b9c208a7a604794d2ebab5106748e7bb896",
+    "results\\selection_frozen.json": "88f0ed0b94aee3c2617401791fd135772126ec8b9a74588d459c983569fd53e6",
+    "results\\test_predictions.csv": "6d7ce6b6a54b5d6e812ff811a94c0a551c1d2e82c7c50b89baf9f7841b25bc53",
+    "results\\test_metrics.csv": "a0caf7df91b7a3cbbc926337536d5c4f0b01166db21b971fd63ab34e8bbc31e9"
+  },
+  "validation": {
+    "candidate": "global",
+    "method": "global",
+    "k": 1,
+    "threshold": 0.728207916021347,
+    "n": 200,
+    "normal": 100,
+    "defects": 100,
+    "fp": 0,
+    "fn": 0,
+    "tp": 100,
+    "tn": 100,
+    "recall": 1.0,
+    "fpr": 0.0,
+    "balanced_accuracy": 1.0,
+    "f1": 1.0,
+    "auroc": 1.0,
+    "ap": 1.0
+  },
+  "test": {
+    "candidate": "global",
+    "threshold": "0.728207916021347",
+    "n": "200",
+    "normal": "100",
+    "defects": "100",
+    "fp": "5",
+    "fn": "5",
+    "tp": "95",
+    "tn": "95",
+    "recall": "0.95",
+    "fpr": "0.05",
+    "balanced_accuracy": "0.95",
+    "f1": "0.95",
+    "auroc": "0.991",
+    "ap": "0.9913907824913957"
+  },
+  "bootstrap_intervals": {
+    "auroc": {
+      "low95": 0.9671825000000001,
+      "high95": 1.0
+    },
+    "balanced_accuracy": {
+      "low95": 0.905,
+      "high95": 0.99
+    },
+    "recall": {
+      "low95": 0.88,
+      "high95": 1.0
+    },
+    "fpr": {
+      "low95": 0.0,
+      "high95": 0.11
+    }
+  },
+  "pretraining_scope": {
+    "uses_pretraining": true,
+    "pretraining_dataset": "official ImageNet1K",
+    "uses_previous_Motor_finetuned_weights": false,
+    "cannot_claim": "No exhaustive intersection audit against every original ImageNet training photograph was performed; absence of any possible source pretraining exposure is not proven."
+  },
+  "historical_exposure": {
+    "new_test_objects": 20,
+    "test_objects_present_in_earlier_project_evaluations": 20,
+    "new_test_images": 200,
+    "test_images_present_in_previous_200_image_manifest": 40,
+    "external_never_seen_blind_test": false,
+    "network_initialization": "Official ImageNet ResNet18 only; no previous Motor-trained checkpoint loaded. CAE and VAE initialized from scratch.",
+    "within_run": "No test specimen contributes to gradient updates, scaler fit, cluster fitting, checkpoint choice, K selection or threshold selection.",
+    "cache_note": "Fixed pretrained-trunk forward cache includes all images; it updates no weights and is not a learned preprocessing fit. Learned cluster encoders and scalers fit train600 only.",
+    "future_requirement": "Strict project-wide external blind validation requires new specimens or a genuinely uninspected external acquisition batch."
+  },
+  "physical_identity_scope": "Specimen grouping follows official object_name. A repeated numeric suffix across Good/NG names is not treated as proof they are the same physical unit; raw provenance beyond official identifiers was not independently audited."
+}

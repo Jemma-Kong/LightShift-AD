@@ -1,0 +1,11 @@
+{
+  "evaluated_at": "2026-12-05T14:12:31.665692+08:00",
+  "selection_frozen_at": "2026-12-05T14:11:53.235505+08:00",
+  "candidates": [
+    "global",
+    "CAE_KMeans_k2"
+  ],
+  "test_images": 200,
+  "test_objects": 20,
+  "note": "This final phase did not update networks, clusters or thresholds."
+}

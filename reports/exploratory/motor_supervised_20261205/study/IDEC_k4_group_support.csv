@@ -1,0 +1,5 @@
+﻿"candidate","cluster","train_label0_images","train_label0_objects","train_label1_images","train_label1_objects","validation_label0_images","validation_label0_objects","validation_label1_images","validation_label1_objects"
+"IDEC_k4","0","158","30","180","30","52","10","60","10"
+"IDEC_k4","1","30","30","30","30","10","10","11","10"
+"IDEC_k4","2","82","30","60","30","28","10","20","10"
+"IDEC_k4","3","30","30","30","30","10","10","9","9"

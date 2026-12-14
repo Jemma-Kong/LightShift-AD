@@ -1,0 +1,11 @@
+{
+  "new_test_objects": 20,
+  "test_objects_present_in_earlier_project_evaluations": 20,
+  "new_test_images": 200,
+  "test_images_present_in_previous_200_image_manifest": 40,
+  "external_never_seen_blind_test": false,
+  "network_initialization": "Official ImageNet ResNet18 only; no previous Motor-trained checkpoint loaded. CAE and VAE initialized from scratch.",
+  "within_run": "No test specimen contributes to gradient updates, scaler fit, cluster fitting, checkpoint choice, K selection or threshold selection.",
+  "cache_note": "Fixed pretrained-trunk forward cache includes all images; it updates no weights and is not a learned preprocessing fit. Learned cluster encoders and scalers fit train600 only.",
+  "future_requirement": "Strict project-wide external blind validation requires new specimens or a genuinely uninspected external acquisition batch."
+}

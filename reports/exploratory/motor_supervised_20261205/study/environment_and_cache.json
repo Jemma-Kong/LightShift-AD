@@ -1,0 +1,39 @@
+{
+  "prepared_at": "2026-12-05T14:09:14.108821+08:00",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:26:47) [MSC v.1942 64 bit (AMD64)]",
+  "torch": "2.11.0+cu130",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "roles": {
+    "train": {
+      "images": 600,
+      "objects": 60
+    },
+    "validation": {
+      "images": 200,
+      "objects": 20
+    },
+    "test": {
+      "images": 200,
+      "objects": 20
+    }
+  },
+  "cache": {
+    "illumination_shape": [
+      1000,
+      1,
+      64,
+      64
+    ],
+    "trunk_shape": [
+      2,
+      1000,
+      256,
+      14,
+      14
+    ],
+    "trunk_dtype": "float16",
+    "trunk_sha256": "aedf7b680df84e882d22995f3ff66870d588813d78283510356b2a581e1450e7"
+  },
+  "label_audit": "Official image_anomaly used; detectable=False images remain included."
+}

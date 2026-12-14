@@ -1,0 +1,59 @@
+{
+  "method": "1000 paired stratified specimen bootstraps; sample10 normal and10 defect specimens with replacement, retain all10 illumination images; conditional on fixed selected models",
+  "by_model": {
+    "global": {
+      "auroc": {
+        "low95": 0.9671825000000001,
+        "high95": 1.0
+      },
+      "balanced_accuracy": {
+        "low95": 0.905,
+        "high95": 0.99
+      },
+      "recall": {
+        "low95": 0.88,
+        "high95": 1.0
+      },
+      "fpr": {
+        "low95": 0.0,
+        "high95": 0.11
+      }
+    },
+    "CAE_KMeans_k2": {
+      "auroc": {
+        "low95": 0.96779,
+        "high95": 1.0
+      },
+      "balanced_accuracy": {
+        "low95": 0.87,
+        "high95": 0.99
+      },
+      "recall": {
+        "low95": 0.83,
+        "high95": 1.0
+      },
+      "fpr": {
+        "low95": 0.0,
+        "high95": 0.14
+      }
+    }
+  },
+  "routed_minus_global": {
+    "auroc": {
+      "low95": -0.0012000000000000899,
+      "high95": 0.0012999999999999707
+    },
+    "balanced_accuracy": {
+      "low95": -0.03499999999999992,
+      "high95": 0.0
+    },
+    "recall": {
+      "low95": -0.050000000000000044,
+      "high95": 0.0
+    },
+    "fpr": {
+      "low95": 0.0,
+      "high95": 0.030000000000000013
+    }
+  }
+}

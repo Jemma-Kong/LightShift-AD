@@ -1,0 +1,13 @@
+{
+  "frozen_at": "2026-12-05T14:41:59.411202+08:00",
+  "thresholds": {
+    "primary_validation_balanced_accuracy": 1.706281840801239,
+    "normal_only_q95_linear": 1.8805028736591338,
+    "normal_only_mean_plus_3std": 1.9937852821528181
+  },
+  "test_score_computation_started": false,
+  "validation_counts": {
+    "normal": 100,
+    "defects": 100
+  }
+}
